@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a change to the browser extension.
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+      description: Include your browser and describe your current workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What would improve it?
+    validations:
+      required: true

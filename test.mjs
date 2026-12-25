@@ -42,3 +42,15 @@ for (const file of paths) {
     assert(read("chromium", file).equals(read("firefox", file)), file);
 }
 console.log("Verified both builds:", paths.length, "files each");
+
+const pkg = JSON.parse(readFileSync("package.json"));
+assert.equal(pkg.license, "MIT");
+assert.equal(pkg.version, chromium.version);
+for (const target of ["chromium", "firefox"]) {
+  for (const [source, bundled] of [["LICENSE", "LICENSE.txt"], ["NOTICE.md", "NOTICE.txt"]]) {
+    assert(read(target, bundled).equals(readFileSync(source)), target + ": " + bundled);
+  }
+  for (const name of readdirSync("extension/vendor").filter(name => name.endsWith(".LICENSE"))) {
+    assert(read(target, "vendor/" + name + ".txt").equals(readFileSync("extension/vendor/" + name)), name);
+  }
+}

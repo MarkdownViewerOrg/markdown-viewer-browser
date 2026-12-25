@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a reproducible browser extension problem.
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic examples only. Send vulnerabilities privately to contact@markdownviewer.org.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, OS and extension versions
+      placeholder: Firefox 140, Linux, Markdown Viewer 2.3.0
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and a minimal example
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

@@ -1,5 +1,7 @@
 # Markdown Viewer for browsers
 
+[MIT license](LICENSE) · [Report a bug](https://github.com/MarkdownViewerOrg/markdown-viewer-browser/issues/new/choose) · [Contribute](CONTRIBUTING.md)
+
 Read a project folder, edit notes beside a live preview, or turn a web page into Markdown. The same source builds a Chromium extension and a Firefox extension.
 
 [Downloads and store availability](https://markdownviewer.org/extension#browsers) · [Privacy policy](https://markdownviewer.org/extension-privacy.html) · [Support](https://markdownviewer.org/contact)
@@ -45,4 +47,8 @@ Opening a URL or displaying external images can contact the original host. Googl
 
 GitHub Actions runs the build checks on pull requests and pushes to main. Manual runs also retain the two unsigned packages for seven days. Store publication is separate.
 
-See [contributing](CONTRIBUTING.md), [security reporting](SECURITY.md) and [distribution status](NOTICE.md). This repository is being prepared for public release. A license for the original code is still pending.
+For bug reports and feature requests, use [GitHub Issues](https://github.com/MarkdownViewerOrg/markdown-viewer-browser/issues). For security concerns, follow the [private reporting instructions](SECURITY.md).
+
+## License
+
+Markdown Viewer for browsers is released under the [MIT License](LICENSE). See [third-party notices](NOTICE.md) for bundled dependencies. This repository covers the browser extension only.
