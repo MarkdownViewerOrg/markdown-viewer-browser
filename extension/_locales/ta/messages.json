@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "பக்கம் → திறந்த வாசகர்"
+  },
+  "copyPage": {
+    "message": "பக்கம் · நகலெடு Markdown"
+  },
+  "copyAI": {
+    "message": "நகலெடு → AI"
+  },
+  "selectionMarkdown": {
+    "message": "தேர்வு · நகலெடு Markdown"
+  },
+  "selectionAI": {
+    "message": "தேர்வு · நகலெடு → AI"
+  },
+  "clipFailed": {
+    "message": "மாற்றம் தோல்வியடைந்தது"
+  },
+  "clipHint": {
+    "message": "பக்கம் → Markdown"
+  },
+  "name": {
+    "message": "Markdown பார்வையாளர் & திருத்தி – கோப்புகள், வலை"
+  },
+  "readerName": {
+    "message": "Markdown பார்வையாளர்"
+  },
+  "toggleTask": {
+    "message": "பணியை நிலைமாற்று"
+  },
+  "description": {
+    "message": ".md கோப்புகள், கோப்புறைகள், raw பக்கங்கள் & Google மொழிபெயர்ப்பை படிக்கவும், திருத்தவும், சேமிக்கவும். வரி எண்கள், Mermaid, கணிதம்."
+  },
+  "welcomeTagline": {
+    "message": "உலாவியில் Markdown கோப்புகள், கோப்புறைகள் மற்றும் மூல இணைப்புகளைப் படிக்கவும்."
+  },
+  "dropTitle": {
+    "message": "Markdown கோப்புகள் அல்லது கோப்புறையை இங்கே விடவும்"
+  },
+  "dropHint": {
+    "message": "கோப்புகள் உங்கள் கணினியில் இருக்கும். எதுவும் பதிவேற்றப்படவில்லை."
+  },
+  "open": {
+    "message": "திற"
+  },
+  "openFile": {
+    "message": "கோப்பைத் திறக்கவும்"
+  },
+  "openOptions": {
+    "message": "திறக்க மேலும் வழிகள்"
+  },
+  "openFolder": {
+    "message": "கோப்புறையைத் திறக்கவும்"
+  },
+  "openReader": {
+    "message": "திறந்த வாசகர்"
+  },
+  "openSample": {
+    "message": "மாதிரியைப் பார்க்கவும்"
+  },
+  "home": {
+    "message": "தொடக்கப் பக்கம்"
+  },
+  "paste": {
+    "message": "ஒட்டவும் Markdown"
+  },
+  "pasteHint": {
+    "message": "அதைத் திறக்க இங்கே Markdown ஐ ஒட்டவும்"
+  },
+  "cancel": {
+    "message": "ரத்து செய்"
+  },
+  "recent": {
+    "message": "கடைசியாக திறக்கப்பட்டது"
+  },
+  "reopen": {
+    "message": "மீண்டும் திறக்கவும்"
+  },
+  "outline": {
+    "message": "உள்ளடக்கம்"
+  },
+  "documents": {
+    "message": "ஆவணங்கள்"
+  },
+  "closeDocument": {
+    "message": "ஆவணத்தை மூடு"
+  },
+  "removeDocument": {
+    "message": "ஆவணத்தை மூடு — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "காண்க"
+  },
+  "preview": {
+    "message": "முன்னோட்டம்"
+  },
+  "split": {
+    "message": "அருகருகே"
+  },
+  "resizeSplit": {
+    "message": "மூல மற்றும் முன்னோட்டத்தை மறுஅளவிடவும்"
+  },
+  "source": {
+    "message": "மூல உரை"
+  },
+  "appearance": {
+    "message": "தோற்றம்"
+  },
+  "theme": {
+    "message": "தீம்"
+  },
+  "system": {
+    "message": "அமைப்பு"
+  },
+  "light": {
+    "message": "ஒளி"
+  },
+  "dark": {
+    "message": "இருள்"
+  },
+  "documentStyle": {
+    "message": "உடை"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "செரிஃப்"
+  },
+  "sepiaStyle": {
+    "message": "செபியா"
+  },
+  "width": {
+    "message": "அகலம்"
+  },
+  "comfortable": {
+    "message": "இயல்பானது"
+  },
+  "wide": {
+    "message": "பரந்த"
+  },
+  "fullWidth": {
+    "message": "முழு"
+  },
+  "fontSize": {
+    "message": "உரை அளவு"
+  },
+  "fontSmaller": {
+    "message": "சிறிய உரை"
+  },
+  "fontLarger": {
+    "message": "பெரிய உரை"
+  },
+  "remoteImages": {
+    "message": "இணையத்திலிருந்து படங்களை ஏற்றவும்"
+  },
+  "autoReload": {
+    "message": "கோப்பு மாறும்போது புதுப்பிக்கவும்"
+  },
+  "autoReloadOn": {
+    "message": "கோப்பு மாறும்போது புதுப்பிக்கப்படும்"
+  },
+  "documentTools": {
+    "message": "நகலெடுத்து ஏற்றுமதி செய்யுங்கள்"
+  },
+  "copyMarkdown": {
+    "message": "நகலெடு Markdown"
+  },
+  "copyRichText": {
+    "message": "பணக்கார உரையாக நகலெடுக்கவும்"
+  },
+  "saveMarkdown": {
+    "message": "பதிவிறக்கவும் Markdown"
+  },
+  "saveHtml": {
+    "message": "HTML ஐப் பதிவிறக்கவும்"
+  },
+  "print": {
+    "message": "PDF ஆக அச்சிடவும் அல்லது சேமிக்கவும்"
+  },
+  "shortcutHint": {
+    "message": "முன்னோட்டம் மற்றும் மூலத்தை மாற்றுகிறது"
+  },
+  "toggleSidebar": {
+    "message": "பக்கப்பட்டியை நிலைமாற்று"
+  },
+  "closePanel": {
+    "message": "மூடு"
+  },
+  "restore": {
+    "message": "முன்னோட்டத்திலிருந்து வெளியேறு"
+  },
+  "previewTab": {
+    "message": "இந்தப் பக்கத்தை முன்னோட்டமிடுங்கள்"
+  },
+  "setupFileTitle": {
+    "message": "உலாவியில் Markdown கோப்புகள் திறக்கப்பட்டன"
+  },
+  "fileAccessOn": {
+    "message": "கோப்பு அணுகல் இயக்கத்தில் உள்ளது. ஒரு .md கோப்பு திறக்கப்பட்டது அல்லது ஒரு தாவலில் கைவிடப்பட்டது உடனடியாக முன்னோட்டமிடப்படும்."
+  },
+  "fileAccessOff": {
+    "message": "கோப்பு அணுகல் முடக்கப்பட்டுள்ளது. மேலே உள்ள திறந்த கோப்பைப் பயன்படுத்தவும் அல்லது தாவலில் திறக்கப்பட்ட கோப்புகளை முன்னோட்டமிட அதை இயக்கவும்."
+  },
+  "extensionSettings": {
+    "message": "நீட்டிப்பு அமைப்புகளைத் திறக்கவும்"
+  },
+  "fileStep1": {
+    "message": "நீட்டிப்பு அமைப்புகளைத் திற என்பதைக் கிளிக் செய்யவும்."
+  },
+  "fileStep2": {
+    "message": "\"கோப்பு URLகளுக்கான அணுகலை அனுமதி\" என்பதை இயக்கவும்."
+  },
+  "fileStep3": {
+    "message": "உங்கள் .md கோப்பைக் காட்டும் தாவலை மீண்டும் ஏற்றவும்."
+  },
+  "fileHelpImage": {
+    "message": "நீட்டிப்பு விவரங்கள் பக்கத்தில் “கோப்பு URLகளுக்கான அணுகலை அனுமதி” சுவிட்ச்"
+  },
+  "autoFileTitle": {
+    "message": "உள்ளூர் கோப்புகளை தானாக முன்னோட்டமிடுங்கள்"
+  },
+  "autoFileBody": {
+    "message": "கருவிப்பட்டி ஐகானைக் கிளிக் செய்யும் போது மட்டும் முன்னோட்டம் பார்க்க இதை முடக்கவும்."
+  },
+  "githubRawTitle": {
+    "message": "GitHub மூலப் பக்கங்களைத் தானாக முன்னோட்டமிடுங்கள்"
+  },
+  "githubRawBody": {
+    "message": "raw.githubusercontent.com மற்றும் gist.githubusercontent.comக்கு பொருந்தும். உலாவி உறுதிப்படுத்தும்படி கேட்கிறது."
+  },
+  "autoSite": {
+    "message": "இந்த தளத்தில் எப்போதும் Markdown ஐ முன்னோட்டமிடுங்கள் — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "பெயரிடப்படாதது"
+  },
+  "pastedDocument": {
+    "message": "ஒட்டப்பட்டது Markdown"
+  },
+  "sampleName": {
+    "message": "மாதிரி.md"
+  },
+  "checking": {
+    "message": "இந்த தாவலைச் சரிபார்க்கிறது…"
+  },
+  "loading": {
+    "message": "ஆவணத்தைப் படிக்கிறது…"
+  },
+  "ready": {
+    "message": "இந்தப் பக்கம் Markdown மற்றும் முன்னோட்டமிடலாம்."
+  },
+  "viewing": {
+    "message": "இந்தப் பக்கம் ரீடரில் காட்டப்பட்டுள்ளது."
+  },
+  "readerOpen": {
+    "message": "இந்த தாவல் Markdown ரீடர் ஆகும்."
+  },
+  "unavailable": {
+    "message": "இந்தப் பக்கத்தில் Markdown இல்லை. கோப்பைத் தேர்ந்தெடுக்க அல்லது உரையை ஒட்டுவதற்கு ரீடரைத் திறக்கவும்."
+  },
+  "blocked": {
+    "message": "உலாவி இந்தப் பக்கத்தில் நீட்டிப்புகளை அனுமதிப்பதில்லை. அதற்குப் பதிலாக கோப்பைத் தேர்வுசெய்ய ரீடரைத் திறக்கவும்."
+  },
+  "restricted": {
+    "message": "உலாவி இந்தப் பக்கத்தை நீட்டிப்புகளிலிருந்து மறைக்கிறது. இது உள்ளூர் கோப்பாக இருந்தால், \"கோப்பு URLகளுக்கான அணுகலை அனுமதி\" என்பதை இயக்கவும் அல்லது ரீடரில் கோப்பைத் திறக்கவும்."
+  },
+  "notText": {
+    "message": "இந்தப் பக்கம் Markdown உரை அல்ல. GitHub அல்லது GitLab இல், முதலில் ரா இணைப்பைத் திறக்கவும்."
+  },
+  "downloaded": {
+    "message": "சர்வர் இந்த கோப்பை பதிவிறக்கமாக அனுப்புகிறது. பதிவிறக்கம் செய்யப்பட்ட கோப்பை ரீடரில் திறக்கவும்."
+  },
+  "tooLarge": {
+    "message": "இந்த ஆவணம் 2 MB ஐ விட பெரியது."
+  },
+  "readFailed": {
+    "message": "ஆவணத்தைப் படிக்க முடியவில்லை. மீண்டும் திறக்க முயற்சிக்கவும்."
+  },
+  "fileReadFailed": {
+    "message": "உலாவியால் இந்தக் கோப்பைப் படிக்க முடியவில்லை. அதற்கு பதிலாக வாசகரிடமிருந்து திறக்கவும்."
+  },
+  "previewFailed": {
+    "message": "முன்னோட்டத்தை திறக்க முடியவில்லை. தாவலை மீண்டும் ஏற்றி மீண்டும் முயலவும்."
+  },
+  "pageChanged": {
+    "message": "பக்கம் மாறியது. இந்த பாப்அப்பை மீண்டும் திறக்கவும்."
+  },
+  "noMarkdownInFolder": {
+    "message": "இந்தக் கோப்புறையில் Markdown கோப்புகள் இல்லை."
+  },
+  "permissionNeeded": {
+    "message": "உலாவி அணுகலை வழங்கவில்லை. கோப்பு அல்லது கோப்புறையை மீண்டும் தேர்வு செய்யவும்."
+  },
+  "alert_note": {
+    "message": "குறிப்பு"
+  },
+  "alert_tip": {
+    "message": "உதவிக்குறிப்பு"
+  },
+  "alert_important": {
+    "message": "முக்கியமானது"
+  },
+  "alert_warning": {
+    "message": "எச்சரிக்கை"
+  },
+  "alert_caution": {
+    "message": "எச்சரிக்கை"
+  },
+  "imageHidden": {
+    "message": "படம் ஏற்றப்படவில்லை"
+  },
+  "imageUnavailable": {
+    "message": "படம் கிடைக்கவில்லை"
+  },
+  "imageNeedsFolder": {
+    "message": "இந்தப் படத்தைக் காட்ட கோப்புறையைத் திறக்கவும்"
+  },
+  "linkNeedsFolder": {
+    "message": "ஆவணங்களுக்கு இடையே உள்ள இணைப்புகளைப் பின்பற்ற கோப்புறையைத் திறக்கவும்."
+  },
+  "linkNotMarkdown": {
+    "message": "இந்த இணைப்பு Markdown கோப்பை சுட்டிக்காட்டவில்லை."
+  },
+  "linkMissing": {
+    "message": "இணைக்கப்பட்ட கோப்பு இந்தக் கோப்புறையில் இல்லை."
+  },
+  "tableLabel": {
+    "message": "உருட்டக்கூடிய அட்டவணை"
+  },
+  "copyCode": {
+    "message": "குறியீட்டை நகலெடுக்கவும்"
+  },
+  "copied": {
+    "message": "நகலெடுக்கப்பட்டது"
+  },
+  "codeSelected": {
+    "message": "தேர்ந்தெடுக்கப்பட்டது. நகலெடுக்க Ctrl+C ஐ அழுத்தவும்."
+  },
+  "headingLink": {
+    "message": "பிரிவுக்கான இணைப்பு — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "பிரிவைச் சுருக்கவும் — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "பகுதியை விரிவாக்கு — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "முன் விஷயம்"
+  },
+  "diagramFailed": {
+    "message": "இந்த வரைபடத்தை வரைய முடியவில்லை."
+  },
+  "downloadStarted": {
+    "message": "பதிவிறக்கம் தொடங்கியது."
+  },
+  "documentActionFailed": {
+    "message": "அது பலனளிக்கவில்லை. உலாவி அனுமதிகளைச் சரிபார்த்து, மீண்டும் முயற்சிக்கவும்."
+  },
+  "documentStats": {
+    "message": "வார்த்தைகள் $WORDS$ · படிக்கும் நேரம் $MINUTES$ நிமிடம்",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Google மொழிபெயர்ப்பில் Markdown முன்னோட்டம்"
+  },
+  "translateExampleLanguage": {
+    "message": "ta"
+  },
+  "translateExample": {
+    "message": "## வெளியீட்டு குறிப்புகள்\n\n- **உதாரணத்தை முயற்சிக்கவும்** `demo`\n\n> முதலில் மதிப்பாய்வு செய்யவும்"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown முன்னோட்டம்"
+  },
+  "translatePreviewSource": {
+    "message": "முன்னோட்ட ஆதாரம் Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "முன்னோட்ட மொழிபெயர்ப்பு Markdown"
+  },
+  "translateTab": {
+    "message": "உரை பயன்முறையில் Markdown ஐ ஒட்டவும். முன்னோட்ட சுவிட்சுகள் மூல மற்றும் மொழிபெயர்ப்பின் கீழ் தோன்றும்."
+  },
+  "sampleDocument": {
+    "message": "# Markdown பார்வையாளர்\n\nஉங்கள் உலாவியில் Markdown ஐப் படிக்கவும். ஒரு கோப்பு அல்லது கோப்புறையைத் திறக்கவும் அல்லது தொடக்கப் பக்கத்தில் உரையை ஒட்டவும்.\n\n## கோப்பைத் திறக்கவும்\n\n> [!TIP]\n> முன்னோட்டத்திற்கும் மூலத்திற்கும் இடையில் மாற கருவிப்பட்டியைப் பயன்படுத்தவும்.\n\n## பணிகள் மற்றும் அட்டவணைகள்\n\n- [x] நீட்டிப்பை நிறுவவும்\n- [ ] ஒரு ஆவணத்தைத் திறக்கவும்\n\n| காண்க | Markdown |\n| --- | --- |\n| முன்னோட்டம் | வடிவமைக்கப்பட்ட ஆவணம் |\n| மூல உரை | அசல் Markdown |\n\n## குறியீடு\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## வரைபடங்கள்\n\n```mermaid\nflowchart LR\n  A[\"கோப்பைத் திறக்கவும்\"] --> B[\"முன்னோட்டம்\"]\n```\n\n## கணிதம்\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## படங்கள்\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## அடிக்குறிப்புகள்\n\nஇது ஒரு அடிக்குறிப்பு.[^1]\n\n[^1]: உரைக்குச் செல்ல எண்ணைக் கிளிக் செய்யவும்.\n"
+  },
+  "syncScroll": {
+    "message": "ஒன்றாக உருட்டவும்"
+  },
+  "lineNumbers": {
+    "message": "வரி எண்கள்"
+  },
+  "save": {
+    "message": "சேமி"
+  },
+  "saveLocal": {
+    "message": "கோப்பில் சேமி (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "கோப்பில் சேமிக்கப்பட்டது"
+  },
+  "unsavedChanges": {
+    "message": "சேமிக்கப்படாத மாற்றங்கள்"
+  },
+  "openWebsite": {
+    "message": "இணையதளம் ↗"
+  },
+  "openSiteMore": {
+    "message": "முழு திருத்தி ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "மேலும் திருத்த மற்றும் ஏற்றுமதி கருவிகளுக்கு markdownviewer.org ஐத் திறக்கவும்"
+  },
+  "translateDocument": {
+    "message": "Google மொழிபெயர்ப்பில் மொழிபெயர்"
+  }
+}

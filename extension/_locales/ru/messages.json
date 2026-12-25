@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Страница → Открыть читалку"
+  },
+  "copyPage": {
+    "message": "Страница · Копировать Markdown"
+  },
+  "copyAI": {
+    "message": "Копировать → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Выделение · Копировать Markdown"
+  },
+  "selectionAI": {
+    "message": "Выделение · Копировать → AI"
+  },
+  "clipFailed": {
+    "message": "Ошибка преобразования"
+  },
+  "clipHint": {
+    "message": "Страница → Markdown"
+  },
+  "name": {
+    "message": "Markdown Просмотрщик и Редактор – Файлы и Веб"
+  },
+  "readerName": {
+    "message": "Просмотр Markdown"
+  },
+  "toggleTask": {
+    "message": "Переключить задачу"
+  },
+  "description": {
+    "message": "Чтение, редактирование и сохранение .md файлов, папок, GitHub Raw и Google Переводчика. Нумерация строк, Mermaid и тёмная тема."
+  },
+  "welcomeTagline": {
+    "message": "Читайте файлы Markdown, папки и необработанные ссылки в браузере."
+  },
+  "dropTitle": {
+    "message": "Перетащите сюда файлы Markdown или папку."
+  },
+  "dropHint": {
+    "message": "Файлы остаются на вашем компьютере. Ничего не загружается."
+  },
+  "open": {
+    "message": "Открыть"
+  },
+  "openFile": {
+    "message": "Открыть файл"
+  },
+  "openOptions": {
+    "message": "Больше способов открыть"
+  },
+  "openFolder": {
+    "message": "Открыть папку"
+  },
+  "openReader": {
+    "message": "Открыть читалку"
+  },
+  "openSample": {
+    "message": "Посмотреть образец"
+  },
+  "home": {
+    "message": "Стартовая страница"
+  },
+  "paste": {
+    "message": "Вставьте Markdown"
+  },
+  "pasteHint": {
+    "message": "Вставьте Markdown сюда, чтобы открыть его."
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "recent": {
+    "message": "Последнее открытие"
+  },
+  "reopen": {
+    "message": "Открыть заново"
+  },
+  "outline": {
+    "message": "Содержание"
+  },
+  "documents": {
+    "message": "Документы"
+  },
+  "closeDocument": {
+    "message": "Закрыть документ"
+  },
+  "removeDocument": {
+    "message": "Закрыть документ — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Вид"
+  },
+  "preview": {
+    "message": "Предпросмотр"
+  },
+  "split": {
+    "message": "Раздельно"
+  },
+  "resizeSplit": {
+    "message": "Изменение размера источника и предварительный просмотр"
+  },
+  "source": {
+    "message": "Исходник"
+  },
+  "appearance": {
+    "message": "Появление"
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "system": {
+    "message": "Система"
+  },
+  "light": {
+    "message": "Свет"
+  },
+  "dark": {
+    "message": "Темный"
+  },
+  "documentStyle": {
+    "message": "Стиль"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "с засечками"
+  },
+  "sepiaStyle": {
+    "message": "Сепия"
+  },
+  "width": {
+    "message": "Ширина"
+  },
+  "comfortable": {
+    "message": "Нормальный"
+  },
+  "wide": {
+    "message": "Широкий"
+  },
+  "fullWidth": {
+    "message": "Полный"
+  },
+  "fontSize": {
+    "message": "Размер текста"
+  },
+  "fontSmaller": {
+    "message": "Меньший текст"
+  },
+  "fontLarger": {
+    "message": "Текст большего размера"
+  },
+  "remoteImages": {
+    "message": "Загрузка изображений из Интернета"
+  },
+  "autoReload": {
+    "message": "Обновить при изменении файла"
+  },
+  "autoReloadOn": {
+    "message": "Обновляется при изменении файла"
+  },
+  "documentTools": {
+    "message": "Копирование и экспорт"
+  },
+  "copyMarkdown": {
+    "message": "Копировать Markdown"
+  },
+  "copyRichText": {
+    "message": "Копировать как форматированный текст"
+  },
+  "saveMarkdown": {
+    "message": "Скачать Markdown"
+  },
+  "saveHtml": {
+    "message": "Скачать HTML"
+  },
+  "print": {
+    "message": "Распечатайте или сохраните в формате PDF"
+  },
+  "shortcutHint": {
+    "message": "переключает предварительный просмотр и источник"
+  },
+  "toggleSidebar": {
+    "message": "Переключить боковую панель"
+  },
+  "closePanel": {
+    "message": "Закрывать"
+  },
+  "restore": {
+    "message": "Выйти из предварительного просмотра"
+  },
+  "previewTab": {
+    "message": "Предварительный просмотр этой страницы"
+  },
+  "setupFileTitle": {
+    "message": "Файлы Markdown, открытые в браузере"
+  },
+  "fileAccessOn": {
+    "message": "Доступ к файлам включен. Файл .md, открытый или переброшенный на вкладку, сразу же просматривается."
+  },
+  "fileAccessOff": {
+    "message": "Доступ к файлам отключен. Используйте «Открыть файл» выше или включите его для предварительного просмотра файлов, открытых на вкладке."
+  },
+  "extensionSettings": {
+    "message": "Открыть настройки расширения"
+  },
+  "fileStep1": {
+    "message": "Нажмите Открыть настройки расширения."
+  },
+  "fileStep2": {
+    "message": "Включите «Разрешить доступ к URL-адресам файлов»."
+  },
+  "fileStep3": {
+    "message": "Перезагрузите вкладку, на которой отображается ваш файл .md."
+  },
+  "fileHelpImage": {
+    "message": "Переключатель «Разрешить доступ к URL-адресам файлов» на странице сведений о расширении."
+  },
+  "autoFileTitle": {
+    "message": "Автоматический просмотр локальных файлов"
+  },
+  "autoFileBody": {
+    "message": "Отключите эту функцию, чтобы предварительный просмотр выполнялся только при нажатии значка на панели инструментов."
+  },
+  "githubRawTitle": {
+    "message": "Автоматический предварительный просмотр необработанных страниц GitHub"
+  },
+  "githubRawBody": {
+    "message": "Применяется к raw.githubusercontent.com и gist.githubusercontent.com. Браузер попросит вас подтвердить."
+  },
+  "autoSite": {
+    "message": "Всегда предварительно просматривайте Markdown на этом сайте. — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Без названия"
+  },
+  "pastedDocument": {
+    "message": "Вставил Markdown"
+  },
+  "sampleName": {
+    "message": "Образец.md"
+  },
+  "checking": {
+    "message": "Просматриваю эту вкладку…"
+  },
+  "loading": {
+    "message": "Читая документ…"
+  },
+  "ready": {
+    "message": "Это страница Markdown, и ее можно просмотреть."
+  },
+  "viewing": {
+    "message": "Эта страница отображается в программе чтения."
+  },
+  "readerOpen": {
+    "message": "Эта вкладка является считывателем Markdown."
+  },
+  "unavailable": {
+    "message": "На этой странице нет Markdown. Откройте читалку, чтобы выбрать файл или вставить текст."
+  },
+  "blocked": {
+    "message": "Браузер не разрешает использовать расширения на этой странице. Вместо этого откройте программу чтения, чтобы выбрать файл."
+  },
+  "restricted": {
+    "message": "Браузер скрывает эту страницу от расширений. Если это локальный файл, включите «Разрешить доступ к URL-адресам файлов» или откройте файл в программе чтения."
+  },
+  "notText": {
+    "message": "Эта страница не является текстом Markdown. На GitHub или GitLab сначала откройте ссылку Raw."
+  },
+  "downloaded": {
+    "message": "Сервер отправляет этот файл для загрузки. Откройте скачанный файл в читалке."
+  },
+  "tooLarge": {
+    "message": "Этот документ имеет размер более 2 МБ."
+  },
+  "readFailed": {
+    "message": "Документ не удалось прочитать. Попробуйте открыть его еще раз."
+  },
+  "fileReadFailed": {
+    "message": "Браузер не смог прочитать этот файл. Вместо этого откройте его из программы чтения."
+  },
+  "previewFailed": {
+    "message": "Предварительный просмотр не смог открыться. Перезагрузите вкладку и повторите попытку."
+  },
+  "pageChanged": {
+    "message": "Страница изменилась. Откройте это всплывающее окно еще раз."
+  },
+  "noMarkdownInFolder": {
+    "message": "В этой папке нет файлов Markdown."
+  },
+  "permissionNeeded": {
+    "message": "Браузер не предоставил доступ. Выберите файл или папку еще раз."
+  },
+  "alert_note": {
+    "message": "Примечание"
+  },
+  "alert_tip": {
+    "message": "Кончик"
+  },
+  "alert_important": {
+    "message": "Важный"
+  },
+  "alert_warning": {
+    "message": "Предупреждение"
+  },
+  "alert_caution": {
+    "message": "Осторожность"
+  },
+  "imageHidden": {
+    "message": "Изображение не загружено"
+  },
+  "imageUnavailable": {
+    "message": "Изображение недоступно"
+  },
+  "imageNeedsFolder": {
+    "message": "Откройте папку, чтобы показать это изображение"
+  },
+  "linkNeedsFolder": {
+    "message": "Откройте папку, чтобы переходить по ссылкам между документами."
+  },
+  "linkNotMarkdown": {
+    "message": "Эта ссылка не указывает на файл Markdown."
+  },
+  "linkMissing": {
+    "message": "Связанный файл не найден в этой папке."
+  },
+  "tableLabel": {
+    "message": "Прокручиваемая таблица"
+  },
+  "copyCode": {
+    "message": "Скопировать код"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "codeSelected": {
+    "message": "Выбрано. Нажмите Ctrl+C, чтобы скопировать."
+  },
+  "headingLink": {
+    "message": "Ссылка на раздел — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Свернуть раздел — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Развернуть раздел — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Передняя часть"
+  },
+  "diagramFailed": {
+    "message": "Эту диаграмму нарисовать не удалось."
+  },
+  "downloadStarted": {
+    "message": "Загрузка началась."
+  },
+  "documentActionFailed": {
+    "message": "Это не сработало. Проверьте разрешения браузера и повторите попытку."
+  },
+  "documentStats": {
+    "message": "Слова $WORDS$ · Время чтения $MINUTES$ мин",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Предварительный просмотр Markdown в Google Translate"
+  },
+  "translateExampleLanguage": {
+    "message": "ru"
+  },
+  "translateExample": {
+    "message": "## Примечания к выпуску\n\n- **Попробуйте пример** `demo`\n\n> Сначала просмотрите"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown предварительный просмотр"
+  },
+  "translatePreviewSource": {
+    "message": "Источник предварительного просмотра Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Предварительный перевод Markdown"
+  },
+  "translateTab": {
+    "message": "Вставьте Markdown в текстовом режиме. Переключатели предварительного просмотра появляются под источником и переводом."
+  },
+  "sampleDocument": {
+    "message": "# Просмотр Markdown\n\nПрочтите Markdown в своем браузере. Откройте файл или папку или вставьте текст на стартовую страницу.\n\n## Открыть файл\n\n> [!TIP]\n> Используйте панель инструментов для переключения между предварительным просмотром и исходным кодом.\n\n## Задачи и таблицы\n\n- [x] Установите расширение\n- [ ] Открыть документ\n\n| Вид | Markdown |\n| --- | --- |\n| Предпросмотр | Отформатированный документ |\n| Исходник | Оригинал Markdown |\n\n## Код\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Диаграммы\n\n```mermaid\nflowchart LR\n  A[\"Открыть файл\"] --> B[\"Предпросмотр\"]\n```\n\n## Математика\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Изображения\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Сноски\n\nЭто сноска.[^1]\n\n[^1]: Нажмите на номер, чтобы вернуться к тексту.\n"
+  },
+  "syncScroll": {
+    "message": "Синхронная прокрутка"
+  },
+  "lineNumbers": {
+    "message": "Номера строк"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "saveLocal": {
+    "message": "Сохранить в файл (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Сохранено в файл"
+  },
+  "unsavedChanges": {
+    "message": "Несохранённые изменения"
+  },
+  "openWebsite": {
+    "message": "Сайт ↗"
+  },
+  "openSiteMore": {
+    "message": "Веб-редактор ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Откройте markdownviewer.org для расширенного редактирования и экспорта"
+  },
+  "translateDocument": {
+    "message": "Перевести в Google Переводчике"
+  }
+}

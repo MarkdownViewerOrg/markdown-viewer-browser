@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "పేజీ → ఓపెన్ రీడర్"
+  },
+  "copyPage": {
+    "message": "పేజీ · కాపీ Markdown"
+  },
+  "copyAI": {
+    "message": "కాపీ చేయండి → AI"
+  },
+  "selectionMarkdown": {
+    "message": "ఎంపిక · కాపీ Markdown"
+  },
+  "selectionAI": {
+    "message": "ఎంపిక · కాపీ చేయండి → AI"
+  },
+  "clipFailed": {
+    "message": "మార్పిడి విఫలమైంది"
+  },
+  "clipHint": {
+    "message": "పేజీ → Markdown"
+  },
+  "name": {
+    "message": "Markdown వ్యూయర్ & ఎడిటర్ – ఫైల్స్, వెబ్ & అనువాదం"
+  },
+  "readerName": {
+    "message": "Markdown వీక్షకుడు"
+  },
+  "toggleTask": {
+    "message": "విధిని టోగుల్ చేయండి"
+  },
+  "description": {
+    "message": ".md ఫైల్స్, ఫోల్డర్లు, రా పేజీలు & Google అనువాదాన్ని చదవండి, సవరించండి, సేవ్ చేయండి. వరుస సంఖ్యలు, Mermaid, గణితం."
+  },
+  "welcomeTagline": {
+    "message": "బ్రౌజర్‌లో Markdown ఫైల్‌లు, ఫోల్డర్‌లు మరియు ముడి లింక్‌లను చదవండి."
+  },
+  "dropTitle": {
+    "message": "Markdown ఫైల్‌లు లేదా ఫోల్డర్‌ను ఇక్కడ డ్రాప్ చేయండి"
+  },
+  "dropHint": {
+    "message": "ఫైల్‌లు మీ కంప్యూటర్‌లో ఉంటాయి. ఏదీ అప్‌లోడ్ చేయలేదు."
+  },
+  "open": {
+    "message": "తెరవండి"
+  },
+  "openFile": {
+    "message": "ఫైల్‌ని తెరవండి"
+  },
+  "openOptions": {
+    "message": "తెరవడానికి మరిన్ని మార్గాలు"
+  },
+  "openFolder": {
+    "message": "ఫోల్డర్ తెరవండి"
+  },
+  "openReader": {
+    "message": "ఓపెన్ రీడర్"
+  },
+  "openSample": {
+    "message": "నమూనాను వీక్షించండి"
+  },
+  "home": {
+    "message": "ప్రారంభ పేజీ"
+  },
+  "paste": {
+    "message": "అతికించండి Markdown"
+  },
+  "pasteHint": {
+    "message": "దీన్ని తెరవడానికి ఇక్కడ Markdownని అతికించండి"
+  },
+  "cancel": {
+    "message": "రద్దు చేయి"
+  },
+  "recent": {
+    "message": "చివరిగా తెరవబడింది"
+  },
+  "reopen": {
+    "message": "మళ్లీ తెరవండి"
+  },
+  "outline": {
+    "message": "కంటెంట్‌లు"
+  },
+  "documents": {
+    "message": "పత్రాలు"
+  },
+  "closeDocument": {
+    "message": "పత్రాన్ని మూసివేయండి"
+  },
+  "removeDocument": {
+    "message": "పత్రాన్ని మూసివేయండి — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "చూడండి"
+  },
+  "preview": {
+    "message": "పూర్వదర్శనం"
+  },
+  "split": {
+    "message": "పక్కపక్కన"
+  },
+  "resizeSplit": {
+    "message": "మూలం మరియు ప్రివ్యూ పరిమాణాన్ని మార్చండి"
+  },
+  "source": {
+    "message": "మూల పాఠ్యం"
+  },
+  "appearance": {
+    "message": "స్వరూపం"
+  },
+  "theme": {
+    "message": "థీమ్"
+  },
+  "system": {
+    "message": "వ్యవస్థ"
+  },
+  "light": {
+    "message": "కాంతి"
+  },
+  "dark": {
+    "message": "చీకటి"
+  },
+  "documentStyle": {
+    "message": "శైలి"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "సెరిఫ్"
+  },
+  "sepiaStyle": {
+    "message": "సెపియా"
+  },
+  "width": {
+    "message": "వెడల్పు"
+  },
+  "comfortable": {
+    "message": "సాధారణ"
+  },
+  "wide": {
+    "message": "వెడల్పు"
+  },
+  "fullWidth": {
+    "message": "పూర్తి"
+  },
+  "fontSize": {
+    "message": "వచన పరిమాణం"
+  },
+  "fontSmaller": {
+    "message": "చిన్న వచనం"
+  },
+  "fontLarger": {
+    "message": "పెద్ద వచనం"
+  },
+  "remoteImages": {
+    "message": "వెబ్ నుండి చిత్రాలను లోడ్ చేయండి"
+  },
+  "autoReload": {
+    "message": "ఫైల్ మారినప్పుడు రిఫ్రెష్ చేయండి"
+  },
+  "autoReloadOn": {
+    "message": "ఫైల్ మారినప్పుడు రిఫ్రెష్ అవుతుంది"
+  },
+  "documentTools": {
+    "message": "కాపీ చేసి ఎగుమతి చేయండి"
+  },
+  "copyMarkdown": {
+    "message": "కాపీ Markdown"
+  },
+  "copyRichText": {
+    "message": "రిచ్ టెక్స్ట్‌గా కాపీ చేయండి"
+  },
+  "saveMarkdown": {
+    "message": "డౌన్‌లోడ్ Markdown"
+  },
+  "saveHtml": {
+    "message": "HTMLని డౌన్‌లోడ్ చేయండి"
+  },
+  "print": {
+    "message": "PDFగా ముద్రించండి లేదా సేవ్ చేయండి"
+  },
+  "shortcutHint": {
+    "message": "ప్రివ్యూ మరియు మూలాన్ని మారుస్తుంది"
+  },
+  "toggleSidebar": {
+    "message": "సైడ్‌బార్‌ని టోగుల్ చేయండి"
+  },
+  "closePanel": {
+    "message": "మూసివేయి"
+  },
+  "restore": {
+    "message": "ప్రివ్యూ నుండి నిష్క్రమించండి"
+  },
+  "previewTab": {
+    "message": "ఈ పేజీని ప్రివ్యూ చేయండి"
+  },
+  "setupFileTitle": {
+    "message": "Markdown ఫైల్‌లు బ్రౌజర్‌లో తెరవబడ్డాయి"
+  },
+  "fileAccessOn": {
+    "message": "ఫైల్ యాక్సెస్ ఆన్‌లో ఉంది. .md ఫైల్ తెరవబడిన లేదా ట్యాబ్‌లో పడవేయబడిన వెంటనే ప్రివ్యూ చేయబడుతుంది."
+  },
+  "fileAccessOff": {
+    "message": "ఫైల్ యాక్సెస్ ఆఫ్‌లో ఉంది. ఎగువన ఓపెన్ ఫైల్‌ని ఉపయోగించండి లేదా ట్యాబ్‌లో తెరిచిన ఫైల్‌లను ప్రివ్యూ చేయడానికి దాన్ని ఆన్ చేయండి."
+  },
+  "extensionSettings": {
+    "message": "పొడిగింపు సెట్టింగ్‌లను తెరవండి"
+  },
+  "fileStep1": {
+    "message": "పొడిగింపు సెట్టింగ్‌లను తెరవండి క్లిక్ చేయండి."
+  },
+  "fileStep2": {
+    "message": "\"ఫైల్ URLలకు యాక్సెస్‌ను అనుమతించు\"ని ఆన్ చేయండి."
+  },
+  "fileStep3": {
+    "message": "మీ .md ఫైల్‌ని చూపే ట్యాబ్‌ను మళ్లీ లోడ్ చేయండి."
+  },
+  "fileHelpImage": {
+    "message": "పొడిగింపు వివరాల పేజీలో “ఫైల్ URLలకు ప్రాప్యతను అనుమతించు” స్విచ్"
+  },
+  "autoFileTitle": {
+    "message": "స్థానిక ఫైల్‌లను స్వయంచాలకంగా పరిదృశ్యం చేయండి"
+  },
+  "autoFileBody": {
+    "message": "మీరు టూల్‌బార్ చిహ్నాన్ని క్లిక్ చేసినప్పుడు మాత్రమే ప్రివ్యూ కోసం దీన్ని ఆఫ్ చేయండి."
+  },
+  "githubRawTitle": {
+    "message": "GitHub ముడి పేజీలను స్వయంచాలకంగా పరిదృశ్యం చేయండి"
+  },
+  "githubRawBody": {
+    "message": "raw.githubusercontent.com మరియు gist.githubusercontent.comకి వర్తిస్తుంది. నిర్ధారించమని బ్రౌజర్ మిమ్మల్ని అడుగుతుంది."
+  },
+  "autoSite": {
+    "message": "ఈ సైట్‌లో ఎల్లప్పుడూ Markdown ప్రివ్యూ చేయండి — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "శీర్షిక లేని"
+  },
+  "pastedDocument": {
+    "message": "అతికించబడింది Markdown"
+  },
+  "sampleName": {
+    "message": "నమూనా.md"
+  },
+  "checking": {
+    "message": "ఈ ట్యాబ్‌ని తనిఖీ చేస్తోంది..."
+  },
+  "loading": {
+    "message": "పత్రాన్ని చదువుతోంది..."
+  },
+  "ready": {
+    "message": "ఈ పేజీ Markdown మరియు పరిదృశ్యం చేయవచ్చు."
+  },
+  "viewing": {
+    "message": "ఈ పేజీ రీడర్‌లో చూపబడింది."
+  },
+  "readerOpen": {
+    "message": "ఈ ట్యాబ్ Markdown రీడర్."
+  },
+  "unavailable": {
+    "message": "ఈ పేజీలో Markdown లేదు. ఫైల్‌ను ఎంచుకోవడానికి లేదా వచనాన్ని అతికించడానికి రీడర్‌ను తెరవండి."
+  },
+  "blocked": {
+    "message": "బ్రౌజర్ ఈ పేజీలో పొడిగింపులను అనుమతించదు. బదులుగా ఫైల్‌ని ఎంచుకోవడానికి రీడర్‌ను తెరవండి."
+  },
+  "restricted": {
+    "message": "బ్రౌజర్ ఈ పేజీని పొడిగింపుల నుండి దాచిపెడుతుంది. ఇది స్థానిక ఫైల్ అయితే, “ఫైల్ URLలకు యాక్సెస్‌ను అనుమతించు”ని ఆన్ చేయండి లేదా రీడర్‌లో ఫైల్‌ను తెరవండి."
+  },
+  "notText": {
+    "message": "ఈ పేజీ Markdown వచనం కాదు. GitHub లేదా GitLabలో, ముందుగా రా లింక్‌ను తెరవండి."
+  },
+  "downloaded": {
+    "message": "సర్వర్ ఈ ఫైల్‌ను డౌన్‌లోడ్‌గా పంపుతుంది. డౌన్‌లోడ్ చేసిన ఫైల్‌ను రీడర్‌లో తెరవండి."
+  },
+  "tooLarge": {
+    "message": "ఈ పత్రం 2 MB కంటే పెద్దది."
+  },
+  "readFailed": {
+    "message": "పత్రాన్ని చదవడం సాధ్యం కాలేదు. దాన్ని మళ్లీ తెరవడానికి ప్రయత్నించండి."
+  },
+  "fileReadFailed": {
+    "message": "బ్రౌజర్ ఈ ఫైల్‌ను చదవలేకపోయింది. బదులుగా రీడర్ నుండి తెరవండి."
+  },
+  "previewFailed": {
+    "message": "ప్రివ్యూ తెరవలేదు. ట్యాబ్‌ని మళ్లీ లోడ్ చేసి, మళ్లీ ప్రయత్నించండి."
+  },
+  "pageChanged": {
+    "message": "పేజీ మారింది. ఈ పాప్‌అప్‌ని మళ్లీ తెరవండి."
+  },
+  "noMarkdownInFolder": {
+    "message": "ఈ ఫోల్డర్‌లో Markdown ఫైల్‌లు లేవు."
+  },
+  "permissionNeeded": {
+    "message": "బ్రౌజర్ యాక్సెస్‌ని మంజూరు చేయలేదు. ఫైల్ లేదా ఫోల్డర్‌ని మళ్లీ ఎంచుకోండి."
+  },
+  "alert_note": {
+    "message": "గమనిక"
+  },
+  "alert_tip": {
+    "message": "చిట్కా"
+  },
+  "alert_important": {
+    "message": "ముఖ్యమైనది"
+  },
+  "alert_warning": {
+    "message": "హెచ్చరిక"
+  },
+  "alert_caution": {
+    "message": "జాగ్రత్త"
+  },
+  "imageHidden": {
+    "message": "చిత్రం లోడ్ కాలేదు"
+  },
+  "imageUnavailable": {
+    "message": "చిత్రం అందుబాటులో లేదు"
+  },
+  "imageNeedsFolder": {
+    "message": "ఈ చిత్రాన్ని చూపించడానికి ఫోల్డర్‌ని తెరవండి"
+  },
+  "linkNeedsFolder": {
+    "message": "పత్రాల మధ్య లింక్‌లను అనుసరించడానికి ఫోల్డర్‌ను తెరవండి."
+  },
+  "linkNotMarkdown": {
+    "message": "ఈ లింక్ Markdown ఫైల్‌ని సూచించదు."
+  },
+  "linkMissing": {
+    "message": "ఈ ఫోల్డర్‌లో లింక్ చేయబడిన ఫైల్ కనుగొనబడలేదు."
+  },
+  "tableLabel": {
+    "message": "స్క్రోల్ చేయగల పట్టిక"
+  },
+  "copyCode": {
+    "message": "కాపీ కోడ్"
+  },
+  "copied": {
+    "message": "కాపీ చేయబడింది"
+  },
+  "codeSelected": {
+    "message": "ఎంపిక చేయబడింది. కాపీ చేయడానికి Ctrl+Cని నొక్కండి."
+  },
+  "headingLink": {
+    "message": "విభాగానికి లింక్ చేయండి — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "విభాగాన్ని కుదించు — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "విభాగాన్ని విస్తరించండి — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "ముందు విషయం"
+  },
+  "diagramFailed": {
+    "message": "ఈ రేఖాచిత్రం గీయబడలేదు."
+  },
+  "downloadStarted": {
+    "message": "డౌన్‌లోడ్ ప్రారంభించబడింది."
+  },
+  "documentActionFailed": {
+    "message": "అదీ ఫలించలేదు. బ్రౌజర్ అనుమతులను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి."
+  },
+  "documentStats": {
+    "message": "పదాలు $WORDS$ · చదివే సమయం $MINUTES$ నిమి",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Google అనువాదంలో Markdown ప్రివ్యూ"
+  },
+  "translateExampleLanguage": {
+    "message": "te"
+  },
+  "translateExample": {
+    "message": "## విడుదల గమనికలు\n\n- **ఉదాహరణను ప్రయత్నించండి** `demo`\n\n> ముందుగా సమీక్షించండి"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown ప్రివ్యూ"
+  },
+  "translatePreviewSource": {
+    "message": "ప్రివ్యూ మూలం Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "ప్రివ్యూ అనువాదం Markdown"
+  },
+  "translateTab": {
+    "message": "Markdownని టెక్స్ట్ మోడ్‌లో అతికించండి. మూలం మరియు అనువాదం కింద ప్రివ్యూ స్విచ్‌లు కనిపిస్తాయి."
+  },
+  "sampleDocument": {
+    "message": "# Markdown వీక్షకుడు\n\nమీ బ్రౌజర్‌లో Markdownని చదవండి. ఫైల్ లేదా ఫోల్డర్‌ను తెరవండి లేదా ప్రారంభ పేజీలో వచనాన్ని అతికించండి.\n\n## ఫైల్‌ని తెరవండి\n\n> [!TIP]\n> ప్రివ్యూ మరియు సోర్స్ మధ్య మారడానికి టూల్‌బార్‌ని ఉపయోగించండి.\n\n## పనులు మరియు పట్టికలు\n\n- [x] పొడిగింపును ఇన్స్టాల్ చేయండి\n- [ ] పత్రాన్ని తెరవండి\n\n| చూడండి | Markdown |\n| --- | --- |\n| పూర్వదర్శనం | ఫార్మాట్ చేయబడిన పత్రం |\n| మూల పాఠ్యం | అసలు Markdown |\n\n## కోడ్\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## రేఖాచిత్రాలు\n\n```mermaid\nflowchart LR\n  A[\"ఫైల్‌ని తెరవండి\"] --> B[\"పూర్వదర్శనం\"]\n```\n\n## గణితం\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## చిత్రాలు\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## ఫుట్ నోట్స్\n\nఇది ఒక ఫుట్ నోట్.[^1]\n\n[^1]: వచనానికి తిరిగి వెళ్లడానికి నంబర్‌పై క్లిక్ చేయండి.\n"
+  },
+  "syncScroll": {
+    "message": "కలిపి స్క్రోల్ చేయండి"
+  },
+  "lineNumbers": {
+    "message": "వరుస సంఖ్యలు"
+  },
+  "save": {
+    "message": "సేవ్ చేయి"
+  },
+  "saveLocal": {
+    "message": "ఫైల్‌లో సేవ్ చేయి (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "ఫైల్‌లో సేవ్ చేయబడింది"
+  },
+  "unsavedChanges": {
+    "message": "సేవ్ చేయని మార్పులు"
+  },
+  "openWebsite": {
+    "message": "వెబ్‌సైట్ ↗"
+  },
+  "openSiteMore": {
+    "message": "పూర్తి ఎడిటర్ ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "మరిన్ని ఎడిటింగ్ మరియు ఎగుమతి సాధనాల కోసం markdownviewer.org తెరవండి"
+  },
+  "translateDocument": {
+    "message": "Google అనువాదంలో అనువదించండి"
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "หน้าเว็บ → เปิดเครื่องอ่าน"
+  },
+  "copyPage": {
+    "message": "หน้าเว็บ · คัดลอก Markdown"
+  },
+  "copyAI": {
+    "message": "คัดลอก → AI"
+  },
+  "selectionMarkdown": {
+    "message": "ส่วนที่เลือก · คัดลอก Markdown"
+  },
+  "selectionAI": {
+    "message": "ส่วนที่เลือก · คัดลอก → AI"
+  },
+  "clipFailed": {
+    "message": "แปลงไม่สำเร็จ"
+  },
+  "clipHint": {
+    "message": "หน้าเว็บ → Markdown"
+  },
+  "name": {
+    "message": "Markdown ตัวดูและตัวแก้ไข – ไฟล์ เว็บ และแปลภาษา"
+  },
+  "readerName": {
+    "message": "Markdown โปรแกรมดู"
+  },
+  "toggleTask": {
+    "message": "สลับงาน"
+  },
+  "description": {
+    "message": "อ่าน แก้ไข และบันทึกไฟล์ .md โฟลเดอร์ หน้าเว็บ raw และ Google แปลภาษา พร้อมเลขบรรทัด Mermaid สูตรคณิตศาสตร์ และโหมดมืด"
+  },
+  "welcomeTagline": {
+    "message": "อ่านไฟล์ Markdown โฟลเดอร์ และลิงก์ดิบในเบราว์เซอร์"
+  },
+  "dropTitle": {
+    "message": "วางไฟล์ Markdown หรือโฟลเดอร์ที่นี่"
+  },
+  "dropHint": {
+    "message": "ไฟล์จะยังคงอยู่ในคอมพิวเตอร์ของคุณ ไม่มีอะไรถูกอัปโหลด"
+  },
+  "open": {
+    "message": "เปิด"
+  },
+  "openFile": {
+    "message": "เปิดไฟล์"
+  },
+  "openOptions": {
+    "message": "ช่องทางในการเปิดเพิ่มเติม"
+  },
+  "openFolder": {
+    "message": "เปิดโฟลเดอร์"
+  },
+  "openReader": {
+    "message": "เปิดเครื่องอ่าน"
+  },
+  "openSample": {
+    "message": "ดูตัวอย่าง"
+  },
+  "home": {
+    "message": "หน้าเริ่มต้น"
+  },
+  "paste": {
+    "message": "วาง Markdown"
+  },
+  "pasteHint": {
+    "message": "วาง Markdown ที่นี่เพื่อเปิด"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "recent": {
+    "message": "เปิดล่าสุด"
+  },
+  "reopen": {
+    "message": "เปิดใหม่อีกครั้ง"
+  },
+  "outline": {
+    "message": "สารบัญ"
+  },
+  "documents": {
+    "message": "เอกสาร"
+  },
+  "closeDocument": {
+    "message": "ปิดเอกสาร"
+  },
+  "removeDocument": {
+    "message": "ปิดเอกสาร — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "ดู"
+  },
+  "preview": {
+    "message": "ตัวอย่าง"
+  },
+  "split": {
+    "message": "เทียบข้างกัน"
+  },
+  "resizeSplit": {
+    "message": "ปรับขนาดแหล่งที่มาและดูตัวอย่าง"
+  },
+  "source": {
+    "message": "ต้นฉบับ"
+  },
+  "appearance": {
+    "message": "ลักษณะการแสดงผล"
+  },
+  "theme": {
+    "message": "ธีม"
+  },
+  "system": {
+    "message": "ระบบ"
+  },
+  "light": {
+    "message": "แสงสว่าง"
+  },
+  "dark": {
+    "message": "มืด"
+  },
+  "documentStyle": {
+    "message": "สไตล์"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "เซริฟ"
+  },
+  "sepiaStyle": {
+    "message": "ซีเปีย"
+  },
+  "width": {
+    "message": "ความกว้าง"
+  },
+  "comfortable": {
+    "message": "ปกติ"
+  },
+  "wide": {
+    "message": "กว้าง"
+  },
+  "fullWidth": {
+    "message": "เต็ม"
+  },
+  "fontSize": {
+    "message": "ขนาดข้อความ"
+  },
+  "fontSmaller": {
+    "message": "ข้อความขนาดเล็กลง"
+  },
+  "fontLarger": {
+    "message": "ข้อความขนาดใหญ่ขึ้น"
+  },
+  "remoteImages": {
+    "message": "โหลดภาพจากเว็บ"
+  },
+  "autoReload": {
+    "message": "รีเฟรชเมื่อไฟล์เปลี่ยนแปลง"
+  },
+  "autoReloadOn": {
+    "message": "รีเฟรชเมื่อไฟล์เปลี่ยนแปลง"
+  },
+  "documentTools": {
+    "message": "คัดลอกและส่งออก"
+  },
+  "copyMarkdown": {
+    "message": "คัดลอก Markdown"
+  },
+  "copyRichText": {
+    "message": "คัดลอกเป็น Rich Text"
+  },
+  "saveMarkdown": {
+    "message": "ดาวน์โหลด Markdown"
+  },
+  "saveHtml": {
+    "message": "ดาวน์โหลด HTML"
+  },
+  "print": {
+    "message": "พิมพ์หรือบันทึกเป็น PDF"
+  },
+  "shortcutHint": {
+    "message": "สลับการแสดงตัวอย่างและแหล่งที่มา"
+  },
+  "toggleSidebar": {
+    "message": "สลับแถบด้านข้าง"
+  },
+  "closePanel": {
+    "message": "ปิด"
+  },
+  "restore": {
+    "message": "ออกจากการแสดงตัวอย่าง"
+  },
+  "previewTab": {
+    "message": "ดูตัวอย่างหน้านี้"
+  },
+  "setupFileTitle": {
+    "message": "Markdown ไฟล์ที่เปิดในเบราว์เซอร์"
+  },
+  "fileAccessOn": {
+    "message": "การเข้าถึงไฟล์เปิดอยู่ ไฟล์ .md ที่เปิดหรือปล่อยลงในแท็บจะแสดงตัวอย่างทันที"
+  },
+  "fileAccessOff": {
+    "message": "การเข้าถึงไฟล์ปิดอยู่ ใช้เปิดไฟล์ด้านบน หรือเปิดใช้งานเพื่อดูตัวอย่างไฟล์ที่เปิดในแท็บ"
+  },
+  "extensionSettings": {
+    "message": "เปิดการตั้งค่าส่วนขยาย"
+  },
+  "fileStep1": {
+    "message": "คลิกเปิดการตั้งค่าส่วนขยาย"
+  },
+  "fileStep2": {
+    "message": "เปิด \"อนุญาตให้เข้าถึง URL ของไฟล์\""
+  },
+  "fileStep3": {
+    "message": "โหลดแท็บที่แสดงไฟล์ .md ของคุณอีกครั้ง"
+  },
+  "fileHelpImage": {
+    "message": "สวิตช์ “อนุญาตให้เข้าถึง URL ของไฟล์” ในหน้ารายละเอียดส่วนขยาย"
+  },
+  "autoFileTitle": {
+    "message": "ดูตัวอย่างไฟล์ในเครื่องโดยอัตโนมัติ"
+  },
+  "autoFileBody": {
+    "message": "ปิดตัวเลือกนี้เพื่อดูตัวอย่างเมื่อคุณคลิกไอคอนแถบเครื่องมือเท่านั้น"
+  },
+  "githubRawTitle": {
+    "message": "ดูตัวอย่าง GitHub หน้าดิบโดยอัตโนมัติ"
+  },
+  "githubRawBody": {
+    "message": "ใช้กับ raw.githubusercontent.com และ gist.githubusercontent.com เบราว์เซอร์ขอให้คุณยืนยัน"
+  },
+  "autoSite": {
+    "message": "ดูตัวอย่าง Markdown บนไซต์นี้เสมอ — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "ไม่มีชื่อ"
+  },
+  "pastedDocument": {
+    "message": "วางแล้ว Markdown"
+  },
+  "sampleName": {
+    "message": "ตัวอย่าง.md"
+  },
+  "checking": {
+    "message": "กำลังตรวจสอบแท็บนี้..."
+  },
+  "loading": {
+    "message": "กำลังอ่านเอกสาร..."
+  },
+  "ready": {
+    "message": "หน้านี้คือ Markdown และสามารถดูตัวอย่างได้"
+  },
+  "viewing": {
+    "message": "หน้านี้จะแสดงในผู้อ่าน"
+  },
+  "readerOpen": {
+    "message": "แท็บนี้คือตัวอ่าน Markdown"
+  },
+  "unavailable": {
+    "message": "ไม่มี Markdown ในหน้านี้ เปิดโปรแกรมอ่านเพื่อเลือกไฟล์หรือวางข้อความ"
+  },
+  "blocked": {
+    "message": "เบราว์เซอร์ไม่อนุญาตให้มีส่วนขยายในหน้านี้ เปิดโปรแกรมอ่านเพื่อเลือกไฟล์แทน"
+  },
+  "restricted": {
+    "message": "เบราว์เซอร์ซ่อนหน้านี้จากส่วนขยาย หากเป็นไฟล์ในเครื่อง ให้เปิด \"อนุญาตให้เข้าถึง URL ของไฟล์\" หรือเปิดไฟล์ในตัวอ่าน"
+  },
+  "notText": {
+    "message": "หน้านี้ไม่ใช่ข้อความ Markdown บน GitHub หรือ GitLab ให้เปิดลิงก์ Raw ก่อน"
+  },
+  "downloaded": {
+    "message": "เซิร์ฟเวอร์ส่งไฟล์นี้เป็นการดาวน์โหลด เปิดไฟล์ที่ดาวน์โหลดในตัวอ่าน"
+  },
+  "tooLarge": {
+    "message": "เอกสารนี้มีขนาดใหญ่กว่า 2 MB"
+  },
+  "readFailed": {
+    "message": "ไม่สามารถอ่านเอกสารได้ ลองเปิดอีกครั้ง"
+  },
+  "fileReadFailed": {
+    "message": "เบราว์เซอร์ไม่สามารถอ่านไฟล์นี้ได้ เปิดจากเครื่องอ่านแทน"
+  },
+  "previewFailed": {
+    "message": "ไม่สามารถเปิดการแสดงตัวอย่างได้ โหลดแท็บซ้ำแล้วลองอีกครั้ง"
+  },
+  "pageChanged": {
+    "message": "หน้าเปลี่ยนไปแล้ว เปิดป๊อปอัปนี้อีกครั้ง"
+  },
+  "noMarkdownInFolder": {
+    "message": "โฟลเดอร์นี้ไม่มีไฟล์ Markdown"
+  },
+  "permissionNeeded": {
+    "message": "เบราว์เซอร์ไม่ได้ให้สิทธิ์การเข้าถึง เลือกไฟล์หรือโฟลเดอร์อีกครั้ง"
+  },
+  "alert_note": {
+    "message": "บันทึก"
+  },
+  "alert_tip": {
+    "message": "เคล็ดลับ"
+  },
+  "alert_important": {
+    "message": "สำคัญ"
+  },
+  "alert_warning": {
+    "message": "คำเตือน"
+  },
+  "alert_caution": {
+    "message": "คำเตือน"
+  },
+  "imageHidden": {
+    "message": "ไม่ได้โหลดรูปภาพ"
+  },
+  "imageUnavailable": {
+    "message": "รูปภาพไม่พร้อมใช้งาน"
+  },
+  "imageNeedsFolder": {
+    "message": "เปิดโฟลเดอร์เพื่อแสดงภาพนี้"
+  },
+  "linkNeedsFolder": {
+    "message": "เปิดโฟลเดอร์เพื่อติดตามลิงก์ระหว่างเอกสาร"
+  },
+  "linkNotMarkdown": {
+    "message": "ลิงค์นี้ไม่ได้ชี้ไปที่ไฟล์ Markdown"
+  },
+  "linkMissing": {
+    "message": "ไม่พบไฟล์ที่เชื่อมโยงในโฟลเดอร์นี้"
+  },
+  "tableLabel": {
+    "message": "ตารางแบบเลื่อนได้"
+  },
+  "copyCode": {
+    "message": "คัดลอกรหัส"
+  },
+  "copied": {
+    "message": "คัดลอกแล้ว"
+  },
+  "codeSelected": {
+    "message": "เลือกแล้ว กด Ctrl+C เพื่อคัดลอก"
+  },
+  "headingLink": {
+    "message": "เชื่อมโยงไปยังส่วน — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "ยุบส่วน — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "ขยายส่วน — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "เรื่องหน้า"
+  },
+  "diagramFailed": {
+    "message": "ไม่สามารถวาดแผนภาพนี้ได้"
+  },
+  "downloadStarted": {
+    "message": "เริ่มดาวน์โหลดแล้ว"
+  },
+  "documentActionFailed": {
+    "message": "นั่นไม่ได้ผล ตรวจสอบการอนุญาตของเบราว์เซอร์แล้วลองอีกครั้ง"
+  },
+  "documentStats": {
+    "message": "คำ $WORDS$ · เวลาอ่านหนังสือ $MINUTES$ นาที",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown ดูตัวอย่างใน Google แปลภาษา"
+  },
+  "translateExampleLanguage": {
+    "message": "th"
+  },
+  "translateExample": {
+    "message": "## บันทึกประจำรุ่น\n\n- **ลองตัวอย่าง** `demo`\n\n> ทบทวนก่อน"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown พรีวิว"
+  },
+  "translatePreviewSource": {
+    "message": "ดูตัวอย่างแหล่งที่มา Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "ดูตัวอย่างการแปล Markdown"
+  },
+  "translateTab": {
+    "message": "วาง Markdown ในโหมดข้อความ สวิตช์แสดงตัวอย่างจะปรากฏใต้แหล่งที่มาและการแปล"
+  },
+  "sampleDocument": {
+    "message": "# Markdown โปรแกรมดู\n\nอ่าน Markdown ในเบราว์เซอร์ของคุณ เปิดไฟล์หรือโฟลเดอร์ หรือวางข้อความบนหน้าเริ่มต้น\n\n## เปิดไฟล์\n\n> [!TIP]\n> ใช้แถบเครื่องมือเพื่อสลับระหว่างการแสดงตัวอย่างและแหล่งที่มา\n\n## งานและตาราง\n\n- [x] ติดตั้งส่วนขยาย\n- [ ] เปิดเอกสาร\n\n| ดู | Markdown |\n| --- | --- |\n| ตัวอย่าง | เอกสารที่จัดรูปแบบ |\n| ต้นฉบับ | ต้นฉบับ Markdown |\n\n## รหัส\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## ไดอะแกรม\n\n```mermaid\nflowchart LR\n  A[\"เปิดไฟล์\"] --> B[\"ตัวอย่าง\"]\n```\n\n## คณิตศาสตร์\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## รูปภาพ\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## เชิงอรรถ\n\nนี่คือเชิงอรรถ[^1]\n\n[^1]: คลิกที่ตัวเลขเพื่อกลับไปที่ข้อความ\n"
+  },
+  "syncScroll": {
+    "message": "เลื่อนพร้อมกัน"
+  },
+  "lineNumbers": {
+    "message": "เลขบรรทัด"
+  },
+  "save": {
+    "message": "บันทึก"
+  },
+  "saveLocal": {
+    "message": "บันทึกลงไฟล์ (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "บันทึกลงไฟล์แล้ว"
+  },
+  "unsavedChanges": {
+    "message": "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+  },
+  "openWebsite": {
+    "message": "เว็บไซต์ ↗"
+  },
+  "openSiteMore": {
+    "message": "ตัวแก้ไขออนไลน์ ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "เปิด markdownviewer.org เพื่อใช้เครื่องมือแก้ไขและส่งออกเพิ่มเติม"
+  },
+  "translateDocument": {
+    "message": "แปลใน Google แปลภาษา"
+  }
+}

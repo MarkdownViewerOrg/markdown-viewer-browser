@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "페이지 → 뷰어 열기"
+  },
+  "copyPage": {
+    "message": "페이지 · 마크다운 복사"
+  },
+  "copyAI": {
+    "message": "복사 → AI"
+  },
+  "selectionMarkdown": {
+    "message": "선택 영역 · 마크다운 복사"
+  },
+  "selectionAI": {
+    "message": "선택 영역 · 복사 → AI"
+  },
+  "clipFailed": {
+    "message": "변환 실패"
+  },
+  "clipHint": {
+    "message": "페이지 → Markdown"
+  },
+  "name": {
+    "message": "마크다운 뷰어 & 에디터 – 로컬 파일, 웹 및 번역"
+  },
+  "readerName": {
+    "message": "마크다운 뷰어"
+  },
+  "description": {
+    "message": ".md 파일, 폴더, GitHub Raw 및 Google 번역을 읽고 분할 편집·저장하세요. 줄 번호, 목차, Mermaid 다이어그램, 수식, 다크 모드 지원."
+  },
+  "welcomeTagline": {
+    "message": "브라우저에서 마크다운 파일, 폴더 및 원문 링크를 읽으세요."
+  },
+  "dropTitle": {
+    "message": "여기에 마크다운 파일 또는 폴더를 놓으세요"
+  },
+  "dropHint": {
+    "message": "파일은 기기에 보관됩니다."
+  },
+  "open": {
+    "message": "열기"
+  },
+  "openFile": {
+    "message": "파일 열기"
+  },
+  "openOptions": {
+    "message": "다른 열기 옵션"
+  },
+  "openFolder": {
+    "message": "폴더 열기"
+  },
+  "openReader": {
+    "message": "뷰어 열기"
+  },
+  "openSample": {
+    "message": "예제 보기"
+  },
+  "home": {
+    "message": "시작 페이지"
+  },
+  "paste": {
+    "message": "마크다운 붙여넣기"
+  },
+  "pasteHint": {
+    "message": "여기에 마크다운을 붙여넣으세요"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "recent": {
+    "message": "최근에 연 항목"
+  },
+  "reopen": {
+    "message": "다시 열기"
+  },
+  "outline": {
+    "message": "목차"
+  },
+  "documents": {
+    "message": "문서"
+  },
+  "closeDocument": {
+    "message": "문서 닫기"
+  },
+  "removeDocument": {
+    "message": "목록에서 $TITLE$ 닫기",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "보기"
+  },
+  "preview": {
+    "message": "미리보기"
+  },
+  "split": {
+    "message": "분할"
+  },
+  "resizeSplit": {
+    "message": "원문과 미리보기 크기 조절"
+  },
+  "source": {
+    "message": "원문"
+  },
+  "appearance": {
+    "message": "모양"
+  },
+  "theme": {
+    "message": "테마"
+  },
+  "system": {
+    "message": "시스템"
+  },
+  "light": {
+    "message": "밝게"
+  },
+  "dark": {
+    "message": "어둡게"
+  },
+  "documentStyle": {
+    "message": "스타일"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "세리프"
+  },
+  "sepiaStyle": {
+    "message": "세피아"
+  },
+  "width": {
+    "message": "너비"
+  },
+  "comfortable": {
+    "message": "보통"
+  },
+  "wide": {
+    "message": "넓게"
+  },
+  "fullWidth": {
+    "message": "전체"
+  },
+  "fontSize": {
+    "message": "글자 크기"
+  },
+  "fontSmaller": {
+    "message": "글자 작게"
+  },
+  "fontLarger": {
+    "message": "글자 크게"
+  },
+  "remoteImages": {
+    "message": "웹 이미지 불러오기"
+  },
+  "autoReload": {
+    "message": "파일 변경 시 새로 고침"
+  },
+  "autoReloadOn": {
+    "message": "파일 변경 시 새로 고침이 켜져 있습니다"
+  },
+  "documentTools": {
+    "message": "복사 및 내보내기"
+  },
+  "copyMarkdown": {
+    "message": "마크다운 복사"
+  },
+  "copyRichText": {
+    "message": "서식 있는 텍스트로 복사"
+  },
+  "saveMarkdown": {
+    "message": "마크다운 다운로드"
+  },
+  "saveHtml": {
+    "message": "HTML 다운로드"
+  },
+  "print": {
+    "message": "인쇄 또는 PDF로 저장"
+  },
+  "shortcutHint": {
+    "message": "미리보기와 원문 전환"
+  },
+  "toggleSidebar": {
+    "message": "사이드바 표시 전환"
+  },
+  "closePanel": {
+    "message": "닫기"
+  },
+  "restore": {
+    "message": "미리보기 종료"
+  },
+  "previewTab": {
+    "message": "이 페이지 미리보기"
+  },
+  "setupFileTitle": {
+    "message": "브라우저에서 연 마크다운 파일"
+  },
+  "fileAccessOn": {
+    "message": "파일 접근이 켜져 있습니다. 탭에서 .md 파일을 열거나 놓으면 바로 미리 볼 수 있습니다."
+  },
+  "fileAccessOff": {
+    "message": "파일 접근이 꺼져 있습니다. 위의 파일 열기를 사용하거나 접근을 켜서 탭에서 미리 보세요."
+  },
+  "extensionSettings": {
+    "message": "확장 프로그램 설정 열기"
+  },
+  "fileStep1": {
+    "message": "확장 프로그램 설정 열기를 클릭하세요."
+  },
+  "fileStep2": {
+    "message": "‘파일 URL에 대한 액세스 허용’을 켜세요."
+  },
+  "fileStep3": {
+    "message": ".md 파일이 표시된 탭을 새로 고침하세요."
+  },
+  "fileHelpImage": {
+    "message": "확장 프로그램 세부정보의 파일 URL 접근 설정"
+  },
+  "autoFileTitle": {
+    "message": "로컬 파일 자동 미리보기"
+  },
+  "autoFileBody": {
+    "message": "이 옵션을 끄면 확장 프로그램 아이콘을 눌렀을 때만 미리 볼 수 있습니다."
+  },
+  "githubRawTitle": {
+    "message": "GitHub 원문 페이지 자동 미리보기"
+  },
+  "githubRawBody": {
+    "message": "raw.githubusercontent.com과 gist.githubusercontent.com에 적용됩니다. 브라우저에서 확인을 요청합니다."
+  },
+  "autoSite": {
+    "message": "$HOST$에서 항상 마크다운 미리보기",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "제목 없음"
+  },
+  "pastedDocument": {
+    "message": "붙여넣은 마크다운"
+  },
+  "sampleName": {
+    "message": "예제.md"
+  },
+  "checking": {
+    "message": "탭 확인 중…"
+  },
+  "loading": {
+    "message": "문서를 읽는 중…"
+  },
+  "ready": {
+    "message": "이 페이지의 마크다운을 미리 볼 수 있습니다."
+  },
+  "viewing": {
+    "message": "이 페이지가 뷰어에 표시되고 있습니다."
+  },
+  "readerOpen": {
+    "message": "이 탭은 마크다운 뷰어입니다."
+  },
+  "unavailable": {
+    "message": "이 페이지에 마크다운이 없습니다. 뷰어를 열어 파일을 선택하거나 텍스트를 붙여넣으세요."
+  },
+  "blocked": {
+    "message": "브라우저가 이 페이지의 확장 프로그램 사용을 제한합니다. 뷰어에서 파일을 선택하세요."
+  },
+  "restricted": {
+    "message": "브라우저가 이 페이지의 접근을 제한합니다. 로컬 파일이면 파일 URL 접근을 허용하거나 뷰어에서 여세요."
+  },
+  "notText": {
+    "message": "이 페이지는 마크다운 텍스트가 아닙니다. GitHub 또는 GitLab에서 먼저 Raw 링크를 여세요."
+  },
+  "downloaded": {
+    "message": "서버가 이 파일을 다운로드로 제공합니다. 다운로드한 파일을 뷰어에서 여세요."
+  },
+  "tooLarge": {
+    "message": "문서 크기가 2MB를 초과합니다."
+  },
+  "readFailed": {
+    "message": "문서를 읽을 수 없습니다. 다시 열어 보세요."
+  },
+  "fileReadFailed": {
+    "message": "브라우저에서 파일을 읽을 수 없습니다. 뷰어에서 여세요."
+  },
+  "previewFailed": {
+    "message": "미리보기를 열 수 없습니다. 탭을 새로 고친 뒤 다시 시도하세요."
+  },
+  "pageChanged": {
+    "message": "페이지가 변경되었습니다. 팝업을 다시 여세요."
+  },
+  "noMarkdownInFolder": {
+    "message": "폴더에 마크다운 파일이 없습니다."
+  },
+  "permissionNeeded": {
+    "message": "브라우저가 접근을 허용하지 않았습니다. 파일 또는 폴더를 다시 선택하세요."
+  },
+  "alert_note": {
+    "message": "참고"
+  },
+  "alert_tip": {
+    "message": "팁"
+  },
+  "alert_important": {
+    "message": "중요"
+  },
+  "alert_warning": {
+    "message": "경고"
+  },
+  "alert_caution": {
+    "message": "주의"
+  },
+  "imageHidden": {
+    "message": "이미지를 불러오지 않음"
+  },
+  "imageUnavailable": {
+    "message": "이미지를 사용할 수 없음"
+  },
+  "imageNeedsFolder": {
+    "message": "이 이미지를 보려면 폴더를 여세요"
+  },
+  "linkNeedsFolder": {
+    "message": "문서 간 링크를 사용하려면 폴더를 여세요."
+  },
+  "linkNotMarkdown": {
+    "message": "이 링크는 마크다운 파일을 가리키지 않습니다."
+  },
+  "linkMissing": {
+    "message": "이 폴더에 링크된 파일이 없습니다."
+  },
+  "tableLabel": {
+    "message": "스크롤 가능한 표"
+  },
+  "copyCode": {
+    "message": "코드 복사"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "codeSelected": {
+    "message": "선택했습니다. Ctrl+C를 눌러 복사하세요."
+  },
+  "headingLink": {
+    "message": "$TITLE$ 링크",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "$TITLE$ 접기",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "$TITLE$ 펼치기",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "문서 메타데이터"
+  },
+  "diagramFailed": {
+    "message": "다이어그램을 표시할 수 없습니다."
+  },
+  "downloadStarted": {
+    "message": "다운로드를 시작했습니다."
+  },
+  "documentActionFailed": {
+    "message": "작업을 완료하지 못했습니다. 브라우저 권한을 확인한 뒤 다시 시도하세요."
+  },
+  "documentStats": {
+    "message": "단어 $WORDS$개 · 약 $MINUTES$분",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Google 번역에서 마크다운 미리보기"
+  },
+  "translateExampleLanguage": {
+    "message": "ko"
+  },
+  "translateExample": {
+    "message": "## 릴리스 노트\n\n- `demo` **체험하기**\n\n> 먼저 검토하세요"
+  },
+  "translatePreviewGroup": {
+    "message": "마크다운 미리보기"
+  },
+  "translatePreviewSource": {
+    "message": "원문 마크다운 미리보기"
+  },
+  "translatePreviewResult": {
+    "message": "번역문 마크다운 미리보기"
+  },
+  "translateTab": {
+    "message": "텍스트 모드에서 마크다운을 붙여넣으세요. 원문과 번역문 아래에 미리보기 스위치가 표시됩니다."
+  },
+  "sampleDocument": {
+    "message": "# 마크다운 뷰어\n\n이 예제는 뷰어가 마크다운을 어떻게 표시하는지 보여 줍니다. 상단 도구 모음에서 미리보기와 원문을 전환할 수 있습니다.\n\n## 문서 열기\n\n- .md 파일을 선택하거나 뷰어에 끌어다 놓으세요.\n- 폴더를 열면 파일을 탐색하고 상대 경로 이미지를 볼 수 있습니다.\n\n> [!TIP]\n> Aa 버튼으로 테마, 글자 크기, 읽기 너비를 조절하세요.\n\n## 작업 목록과 표\n\n- [x] 확장 프로그램 설치\n- [ ] 문서 열기\n\n| 보기 | 내용 |\n| --- | --- |\n| 미리보기 | 서식이 적용된 문서 |\n| 원문 | 마크다운 원문 |\n\n## 코드\n\n코드 블록의 버튼을 눌러 복사하세요.\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## 다이어그램\n\n```mermaid\nflowchart LR\n  A[\"파일 열기\"] --> B{\"다이어그램 있음?\"}\n  B --> C[\"다이어그램 그리기\"]\n  B --> D[\"읽기\"]\n  C --> D\n```\n\n## 수식\n\n본문 안의 수식: $$e^{i\\pi} + 1 = 0$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## 이미지\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## 각주\n\n각주는 문서 끝에 표시됩니다.[^1]\n\n[^1]: 번호를 눌러 본문으로 돌아가세요.\n"
+  },
+  "toggleTask": {
+    "message": "작업 완료 상태 전환"
+  },
+  "syncScroll": {
+    "message": "분할 보기 스크롤 동기화"
+  },
+  "lineNumbers": {
+    "message": "줄 번호"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "saveLocal": {
+    "message": "파일에 저장 (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "파일에 저장되었습니다"
+  },
+  "unsavedChanges": {
+    "message": "저장되지 않은 변경사항"
+  },
+  "openWebsite": {
+    "message": "웹사이트 ↗"
+  },
+  "openSiteMore": {
+    "message": "웹 에디터 ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "markdownviewer.org에서 더 많은 편집 및 내보내기 도구 사용하기"
+  },
+  "translateDocument": {
+    "message": "Google 번역에서 번역"
+  }
+}

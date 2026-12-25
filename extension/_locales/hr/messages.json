@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Stranica → Otvoreni čitač"
+  },
+  "copyPage": {
+    "message": "Stranica · Kopiraj Markdown"
+  },
+  "copyAI": {
+    "message": "Kopiraj → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Odabir · Kopiraj Markdown"
+  },
+  "selectionAI": {
+    "message": "Odabir · Kopiraj → AI"
+  },
+  "clipFailed": {
+    "message": "Pretvorba nije uspjela"
+  },
+  "clipHint": {
+    "message": "Stranica → Markdown"
+  },
+  "name": {
+    "message": "Markdown Preglednik i Uređivač – Datoteke i Web"
+  },
+  "readerName": {
+    "message": "Markdown Preglednik"
+  },
+  "toggleTask": {
+    "message": "Prebaci zadatak"
+  },
+  "description": {
+    "message": "Čitajte, uređujte i spremajte .md datoteke, mape, raw stranice i Google Prevoditelj. Brojevi redaka, Mermaid i tamni mod."
+  },
+  "welcomeTagline": {
+    "message": "Čitajte Markdown datoteke, mape i neobrađene veze u pregledniku."
+  },
+  "dropTitle": {
+    "message": "Ispustite Markdown datoteke ili mapu ovdje"
+  },
+  "dropHint": {
+    "message": "Datoteke ostaju na vašem računalu. Ništa nije učitano."
+  },
+  "open": {
+    "message": "Otvoriti"
+  },
+  "openFile": {
+    "message": "Otvori datoteku"
+  },
+  "openOptions": {
+    "message": "Više načina za otvaranje"
+  },
+  "openFolder": {
+    "message": "Otvori mapu"
+  },
+  "openReader": {
+    "message": "Otvoreni čitač"
+  },
+  "openSample": {
+    "message": "Pogledajte uzorak"
+  },
+  "home": {
+    "message": "Početna stranica"
+  },
+  "paste": {
+    "message": "Zalijepi Markdown"
+  },
+  "pasteHint": {
+    "message": "Zalijepite Markdown ovdje da biste ga otvorili"
+  },
+  "cancel": {
+    "message": "Otkazati"
+  },
+  "recent": {
+    "message": "Zadnje otvoreno"
+  },
+  "reopen": {
+    "message": "Ponovo otvoriti"
+  },
+  "outline": {
+    "message": "Sadržaj"
+  },
+  "documents": {
+    "message": "Dokumenti"
+  },
+  "closeDocument": {
+    "message": "Zatvori dokument"
+  },
+  "removeDocument": {
+    "message": "Zatvori dokument — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Pogled"
+  },
+  "preview": {
+    "message": "Pregled"
+  },
+  "split": {
+    "message": "Usporedno"
+  },
+  "resizeSplit": {
+    "message": "Promjena veličine izvora i pregled"
+  },
+  "source": {
+    "message": "Izvor"
+  },
+  "appearance": {
+    "message": "Izgled"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "sustav"
+  },
+  "light": {
+    "message": "Svjetlo"
+  },
+  "dark": {
+    "message": "tamno"
+  },
+  "documentStyle": {
+    "message": "Stil"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sepija"
+  },
+  "width": {
+    "message": "Širina"
+  },
+  "comfortable": {
+    "message": "Normalan"
+  },
+  "wide": {
+    "message": "Širok"
+  },
+  "fullWidth": {
+    "message": "puna"
+  },
+  "fontSize": {
+    "message": "Veličina teksta"
+  },
+  "fontSmaller": {
+    "message": "Manji tekst"
+  },
+  "fontLarger": {
+    "message": "Veći tekst"
+  },
+  "remoteImages": {
+    "message": "Učitaj slike s weba"
+  },
+  "autoReload": {
+    "message": "Osvježi kada se datoteka promijeni"
+  },
+  "autoReloadOn": {
+    "message": "Osvježava se kada se datoteka promijeni"
+  },
+  "documentTools": {
+    "message": "Kopiraj i izvozi"
+  },
+  "copyMarkdown": {
+    "message": "Kopiraj Markdown"
+  },
+  "copyRichText": {
+    "message": "Kopiraj kao obogaćeni tekst"
+  },
+  "saveMarkdown": {
+    "message": "Preuzmi Markdown"
+  },
+  "saveHtml": {
+    "message": "Preuzmite HTML"
+  },
+  "print": {
+    "message": "Ispišite ili spremite kao PDF"
+  },
+  "shortcutHint": {
+    "message": "prebacuje pretpregled i izvor"
+  },
+  "toggleSidebar": {
+    "message": "Uključi/isključi bočnu traku"
+  },
+  "closePanel": {
+    "message": "Zatvoriti"
+  },
+  "restore": {
+    "message": "Izlaz iz pregleda"
+  },
+  "previewTab": {
+    "message": "Pregledajte ovu stranicu"
+  },
+  "setupFileTitle": {
+    "message": "Markdown datoteke otvorene u pregledniku"
+  },
+  "fileAccessOn": {
+    "message": "Pristup datoteci je uključen. .md datoteka otvorena ili ispuštena na karticu odmah se pregledava."
+  },
+  "fileAccessOff": {
+    "message": "Pristup datoteci je isključen. Koristite Otvori datoteku gore ili je uključite za pregled datoteka otvorenih na kartici."
+  },
+  "extensionSettings": {
+    "message": "Otvorite postavke proširenja"
+  },
+  "fileStep1": {
+    "message": "Kliknite Otvori postavke proširenja."
+  },
+  "fileStep2": {
+    "message": "Uključite \"Dopusti pristup URL-ovima datoteka\"."
+  },
+  "fileStep3": {
+    "message": "Ponovno učitajte karticu koja prikazuje vašu .md datoteku."
+  },
+  "fileHelpImage": {
+    "message": "Prekidač \"Dopusti pristup URL-ovima datoteka\" na stranici s detaljima proširenja"
+  },
+  "autoFileTitle": {
+    "message": "Automatski pregledajte lokalne datoteke"
+  },
+  "autoFileBody": {
+    "message": "Isključite ovo za pregled samo kada kliknete ikonu alatne trake."
+  },
+  "githubRawTitle": {
+    "message": "Automatski pregledajte neobrađene stranice GitHub"
+  },
+  "githubRawBody": {
+    "message": "Odnosi se na raw.githubusercontent.com i gist.githubusercontent.com. Preglednik traži potvrdu."
+  },
+  "autoSite": {
+    "message": "Uvijek pregledajte Markdown na ovoj stranici — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Bez naslova"
+  },
+  "pastedDocument": {
+    "message": "Zalijepljeno Markdown"
+  },
+  "sampleName": {
+    "message": "Uzorak.md"
+  },
+  "checking": {
+    "message": "Provjera ove kartice…"
+  },
+  "loading": {
+    "message": "Čitanje dokumenta…"
+  },
+  "ready": {
+    "message": "Ova stranica je Markdown i može se pregledati."
+  },
+  "viewing": {
+    "message": "Ova stranica je prikazana u čitaču."
+  },
+  "readerOpen": {
+    "message": "Ova kartica je čitač Markdown."
+  },
+  "unavailable": {
+    "message": "Na ovoj stranici nema Markdown. Otvorite čitač da odaberete datoteku ili zalijepite tekst."
+  },
+  "blocked": {
+    "message": "Preglednik ne dopušta proširenja na ovoj stranici. Umjesto toga otvorite čitač da biste odabrali datoteku."
+  },
+  "restricted": {
+    "message": "Preglednik skriva ovu stranicu od proširenja. Ako se radi o lokalnoj datoteci, uključite “Dopusti pristup URL-ovima datoteka” ili otvorite datoteku u čitaču."
+  },
+  "notText": {
+    "message": "Ova stranica nije Markdown tekst. Na GitHub ili GitLab prvo otvorite vezu Raw."
+  },
+  "downloaded": {
+    "message": "Poslužitelj šalje ovu datoteku kao preuzimanje. Otvorite preuzetu datoteku u čitaču."
+  },
+  "tooLarge": {
+    "message": "Ovaj dokument je veći od 2 MB."
+  },
+  "readFailed": {
+    "message": "Dokument nije moguće pročitati. Pokušajte ga ponovno otvoriti."
+  },
+  "fileReadFailed": {
+    "message": "Preglednik nije mogao pročitati ovu datoteku. Umjesto toga otvorite ga iz čitača."
+  },
+  "previewFailed": {
+    "message": "Pregled se nije mogao otvoriti. Ponovno učitajte karticu i pokušajte ponovno."
+  },
+  "pageChanged": {
+    "message": "Stranica se promijenila. Ponovno otvorite ovaj skočni prozor."
+  },
+  "noMarkdownInFolder": {
+    "message": "Ova mapa nema datoteke Markdown."
+  },
+  "permissionNeeded": {
+    "message": "Preglednik nije odobrio pristup. Ponovno odaberite datoteku ili mapu."
+  },
+  "alert_note": {
+    "message": "Bilješka"
+  },
+  "alert_tip": {
+    "message": "Savjet"
+  },
+  "alert_important": {
+    "message": "Važno"
+  },
+  "alert_warning": {
+    "message": "Upozorenje"
+  },
+  "alert_caution": {
+    "message": "Oprez"
+  },
+  "imageHidden": {
+    "message": "Slika nije učitana"
+  },
+  "imageUnavailable": {
+    "message": "Slika nije dostupna"
+  },
+  "imageNeedsFolder": {
+    "message": "Otvorite mapu za prikaz ove slike"
+  },
+  "linkNeedsFolder": {
+    "message": "Otvorite mapu da biste pratili veze između dokumenata."
+  },
+  "linkNotMarkdown": {
+    "message": "Ova veza ne upućuje na datoteku Markdown."
+  },
+  "linkMissing": {
+    "message": "Povezana datoteka nije pronađena u ovoj mapi."
+  },
+  "tableLabel": {
+    "message": "Tablica koja se može pomicati"
+  },
+  "copyCode": {
+    "message": "Kopiraj kod"
+  },
+  "copied": {
+    "message": "Kopirano"
+  },
+  "codeSelected": {
+    "message": "Odabrano. Pritisnite Ctrl+C za kopiranje."
+  },
+  "headingLink": {
+    "message": "Link na odjeljak — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Sažmi odjeljak — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Proširi odjeljak — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Prednja stvar"
+  },
+  "diagramFailed": {
+    "message": "Ovaj dijagram nije bilo moguće nacrtati."
+  },
+  "downloadStarted": {
+    "message": "Preuzimanje je počelo."
+  },
+  "documentActionFailed": {
+    "message": "To nije uspjelo. Provjerite dopuštenja preglednika i pokušajte ponovno."
+  },
+  "documentStats": {
+    "message": "riječi $WORDS$ · Vrijeme čitanja $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown pregled u Google prevoditelju"
+  },
+  "translateExampleLanguage": {
+    "message": "hr"
+  },
+  "translateExample": {
+    "message": "## Bilješke o izdanju\n\n- **Isprobajte primjer** `demo`\n\n> Prvo pregledajte"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown pregled"
+  },
+  "translatePreviewSource": {
+    "message": "Izvor pregleda Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Pregled prijevoda Markdown"
+  },
+  "translateTab": {
+    "message": "Zalijepite Markdown u tekstualni mod. Prekidači za pregled pojavljuju se ispod izvora i prijevoda."
+  },
+  "sampleDocument": {
+    "message": "# Markdown Preglednik\n\nPročitajte Markdown u svom pregledniku. Otvorite datoteku ili mapu ili zalijepite tekst na početnu stranicu.\n\n## Otvori datoteku\n\n> [!TIP]\n> Koristite alatnu traku za prebacivanje između pregleda i izvora.\n\n## Zadaci i tablice\n\n- [x] Instalirajte proširenje\n- [ ] Otvorite dokument\n\n| Pogled | Markdown |\n| --- | --- |\n| Pregled | Formatirani dokument |\n| Izvor | Izvornik Markdown |\n\n## Kodirati\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Dijagrami\n\n```mermaid\nflowchart LR\n  A[\"Otvori datoteku\"] --> B[\"Pregled\"]\n```\n\n## matematika\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Slike\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Bilješke\n\nOvo je fusnota.[^1]\n\n[^1]: Pritisnite broj za povratak na tekst.\n"
+  },
+  "syncScroll": {
+    "message": "Sinkroniziraj pomicanje"
+  },
+  "lineNumbers": {
+    "message": "Brojevi redaka"
+  },
+  "save": {
+    "message": "Spremi"
+  },
+  "saveLocal": {
+    "message": "Spremi u datoteku (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Spremljeno u datoteku"
+  },
+  "unsavedChanges": {
+    "message": "Nespremljene promjene"
+  },
+  "openWebsite": {
+    "message": "Web-stranica ↗"
+  },
+  "openSiteMore": {
+    "message": "Puni uređivač ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Otvorite markdownviewer.org za više alata za uređivanje i izvoz"
+  },
+  "translateDocument": {
+    "message": "Prevedi u Google Prevoditelju"
+  }
+}

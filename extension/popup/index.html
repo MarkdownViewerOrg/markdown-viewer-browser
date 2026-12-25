@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markdown Viewer</title>
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><img src="../icons/icon48.png" alt="" width="24" height="24"><h1 data-message="readerName">Markdown Viewer</h1></div>
+      <a id="site-home" href="https://markdownviewer.org/" target="_blank" rel="noopener noreferrer" data-message="openWebsite">Website ↗</a>
+    </header>
+    <section class="card" id="tab-card">
+      <strong id="page-title" hidden></strong>
+      <p id="status" role="status" data-message="checking">Checking this tab…</p>
+      <button type="button" id="preview" class="primary" data-message="previewTab" hidden>Preview this page</button>
+      <button type="button" id="restore" data-message="restore" hidden>Exit preview</button>
+      <button type="button" id="file-settings" data-message="extensionSettings" hidden>Open extension details</button>
+      <label class="switch-row" id="site-row" hidden><span id="site-label"></span><input type="checkbox" id="site"></label>
+      <div id="clip-actions" hidden>
+        <button class="primary" data-message="selectionRead" hidden></button>
+        <button class="primary" data-message="readPage"></button>
+        <div class="actions"><button data-message="copyPage"></button><button data-message="copyAI"></button></div>
+        <button data-message="saveMarkdown"></button>
+      </div>
+      <button type="button" id="url" class="primary" data-message="urlToMarkdown"></button>
+    </section>
+    <div class="actions">
+      <button type="button" id="open" data-message="openReader">Open reader</button>
+      <button type="button" id="paste" data-message="paste">Paste Markdown</button>
+    </div>
+    <footer class="popup-footer">
+      <a id="translate" href="https://translate.google.com/" target="_blank" rel="noopener noreferrer"
+        data-message="openTranslate">Markdown preview in Google Translate</a>
+    </footer>
+  </main>
+  <script src="../common.js"></script>
+  <script src="../clip.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

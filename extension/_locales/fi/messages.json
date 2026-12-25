@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Sivu → Avaa lukija"
+  },
+  "copyPage": {
+    "message": "Sivu · Kopioi Markdown"
+  },
+  "copyAI": {
+    "message": "Kopioi → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Valinta · Kopioi Markdown"
+  },
+  "selectionAI": {
+    "message": "Valinta · Kopioi → AI"
+  },
+  "clipFailed": {
+    "message": "Muunnos epäonnistui"
+  },
+  "clipHint": {
+    "message": "Sivu → Markdown"
+  },
+  "name": {
+    "message": "Markdown-katselu ja -editori – Tiedostot, Verkko"
+  },
+  "readerName": {
+    "message": "Markdown katseluohjelma"
+  },
+  "toggleTask": {
+    "message": "Vaihda tehtävää"
+  },
+  "description": {
+    "message": "Lue, muokkaa ja tallenna .md-tiedostoja, kansioita, raakasivuja ja Google Kääntäjää. Rivinumerot, Mermaid, kaavat ja tumma tila."
+  },
+  "welcomeTagline": {
+    "message": "Lue Markdown-tiedostoja, kansioita ja raakalinkkejä selaimessa."
+  },
+  "dropTitle": {
+    "message": "Pudota Markdown-tiedostot tai kansio tähän"
+  },
+  "dropHint": {
+    "message": "Tiedostot pysyvät tietokoneellasi. Mitään ei ole ladattu."
+  },
+  "open": {
+    "message": "Avata"
+  },
+  "openFile": {
+    "message": "Avaa tiedosto"
+  },
+  "openOptions": {
+    "message": "Lisää tapoja avautua"
+  },
+  "openFolder": {
+    "message": "Avaa kansio"
+  },
+  "openReader": {
+    "message": "Avaa lukija"
+  },
+  "openSample": {
+    "message": "Katso näyte"
+  },
+  "home": {
+    "message": "Aloitussivu"
+  },
+  "paste": {
+    "message": "Liitä Markdown"
+  },
+  "pasteHint": {
+    "message": "Avaa liittämällä Markdown tähän"
+  },
+  "cancel": {
+    "message": "Peruuttaa"
+  },
+  "recent": {
+    "message": "Viimeksi avattu"
+  },
+  "reopen": {
+    "message": "Avaa uudelleen"
+  },
+  "outline": {
+    "message": "Sisällys"
+  },
+  "documents": {
+    "message": "Asiakirjat"
+  },
+  "closeDocument": {
+    "message": "Sulje asiakirja"
+  },
+  "removeDocument": {
+    "message": "Sulje asiakirja — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Näytä"
+  },
+  "preview": {
+    "message": "Esikatselu"
+  },
+  "split": {
+    "message": "Rinnakkain"
+  },
+  "resizeSplit": {
+    "message": "Muuta lähteen ja esikatselun kokoa"
+  },
+  "source": {
+    "message": "Lähdeteksti"
+  },
+  "appearance": {
+    "message": "Ulkonäkö"
+  },
+  "theme": {
+    "message": "Teema"
+  },
+  "system": {
+    "message": "Järjestelmä"
+  },
+  "light": {
+    "message": "Kevyt"
+  },
+  "dark": {
+    "message": "Tumma"
+  },
+  "documentStyle": {
+    "message": "Tyyli"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Seepia"
+  },
+  "width": {
+    "message": "Leveys"
+  },
+  "comfortable": {
+    "message": "Normaali"
+  },
+  "wide": {
+    "message": "Leveä"
+  },
+  "fullWidth": {
+    "message": "Koko"
+  },
+  "fontSize": {
+    "message": "Tekstin koko"
+  },
+  "fontSmaller": {
+    "message": "Pienempi teksti"
+  },
+  "fontLarger": {
+    "message": "Isompi teksti"
+  },
+  "remoteImages": {
+    "message": "Lataa kuvia verkosta"
+  },
+  "autoReload": {
+    "message": "Päivitä, kun tiedosto muuttuu"
+  },
+  "autoReloadOn": {
+    "message": "Päivittyy, kun tiedosto muuttuu"
+  },
+  "documentTools": {
+    "message": "Kopioi ja vie"
+  },
+  "copyMarkdown": {
+    "message": "Kopioi Markdown"
+  },
+  "copyRichText": {
+    "message": "Kopioi RTF-tekstinä"
+  },
+  "saveMarkdown": {
+    "message": "Lataa Markdown"
+  },
+  "saveHtml": {
+    "message": "Lataa HTML"
+  },
+  "print": {
+    "message": "Tulosta tai tallenna PDF-muodossa"
+  },
+  "shortcutHint": {
+    "message": "vaihtaa esikatselun ja lähteen"
+  },
+  "toggleSidebar": {
+    "message": "Vaihda sivupalkki"
+  },
+  "closePanel": {
+    "message": "Lähellä"
+  },
+  "restore": {
+    "message": "Poistu esikatselusta"
+  },
+  "previewTab": {
+    "message": "Esikatsele tämä sivu"
+  },
+  "setupFileTitle": {
+    "message": "Markdown-tiedostot avattiin selaimessa"
+  },
+  "fileAccessOn": {
+    "message": "Tiedostojen käyttö on päällä. Välilehteen avattu tai pudotettu .md-tiedosto esikatsellaan heti."
+  },
+  "fileAccessOff": {
+    "message": "Tiedostojen käyttö on pois päältä. Käytä yllä olevaa Avaa tiedosto -vaihtoehtoa tai ota se käyttöön esikatsellaksesi välilehdellä avattuja tiedostoja."
+  },
+  "extensionSettings": {
+    "message": "Avaa laajennusasetukset"
+  },
+  "fileStep1": {
+    "message": "Napsauta Avaa laajennusasetukset."
+  },
+  "fileStep2": {
+    "message": "Ota käyttöön Salli tiedostojen URL-osoitteiden käyttö."
+  },
+  "fileStep3": {
+    "message": "Lataa uudelleen välilehti, joka näyttää .md-tiedoston."
+  },
+  "fileHelpImage": {
+    "message": "\"Salli tiedostojen URL-osoitteiden käyttö\" -kytkin laajennuksen tietosivulla"
+  },
+  "autoFileTitle": {
+    "message": "Esikatsele paikallisia tiedostoja automaattisesti"
+  },
+  "autoFileBody": {
+    "message": "Poista tämä käytöstä, jos haluat esikatsella vain, kun napsautat työkalupalkin kuvaketta."
+  },
+  "githubRawTitle": {
+    "message": "Esikatsele GitHub raaka-sivuja automaattisesti"
+  },
+  "githubRawBody": {
+    "message": "Koskee malleja raw.githubusercontent.com ja gist.githubusercontent.com. Selain pyytää sinua vahvistamaan."
+  },
+  "autoSite": {
+    "message": "Esikatsele aina Markdown tällä sivustolla — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Nimetön"
+  },
+  "pastedDocument": {
+    "message": "Liitetty Markdown"
+  },
+  "sampleName": {
+    "message": "Sample.md"
+  },
+  "checking": {
+    "message": "Tarkistetaan tätä välilehteä…"
+  },
+  "loading": {
+    "message": "Asiakirjaa luetaan…"
+  },
+  "ready": {
+    "message": "Tämä sivu on Markdown ja sitä voi esikatsella."
+  },
+  "viewing": {
+    "message": "Tämä sivu näkyy lukijassa."
+  },
+  "readerOpen": {
+    "message": "Tämä välilehti on Markdown-lukija."
+  },
+  "unavailable": {
+    "message": "Tällä sivulla ei ole Markdown. Avaa lukija ja valitse tiedosto tai liitä tekstiä."
+  },
+  "blocked": {
+    "message": "Selain ei salli laajennuksia tälle sivulle. Avaa lukija ja valitse tiedosto sen sijaan."
+  },
+  "restricted": {
+    "message": "Selain piilottaa tämän sivun laajennuksilta. Jos kyseessä on paikallinen tiedosto, laita \"Salli tiedostojen URL-osoitteiden käyttöoikeus\" päälle tai avaa tiedosto lukijassa."
+  },
+  "notText": {
+    "message": "Tämä sivu ei ole Markdown-tekstiä. Avaa GitHub tai GitLab Raw-linkki ensin."
+  },
+  "downloaded": {
+    "message": "Palvelin lähettää tämän tiedoston latauksena. Avaa ladattu tiedosto lukijassa."
+  },
+  "tooLarge": {
+    "message": "Tämä asiakirja on suurempi kuin 2 Mt."
+  },
+  "readFailed": {
+    "message": "Asiakirjaa ei voitu lukea. Yritä avata se uudelleen."
+  },
+  "fileReadFailed": {
+    "message": "Selain ei voinut lukea tätä tiedostoa. Avaa se sen sijaan lukijasta."
+  },
+  "previewFailed": {
+    "message": "Esikatselua ei voitu avata. Lataa välilehti uudelleen ja yritä uudelleen."
+  },
+  "pageChanged": {
+    "message": "Sivu vaihtui. Avaa tämä ponnahdusikkuna uudelleen."
+  },
+  "noMarkdownInFolder": {
+    "message": "Tässä kansiossa ei ole Markdown-tiedostoja."
+  },
+  "permissionNeeded": {
+    "message": "Selain ei antanut pääsyä. Valitse tiedosto tai kansio uudelleen."
+  },
+  "alert_note": {
+    "message": "Huom"
+  },
+  "alert_tip": {
+    "message": "Kärki"
+  },
+  "alert_important": {
+    "message": "Tärkeää"
+  },
+  "alert_warning": {
+    "message": "Varoitus"
+  },
+  "alert_caution": {
+    "message": "Varoitus"
+  },
+  "imageHidden": {
+    "message": "Kuvaa ei ladattu"
+  },
+  "imageUnavailable": {
+    "message": "Kuva ei ole saatavilla"
+  },
+  "imageNeedsFolder": {
+    "message": "Avaa kansio näyttääksesi tämän kuvan"
+  },
+  "linkNeedsFolder": {
+    "message": "Avaa kansio seurataksesi dokumenttien välisiä linkkejä."
+  },
+  "linkNotMarkdown": {
+    "message": "Tämä linkki ei osoita Markdown-tiedostoon."
+  },
+  "linkMissing": {
+    "message": "Linkitettyä tiedostoa ei löytynyt tästä kansiosta."
+  },
+  "tableLabel": {
+    "message": "Vieritettävä taulukko"
+  },
+  "copyCode": {
+    "message": "Kopioi koodi"
+  },
+  "copied": {
+    "message": "Kopioitu"
+  },
+  "codeSelected": {
+    "message": "Valittu. Kopioi painamalla Ctrl+C."
+  },
+  "headingLink": {
+    "message": "Linkki osioon — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Tiivistä osio — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Laajenna osio — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Etuasia"
+  },
+  "diagramFailed": {
+    "message": "Tätä kaaviota ei voitu piirtää."
+  },
+  "downloadStarted": {
+    "message": "Lataus aloitettu."
+  },
+  "documentActionFailed": {
+    "message": "Se ei toiminut. Tarkista selaimen käyttöoikeudet ja yritä uudelleen."
+  },
+  "documentStats": {
+    "message": "Sanat $WORDS$ · Lukuaika $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown esikatselu Google-kääntäjässä"
+  },
+  "translateExampleLanguage": {
+    "message": "fi"
+  },
+  "translateExample": {
+    "message": "## Julkaisutiedot\n\n- **Kokeile esimerkkiä** `demo`\n\n> Tarkista ensin"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown esikatselu"
+  },
+  "translatePreviewSource": {
+    "message": "Esikatselulähde Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Esikatsele käännöstä Markdown"
+  },
+  "translateTab": {
+    "message": "Liitä Markdown tekstitilassa. Esikatselukytkimet näkyvät lähteen ja käännöksen alla."
+  },
+  "sampleDocument": {
+    "message": "# Markdown katseluohjelma\n\nLue Markdown selaimessasi. Avaa tiedosto tai kansio tai liitä teksti aloitussivulle.\n\n## Avaa tiedosto\n\n> [!TIP]\n> Käytä työkalupalkkia vaihtaaksesi esikatselun ja lähteen välillä.\n\n## Tehtävät ja taulukot\n\n- [x] Asenna laajennus\n- [ ] Avaa asiakirja\n\n| Näytä | Markdown |\n| --- | --- |\n| Esikatselu | Muotoiltu asiakirja |\n| Lähdeteksti | Alkuperäinen Markdown |\n\n## Koodi\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Kaaviot\n\n```mermaid\nflowchart LR\n  A[\"Avaa tiedosto\"] --> B[\"Esikatselu\"]\n```\n\n## Matematiikka\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Kuvat\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Alaviitteet\n\nTämä on alaviite.[^1]\n\n[^1]: Napsauta numeroa palataksesi tekstiin.\n"
+  },
+  "syncScroll": {
+    "message": "Synkronoi vieritys"
+  },
+  "lineNumbers": {
+    "message": "Rivinumerot"
+  },
+  "save": {
+    "message": "Tallenna"
+  },
+  "saveLocal": {
+    "message": "Tallenna tiedostoon (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Tallennettu tiedostoon"
+  },
+  "unsavedChanges": {
+    "message": "Tallentamattomat muutokset"
+  },
+  "openWebsite": {
+    "message": "Verkkosivusto ↗"
+  },
+  "openSiteMore": {
+    "message": "Verkkoeditori ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Avaa markdownviewer.org saadaksesi lisää muokkaus- ja vientityökaluja"
+  },
+  "translateDocument": {
+    "message": "Käännä Google Kääntäjässä"
+  }
+}

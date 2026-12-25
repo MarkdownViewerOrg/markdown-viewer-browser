@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Pàgina → Lector obert"
+  },
+  "copyPage": {
+    "message": "Pàgina · Còpia Markdown"
+  },
+  "copyAI": {
+    "message": "Copia → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Selecció · Còpia Markdown"
+  },
+  "selectionAI": {
+    "message": "Selecció · Copia → AI"
+  },
+  "clipFailed": {
+    "message": "No s’ha pogut convertir"
+  },
+  "clipHint": {
+    "message": "Pàgina → Markdown"
+  },
+  "name": {
+    "message": "Visor i Editor Markdown – Fitxers, Web i Traductor"
+  },
+  "readerName": {
+    "message": "Visor de Markdown"
+  },
+  "toggleTask": {
+    "message": "Commuta la tasca"
+  },
+  "description": {
+    "message": "Llegeix, edita i desa fitxers .md, carpetes, pàgines raw i Google Traductor. Números de línia, Mermaid, mates i mode fosc."
+  },
+  "welcomeTagline": {
+    "message": "Llegiu fitxers, carpetes i enllaços en brut Markdown al navegador."
+  },
+  "dropTitle": {
+    "message": "Deixeu anar fitxers Markdown o una carpeta aquí"
+  },
+  "dropHint": {
+    "message": "Els fitxers romanen a l'ordinador. No s'ha carregat res."
+  },
+  "open": {
+    "message": "Obert"
+  },
+  "openFile": {
+    "message": "Obre el fitxer"
+  },
+  "openOptions": {
+    "message": "Més maneres d'obrir"
+  },
+  "openFolder": {
+    "message": "Obre la carpeta"
+  },
+  "openReader": {
+    "message": "Lector obert"
+  },
+  "openSample": {
+    "message": "Veure la mostra"
+  },
+  "home": {
+    "message": "Pàgina d'inici"
+  },
+  "paste": {
+    "message": "Enganxa Markdown"
+  },
+  "pasteHint": {
+    "message": "Enganxeu Markdown aquí per obrir-lo"
+  },
+  "cancel": {
+    "message": "Cancel·la"
+  },
+  "recent": {
+    "message": "Darrera obertura"
+  },
+  "reopen": {
+    "message": "Torna a obrir"
+  },
+  "outline": {
+    "message": "Continguts"
+  },
+  "documents": {
+    "message": "Documents"
+  },
+  "closeDocument": {
+    "message": "Tanca el document"
+  },
+  "removeDocument": {
+    "message": "Tanca el document — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Veure"
+  },
+  "preview": {
+    "message": "Vista prèvia"
+  },
+  "split": {
+    "message": "En paral·lel"
+  },
+  "resizeSplit": {
+    "message": "Canvia la mida de la font i la vista prèvia"
+  },
+  "source": {
+    "message": "Codi font"
+  },
+  "appearance": {
+    "message": "Aparença"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Llum"
+  },
+  "dark": {
+    "message": "Fosc"
+  },
+  "documentStyle": {
+    "message": "Estil"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sèpia"
+  },
+  "width": {
+    "message": "Amplada"
+  },
+  "comfortable": {
+    "message": "Normal"
+  },
+  "wide": {
+    "message": "Ample"
+  },
+  "fullWidth": {
+    "message": "Complet"
+  },
+  "fontSize": {
+    "message": "Mida del text"
+  },
+  "fontSmaller": {
+    "message": "Text més petit"
+  },
+  "fontLarger": {
+    "message": "Text més gran"
+  },
+  "remoteImages": {
+    "message": "Carregueu imatges del web"
+  },
+  "autoReload": {
+    "message": "Actualitza quan canvia el fitxer"
+  },
+  "autoReloadOn": {
+    "message": "S'actualitza quan el fitxer canvia"
+  },
+  "documentTools": {
+    "message": "Copia i exporta"
+  },
+  "copyMarkdown": {
+    "message": "Còpia Markdown"
+  },
+  "copyRichText": {
+    "message": "Copia com a text enriquit"
+  },
+  "saveMarkdown": {
+    "message": "Descarrega Markdown"
+  },
+  "saveHtml": {
+    "message": "Descarrega HTML"
+  },
+  "print": {
+    "message": "Imprimeix o desa com a PDF"
+  },
+  "shortcutHint": {
+    "message": "canvia la vista prèvia i la font"
+  },
+  "toggleSidebar": {
+    "message": "Canvia la barra lateral"
+  },
+  "closePanel": {
+    "message": "Tancar"
+  },
+  "restore": {
+    "message": "Sortir de la vista prèvia"
+  },
+  "previewTab": {
+    "message": "Previsualitza aquesta pàgina"
+  },
+  "setupFileTitle": {
+    "message": "Markdown fitxers oberts al navegador"
+  },
+  "fileAccessOn": {
+    "message": "L'accés al fitxer està activat. Un fitxer .md obert o deixat caure en una pestanya es visualitza immediatament."
+  },
+  "fileAccessOff": {
+    "message": "L'accés al fitxer està desactivat. Utilitzeu Obre fitxer a dalt o activeu-lo per previsualitzar els fitxers oberts en una pestanya."
+  },
+  "extensionSettings": {
+    "message": "Obriu la configuració de l'extensió"
+  },
+  "fileStep1": {
+    "message": "Feu clic a Obre la configuració de l'extensió."
+  },
+  "fileStep2": {
+    "message": "Activeu \"Permetre l'accés als URL dels fitxers\"."
+  },
+  "fileStep3": {
+    "message": "Torneu a carregar la pestanya que mostra el vostre fitxer .md."
+  },
+  "fileHelpImage": {
+    "message": "L'interruptor \"Permetre l'accés als URL dels fitxers\" a la pàgina de detalls de l'extensió"
+  },
+  "autoFileTitle": {
+    "message": "Previsualitza els fitxers locals automàticament"
+  },
+  "autoFileBody": {
+    "message": "Desactiveu aquesta opció per previsualitzar només quan feu clic a la icona de la barra d'eines."
+  },
+  "githubRawTitle": {
+    "message": "Previsualitza automàticament les pàgines en brut GitHub"
+  },
+  "githubRawBody": {
+    "message": "S'aplica a raw.githubusercontent.com i gist.githubusercontent.com. El navegador us demana que confirmeu."
+  },
+  "autoSite": {
+    "message": "Previsualitzeu sempre Markdown en aquest lloc — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Sense títol"
+  },
+  "pastedDocument": {
+    "message": "Enganxat Markdown"
+  },
+  "sampleName": {
+    "message": "Mostra.md"
+  },
+  "checking": {
+    "message": "S'està comprovant aquesta pestanya..."
+  },
+  "loading": {
+    "message": "Llegint el document..."
+  },
+  "ready": {
+    "message": "Aquesta pàgina és Markdown i es pot previsualitzar."
+  },
+  "viewing": {
+    "message": "Aquesta pàgina es mostra al lector."
+  },
+  "readerOpen": {
+    "message": "Aquesta pestanya és el lector Markdown."
+  },
+  "unavailable": {
+    "message": "No hi ha cap Markdown en aquesta pàgina. Obriu el lector per triar un fitxer o enganxar text."
+  },
+  "blocked": {
+    "message": "El navegador no permet extensions en aquesta pàgina. Obriu el lector per triar un fitxer."
+  },
+  "restricted": {
+    "message": "El navegador amaga aquesta pàgina de les extensions. Si és un fitxer local, activeu \"Permetre l'accés als URL dels fitxers\" o obriu el fitxer al lector."
+  },
+  "notText": {
+    "message": "Aquesta pàgina no és text Markdown. A GitHub o GitLab, obriu primer l'enllaç Raw."
+  },
+  "downloaded": {
+    "message": "El servidor envia aquest fitxer com a descàrrega. Obriu el fitxer descarregat al lector."
+  },
+  "tooLarge": {
+    "message": "Aquest document té més de 2 MB."
+  },
+  "readFailed": {
+    "message": "No s'ha pogut llegir el document. Proveu d'obrir-lo de nou."
+  },
+  "fileReadFailed": {
+    "message": "El navegador no ha pogut llegir aquest fitxer. Obriu-lo des del lector."
+  },
+  "previewFailed": {
+    "message": "La previsualització no s'ha pogut obrir. Torneu a carregar la pestanya i torneu-ho a provar."
+  },
+  "pageChanged": {
+    "message": "La pàgina ha canviat. Torna a obrir aquesta finestra emergent."
+  },
+  "noMarkdownInFolder": {
+    "message": "Aquesta carpeta no té fitxers Markdown."
+  },
+  "permissionNeeded": {
+    "message": "El navegador no ha concedit accés. Torna a triar el fitxer o la carpeta."
+  },
+  "alert_note": {
+    "message": "Nota"
+  },
+  "alert_tip": {
+    "message": "Consell"
+  },
+  "alert_important": {
+    "message": "Important"
+  },
+  "alert_warning": {
+    "message": "Avís"
+  },
+  "alert_caution": {
+    "message": "Precaució"
+  },
+  "imageHidden": {
+    "message": "La imatge no s'ha carregat"
+  },
+  "imageUnavailable": {
+    "message": "Imatge no disponible"
+  },
+  "imageNeedsFolder": {
+    "message": "Obriu la carpeta per mostrar aquesta imatge"
+  },
+  "linkNeedsFolder": {
+    "message": "Obriu la carpeta per seguir els enllaços entre documents."
+  },
+  "linkNotMarkdown": {
+    "message": "Aquest enllaç no apunta a un fitxer Markdown."
+  },
+  "linkMissing": {
+    "message": "El fitxer enllaçat no s'ha trobat en aquesta carpeta."
+  },
+  "tableLabel": {
+    "message": "Taula desplaçable"
+  },
+  "copyCode": {
+    "message": "Copia el codi"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "codeSelected": {
+    "message": "Seleccionat. Premeu Ctrl+C per copiar."
+  },
+  "headingLink": {
+    "message": "Enllaç a la secció — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Redueix la secció — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Amplia la secció — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Matèria frontal"
+  },
+  "diagramFailed": {
+    "message": "Aquest diagrama no s'ha pogut dibuixar."
+  },
+  "downloadStarted": {
+    "message": "La descàrrega ha començat."
+  },
+  "documentActionFailed": {
+    "message": "Això no va funcionar. Comproveu els permisos del navegador i torneu-ho a provar."
+  },
+  "documentStats": {
+    "message": "Paraules $WORDS$ · Temps de lectura $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Vista prèvia de Markdown al Traductor de Google"
+  },
+  "translateExampleLanguage": {
+    "message": "ca"
+  },
+  "translateExample": {
+    "message": "## Notes de publicació\n\n- **Proveu l'exemple** `demo`\n\n> Revisa primer"
+  },
+  "translatePreviewGroup": {
+    "message": "Vista prèvia de Markdown"
+  },
+  "translatePreviewSource": {
+    "message": "Vista prèvia de la font Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Previsualitza la traducció Markdown"
+  },
+  "translateTab": {
+    "message": "Enganxeu Markdown en mode de text. Els interruptors de previsualització apareixen sota la font i la traducció."
+  },
+  "sampleDocument": {
+    "message": "# Visor de Markdown\n\nLlegiu Markdown al vostre navegador. Obriu un fitxer o carpeta, o enganxeu text a la pàgina d'inici.\n\n## Obre el fitxer\n\n> [!TIP]\n> Utilitzeu la barra d'eines per canviar entre la vista prèvia i la font.\n\n## Tasques i tasques\n\n- [x] Instal·leu l'extensió\n- [ ] Obre un document\n\n| Veure | Markdown |\n| --- | --- |\n| Vista prèvia | Document formatat |\n| Codi font | Original Markdown |\n\n## Codi\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Esquemes\n\n```mermaid\nflowchart LR\n  A[\"Obre el fitxer\"] --> B[\"Vista prèvia\"]\n```\n\n## Matemàtiques\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Imatges\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Notes a peu de pàgina\n\nAquesta és una nota a peu de pàgina.[^1]\n\n[^1]: Feu clic al número per tornar al text.\n"
+  },
+  "syncScroll": {
+    "message": "Sincronitza el desplaçament"
+  },
+  "lineNumbers": {
+    "message": "Números de línia"
+  },
+  "save": {
+    "message": "Desa"
+  },
+  "saveLocal": {
+    "message": "Desa al fitxer (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Desat al fitxer"
+  },
+  "unsavedChanges": {
+    "message": "Canvis sense desar"
+  },
+  "openWebsite": {
+    "message": "Lloc web ↗"
+  },
+  "openSiteMore": {
+    "message": "Editor complet ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Obre markdownviewer.org per a més eines d’edició i exportació"
+  },
+  "translateDocument": {
+    "message": "Tradueix a Google Traductor"
+  }
+}

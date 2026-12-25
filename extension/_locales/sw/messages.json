@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Ukurasa → Fungua msomaji"
+  },
+  "copyPage": {
+    "message": "Ukurasa · Nakili Markdown"
+  },
+  "copyAI": {
+    "message": "Nakili → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Uteuzi · Nakili Markdown"
+  },
+  "selectionAI": {
+    "message": "Uteuzi · Nakili → AI"
+  },
+  "clipFailed": {
+    "message": "Ubadilishaji umeshindikana"
+  },
+  "clipHint": {
+    "message": "Ukurasa → Markdown"
+  },
+  "name": {
+    "message": "Kitazamaji na Kihariri cha Markdown – Faili na Wavuti"
+  },
+  "readerName": {
+    "message": "Kitazamaji cha Markdown"
+  },
+  "toggleTask": {
+    "message": "Geuza jukumu"
+  },
+  "description": {
+    "message": "Soma, hariri na uhifadhi faili za .md, folda, kurasa ghafi na Google Tafsiri. Nambari za mistari, Mermaid, hisabati na hali ya giza."
+  },
+  "welcomeTagline": {
+    "message": "Soma Markdown faili, folda na viungo ghafi kwenye kivinjari."
+  },
+  "dropTitle": {
+    "message": "Dondosha faili Markdown au folda hapa"
+  },
+  "dropHint": {
+    "message": "Faili hubaki kwenye kompyuta yako. Hakuna kinachopakiwa."
+  },
+  "open": {
+    "message": "Fungua"
+  },
+  "openFile": {
+    "message": "Fungua faili"
+  },
+  "openOptions": {
+    "message": "Njia zaidi za kufungua"
+  },
+  "openFolder": {
+    "message": "Fungua folda"
+  },
+  "openReader": {
+    "message": "Fungua msomaji"
+  },
+  "openSample": {
+    "message": "Tazama sampuli"
+  },
+  "home": {
+    "message": "Anza ukurasa"
+  },
+  "paste": {
+    "message": "Bandika Markdown"
+  },
+  "pasteHint": {
+    "message": "Bandika Markdown hapa ili kuifungua"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "recent": {
+    "message": "Ilifunguliwa mwisho"
+  },
+  "reopen": {
+    "message": "Fungua upya"
+  },
+  "outline": {
+    "message": "Yaliyomo"
+  },
+  "documents": {
+    "message": "Nyaraka"
+  },
+  "closeDocument": {
+    "message": "Funga hati"
+  },
+  "removeDocument": {
+    "message": "Funga hati — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Tazama"
+  },
+  "preview": {
+    "message": "Hakiki"
+  },
+  "split": {
+    "message": "Ubavu kwa ubavu"
+  },
+  "resizeSplit": {
+    "message": "Badilisha ukubwa wa chanzo na uhakiki"
+  },
+  "source": {
+    "message": "Chanzo"
+  },
+  "appearance": {
+    "message": "Muonekano"
+  },
+  "theme": {
+    "message": "Mandhari"
+  },
+  "system": {
+    "message": "Mfumo"
+  },
+  "light": {
+    "message": "Mwanga"
+  },
+  "dark": {
+    "message": "Giza"
+  },
+  "documentStyle": {
+    "message": "Mtindo"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sepia"
+  },
+  "width": {
+    "message": "Upana"
+  },
+  "comfortable": {
+    "message": "Kawaida"
+  },
+  "wide": {
+    "message": "Kwa upana"
+  },
+  "fullWidth": {
+    "message": "Imejaa"
+  },
+  "fontSize": {
+    "message": "Ukubwa wa maandishi"
+  },
+  "fontSmaller": {
+    "message": "Maandishi madogo"
+  },
+  "fontLarger": {
+    "message": "Maandishi makubwa zaidi"
+  },
+  "remoteImages": {
+    "message": "Pakia picha kutoka kwa wavuti"
+  },
+  "autoReload": {
+    "message": "Onyesha upya faili inapobadilika"
+  },
+  "autoReloadOn": {
+    "message": "Husasisha faili inapobadilika"
+  },
+  "documentTools": {
+    "message": "Nakili na usafirishaji"
+  },
+  "copyMarkdown": {
+    "message": "Nakili Markdown"
+  },
+  "copyRichText": {
+    "message": "Nakili kama maandishi tajiri"
+  },
+  "saveMarkdown": {
+    "message": "Pakua Markdown"
+  },
+  "saveHtml": {
+    "message": "Pakua HTML"
+  },
+  "print": {
+    "message": "Chapisha au uhifadhi kama PDF"
+  },
+  "shortcutHint": {
+    "message": "swichi hakikisho na chanzo"
+  },
+  "toggleSidebar": {
+    "message": "Geuza utepe"
+  },
+  "closePanel": {
+    "message": "Funga"
+  },
+  "restore": {
+    "message": "Ondoka onyesho la kukagua"
+  },
+  "previewTab": {
+    "message": "Hakiki ukurasa huu"
+  },
+  "setupFileTitle": {
+    "message": "Markdown faili zilizofunguliwa kwenye kivinjari"
+  },
+  "fileAccessOn": {
+    "message": "Ufikiaji wa faili umewashwa. Faili ya .md iliyofunguliwa au kudondoshwa kwenye kichupo hutazamwa mara moja."
+  },
+  "fileAccessOff": {
+    "message": "Ufikiaji wa faili umezimwa. Tumia Fungua faili hapo juu, au uiwashe ili kuhakiki faili zilizofunguliwa kwenye kichupo."
+  },
+  "extensionSettings": {
+    "message": "Fungua mipangilio ya kiendelezi"
+  },
+  "fileStep1": {
+    "message": "Bofya Fungua mipangilio ya kiendelezi."
+  },
+  "fileStep2": {
+    "message": "Washa \"Ruhusu ufikiaji wa URL za faili\"."
+  },
+  "fileStep3": {
+    "message": "Pakia upya kichupo kinachoonyesha faili yako ya .md."
+  },
+  "fileHelpImage": {
+    "message": "Swichi ya \"Ruhusu ufikiaji wa URL za faili\" kwenye ukurasa wa maelezo ya kiendelezi"
+  },
+  "autoFileTitle": {
+    "message": "Hakiki faili za ndani kiotomatiki"
+  },
+  "autoFileBody": {
+    "message": "Zima hii ili kuhakiki tu unapobofya ikoni ya upau wa vidhibiti."
+  },
+  "githubRawTitle": {
+    "message": "Hakiki kurasa GitHub kiotomatiki"
+  },
+  "githubRawBody": {
+    "message": "Inatumika kwa raw.githubusercontent.com na gist.githubusercontent.com. Kivinjari kinakuuliza uthibitishe."
+  },
+  "autoSite": {
+    "message": "Chungulia Markdown kila wakati kwenye tovuti hii — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Haina jina"
+  },
+  "pastedDocument": {
+    "message": "Imebandikwa Markdown"
+  },
+  "sampleName": {
+    "message": "Sampuli.md"
+  },
+  "checking": {
+    "message": "Inakagua kichupo hiki..."
+  },
+  "loading": {
+    "message": "Kusoma hati…"
+  },
+  "ready": {
+    "message": "Ukurasa huu ni Markdown na unaweza kuchunguliwa."
+  },
+  "viewing": {
+    "message": "Ukurasa huu unaonyeshwa katika msomaji."
+  },
+  "readerOpen": {
+    "message": "Kichupo hiki ndicho kisomaji cha Markdown."
+  },
+  "unavailable": {
+    "message": "Hakuna Markdown kwenye ukurasa huu. Fungua kisomaji ili kuchagua faili au ubandike maandishi."
+  },
+  "blocked": {
+    "message": "Kivinjari hakiruhusu viendelezi kwenye ukurasa huu. Fungua kisomaji ili kuchagua faili badala yake."
+  },
+  "restricted": {
+    "message": "Kivinjari huficha ukurasa huu kutoka kwa viendelezi. Ikiwa ni faili ya ndani, washa \"Ruhusu ufikiaji wa URL za faili\", au fungua faili katika kisomaji."
+  },
+  "notText": {
+    "message": "Ukurasa huu si maandishi Markdown. Kwenye GitHub au GitLab, fungua kiungo Kibichi kwanza."
+  },
+  "downloaded": {
+    "message": "Seva hutuma faili hii kama upakuaji. Fungua faili iliyopakuliwa katika msomaji."
+  },
+  "tooLarge": {
+    "message": "Hati hii ni kubwa kuliko MB 2."
+  },
+  "readFailed": {
+    "message": "Hati haikuweza kusomeka. Jaribu kuifungua tena."
+  },
+  "fileReadFailed": {
+    "message": "Kivinjari hakikuweza kusoma faili hii. Fungua kutoka kwa msomaji badala yake."
+  },
+  "previewFailed": {
+    "message": "Onyesho la kukagua halikuweza kufunguka. Pakia upya kichupo na ujaribu tena."
+  },
+  "pageChanged": {
+    "message": "Ukurasa ulibadilika. Fungua kidukizo hiki tena."
+  },
+  "noMarkdownInFolder": {
+    "message": "Folda hii haina faili Markdown."
+  },
+  "permissionNeeded": {
+    "message": "Kivinjari hakikutoa ufikiaji. Chagua faili au folda tena."
+  },
+  "alert_note": {
+    "message": "Kumbuka"
+  },
+  "alert_tip": {
+    "message": "Kidokezo"
+  },
+  "alert_important": {
+    "message": "Muhimu"
+  },
+  "alert_warning": {
+    "message": "Onyo"
+  },
+  "alert_caution": {
+    "message": "Tahadhari"
+  },
+  "imageHidden": {
+    "message": "Picha haijapakiwa"
+  },
+  "imageUnavailable": {
+    "message": "Picha haipatikani"
+  },
+  "imageNeedsFolder": {
+    "message": "Fungua folda ili kuonyesha picha hii"
+  },
+  "linkNeedsFolder": {
+    "message": "Fungua folda ili kufuata viungo kati ya hati."
+  },
+  "linkNotMarkdown": {
+    "message": "Kiungo hiki hakielekezi kwenye faili ya Markdown."
+  },
+  "linkMissing": {
+    "message": "Faili iliyounganishwa haikupatikana kwenye folda hii."
+  },
+  "tableLabel": {
+    "message": "Jedwali linaloweza kusogezwa"
+  },
+  "copyCode": {
+    "message": "Nakili msimbo"
+  },
+  "copied": {
+    "message": "Imenakiliwa"
+  },
+  "codeSelected": {
+    "message": "Imechaguliwa. Bonyeza Ctrl+C ili kunakili."
+  },
+  "headingLink": {
+    "message": "Unganisha kwa sehemu — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Kunja sehemu — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Panua sehemu — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Jambo la mbele"
+  },
+  "diagramFailed": {
+    "message": "Mchoro huu haukuweza kuchorwa."
+  },
+  "downloadStarted": {
+    "message": "Upakuaji umeanza."
+  },
+  "documentActionFailed": {
+    "message": "Hiyo haikufanya kazi. Angalia ruhusa za kivinjari na ujaribu tena."
+  },
+  "documentStats": {
+    "message": "Maneno $WORDS$ · Wakati wa kusoma $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown onyesho la kukagua katika Google Tafsiri"
+  },
+  "translateExampleLanguage": {
+    "message": "sw"
+  },
+  "translateExample": {
+    "message": "## Toa maelezo\n\n- **Jaribu mfano** `demo`\n\n> Kagua kwanza"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown onyesho la kukagua"
+  },
+  "translatePreviewSource": {
+    "message": "Hakiki chanzo Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Hakiki tafsiri Markdown"
+  },
+  "translateTab": {
+    "message": "Bandika Markdown katika hali ya Maandishi. Onyesho la kukagua swichi huonekana chini ya chanzo na tafsiri."
+  },
+  "sampleDocument": {
+    "message": "# Kitazamaji cha Markdown\n\nSoma Markdown katika kivinjari chako. Fungua faili au folda, au ubandike maandishi kwenye ukurasa wa mwanzo.\n\n## Fungua faili\n\n> [!TIP]\n> Tumia upau wa vidhibiti kubadili kati ya onyesho la kukagua na chanzo.\n\n## Kazi na meza\n\n- [x] Sakinisha kiendelezi\n- [ ] Fungua hati\n\n| Tazama | Markdown |\n| --- | --- |\n| Hakiki | Hati iliyoumbizwa |\n| Chanzo | Asili Markdown |\n\n## Kanuni\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Michoro\n\n```mermaid\nflowchart LR\n  A[\"Fungua faili\"] --> B[\"Hakiki\"]\n```\n\n## Hisabati\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Picha\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Tanbihi\n\nHii ni tanbihi.[^1]\n\n[^1]: Bofya nambari ili kurudi kwenye maandishi.\n"
+  },
+  "syncScroll": {
+    "message": "Sogeza pamoja"
+  },
+  "lineNumbers": {
+    "message": "Nambari za mistari"
+  },
+  "save": {
+    "message": "Hifadhi"
+  },
+  "saveLocal": {
+    "message": "Hifadhi kwenye faili (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Imehifadhiwa kwenye faili"
+  },
+  "unsavedChanges": {
+    "message": "Mabadiliko ambayo hayajahifadhiwa"
+  },
+  "openWebsite": {
+    "message": "Tovuti ↗"
+  },
+  "openSiteMore": {
+    "message": "Kihariri Kamili ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Fungua markdownviewer.org kwa zana zaidi za kuhariri na kuhamisha"
+  },
+  "translateDocument": {
+    "message": "Tafsiri katika Google Tafsiri"
+  }
+}

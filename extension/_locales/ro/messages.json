@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Pagină → Deschide cititorul"
+  },
+  "copyPage": {
+    "message": "Pagină · Copiați Markdown"
+  },
+  "copyAI": {
+    "message": "Copiază → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Selecție · Copiați Markdown"
+  },
+  "selectionAI": {
+    "message": "Selecție · Copiază → AI"
+  },
+  "clipFailed": {
+    "message": "Conversia a eșuat"
+  },
+  "clipHint": {
+    "message": "Pagină → Markdown"
+  },
+  "name": {
+    "message": "Markdown Vizualizator și Editor – Fișiere, Web"
+  },
+  "readerName": {
+    "message": "Markdown Vizualizator"
+  },
+  "toggleTask": {
+    "message": "Comutați sarcina"
+  },
+  "description": {
+    "message": "Citiți, editați și salvați fișiere .md, foldere, pagini raw și Google Traducere. Numere de linie, Mermaid și mod întunecat."
+  },
+  "welcomeTagline": {
+    "message": "Citiți fișierele, folderele și linkurile brute Markdown în browser."
+  },
+  "dropTitle": {
+    "message": "Aruncă fișierele Markdown sau un folder aici"
+  },
+  "dropHint": {
+    "message": "Fișierele rămân pe computer. Nu este încărcat nimic."
+  },
+  "open": {
+    "message": "Deschide"
+  },
+  "openFile": {
+    "message": "Deschideți fișierul"
+  },
+  "openOptions": {
+    "message": "Mai multe moduri de deschidere"
+  },
+  "openFolder": {
+    "message": "Deschide folderul"
+  },
+  "openReader": {
+    "message": "Deschide cititorul"
+  },
+  "openSample": {
+    "message": "Vizualizați eșantionul"
+  },
+  "home": {
+    "message": "Pagina de pornire"
+  },
+  "paste": {
+    "message": "Lipiți Markdown"
+  },
+  "pasteHint": {
+    "message": "Lipiți Markdown aici pentru a-l deschide"
+  },
+  "cancel": {
+    "message": "Anula"
+  },
+  "recent": {
+    "message": "Ultima deschidere"
+  },
+  "reopen": {
+    "message": "Redeschide"
+  },
+  "outline": {
+    "message": "Cuprins"
+  },
+  "documents": {
+    "message": "Documente"
+  },
+  "closeDocument": {
+    "message": "Închideți documentul"
+  },
+  "removeDocument": {
+    "message": "Închideți documentul — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Vedere"
+  },
+  "preview": {
+    "message": "Previzualizare"
+  },
+  "split": {
+    "message": "Alăturat"
+  },
+  "resizeSplit": {
+    "message": "Redimensionați sursa și previzualizați"
+  },
+  "source": {
+    "message": "Sursă"
+  },
+  "appearance": {
+    "message": "Aspect"
+  },
+  "theme": {
+    "message": "Temă"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Aprinde"
+  },
+  "dark": {
+    "message": "Întuneric"
+  },
+  "documentStyle": {
+    "message": "Stil"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sepia"
+  },
+  "width": {
+    "message": "Lăţime"
+  },
+  "comfortable": {
+    "message": "Normal"
+  },
+  "wide": {
+    "message": "Lat"
+  },
+  "fullWidth": {
+    "message": "Deplin"
+  },
+  "fontSize": {
+    "message": "Dimensiunea textului"
+  },
+  "fontSmaller": {
+    "message": "Text mai mic"
+  },
+  "fontLarger": {
+    "message": "Text mai mare"
+  },
+  "remoteImages": {
+    "message": "Încărcați imagini de pe web"
+  },
+  "autoReload": {
+    "message": "Actualizează când fișierul se schimbă"
+  },
+  "autoReloadOn": {
+    "message": "Se reîmprospătează când fișierul se modifică"
+  },
+  "documentTools": {
+    "message": "Copiați și exportați"
+  },
+  "copyMarkdown": {
+    "message": "Copiați Markdown"
+  },
+  "copyRichText": {
+    "message": "Copiați ca text îmbogățit"
+  },
+  "saveMarkdown": {
+    "message": "Descărcați Markdown"
+  },
+  "saveHtml": {
+    "message": "Descărcați HTML"
+  },
+  "print": {
+    "message": "Imprimați sau salvați ca PDF"
+  },
+  "shortcutHint": {
+    "message": "comută previzualizarea și sursa"
+  },
+  "toggleSidebar": {
+    "message": "Comutați bara laterală"
+  },
+  "closePanel": {
+    "message": "Aproape"
+  },
+  "restore": {
+    "message": "Ieșiți din previzualizare"
+  },
+  "previewTab": {
+    "message": "Previzualizează această pagină"
+  },
+  "setupFileTitle": {
+    "message": "Markdown fișierele deschise în browser"
+  },
+  "fileAccessOn": {
+    "message": "Accesul la fișiere este activat. Un fișier .md deschis sau aruncat într-o filă este previzualizat imediat."
+  },
+  "fileAccessOff": {
+    "message": "Accesul la fișier este dezactivat. Utilizați Deschideți fișierul de mai sus sau activați-l pentru a previzualiza fișierele deschise într-o filă."
+  },
+  "extensionSettings": {
+    "message": "Deschideți setările extensiei"
+  },
+  "fileStep1": {
+    "message": "Faceți clic pe Deschideți setările extensiei."
+  },
+  "fileStep2": {
+    "message": "Activați „Permiteți accesul la adresele URL ale fișierelor”."
+  },
+  "fileStep3": {
+    "message": "Reîncărcați fila care arată fișierul dvs. .md."
+  },
+  "fileHelpImage": {
+    "message": "Comutatorul „Permiteți accesul la adresele URL ale fișierelor” de pe pagina cu detaliile extensiei"
+  },
+  "autoFileTitle": {
+    "message": "Previzualizează automat fișierele locale"
+  },
+  "autoFileBody": {
+    "message": "Dezactivați această opțiune pentru a previzualiza numai când faceți clic pe pictograma barei de instrumente."
+  },
+  "githubRawTitle": {
+    "message": "Previzualizează automat paginile brute GitHub"
+  },
+  "githubRawBody": {
+    "message": "Se aplică pentru raw.githubusercontent.com și gist.githubusercontent.com. Browserul vă cere să confirmați."
+  },
+  "autoSite": {
+    "message": "Previzualizează întotdeauna Markdown pe acest site — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Fără titlu"
+  },
+  "pastedDocument": {
+    "message": "Inserat Markdown"
+  },
+  "sampleName": {
+    "message": "Sample.md"
+  },
+  "checking": {
+    "message": "Se verifică această filă..."
+  },
+  "loading": {
+    "message": "Citind documentul..."
+  },
+  "ready": {
+    "message": "Această pagină este Markdown și poate fi previzualizată."
+  },
+  "viewing": {
+    "message": "Această pagină este afișată în cititor."
+  },
+  "readerOpen": {
+    "message": "Această filă este cititorul Markdown."
+  },
+  "unavailable": {
+    "message": "Nu există Markdown pe această pagină. Deschideți cititorul pentru a alege un fișier sau pentru a lipi text."
+  },
+  "blocked": {
+    "message": "Browserul nu permite extensii pe această pagină. Deschideți cititorul pentru a alege un fișier."
+  },
+  "restricted": {
+    "message": "Browserul ascunde această pagină de extensii. Dacă este un fișier local, activați „Permiteți accesul la adresele URL ale fișierelor” sau deschideți fișierul în cititor."
+  },
+  "notText": {
+    "message": "Această pagină nu este text Markdown. Pe GitHub sau GitLab, deschideți mai întâi linkul Raw."
+  },
+  "downloaded": {
+    "message": "Serverul trimite acest fișier ca descărcare. Deschideți fișierul descărcat în cititor."
+  },
+  "tooLarge": {
+    "message": "Acest document este mai mare de 2 MB."
+  },
+  "readFailed": {
+    "message": "Documentul nu a putut fi citit. Încercați să o deschideți din nou."
+  },
+  "fileReadFailed": {
+    "message": "Browserul nu a putut citi acest fișier. Deschideți-l de la cititor."
+  },
+  "previewFailed": {
+    "message": "Previzualizarea nu s-a putut deschide. Reîncărcați fila și încercați din nou."
+  },
+  "pageChanged": {
+    "message": "Pagina s-a schimbat. Deschideți din nou această fereastră pop-up."
+  },
+  "noMarkdownInFolder": {
+    "message": "Acest folder nu are fișiere Markdown."
+  },
+  "permissionNeeded": {
+    "message": "Browserul nu a permis accesul. Alegeți din nou fișierul sau folderul."
+  },
+  "alert_note": {
+    "message": "Nota"
+  },
+  "alert_tip": {
+    "message": "Sfat"
+  },
+  "alert_important": {
+    "message": "Important"
+  },
+  "alert_warning": {
+    "message": "Avertizare"
+  },
+  "alert_caution": {
+    "message": "Atenţie"
+  },
+  "imageHidden": {
+    "message": "Imaginea nu s-a încărcat"
+  },
+  "imageUnavailable": {
+    "message": "Imaginea nu este disponibilă"
+  },
+  "imageNeedsFolder": {
+    "message": "Deschideți folderul pentru a afișa această imagine"
+  },
+  "linkNeedsFolder": {
+    "message": "Deschideți folderul pentru a urmări legăturile dintre documente."
+  },
+  "linkNotMarkdown": {
+    "message": "Acest link nu indică un fișier Markdown."
+  },
+  "linkMissing": {
+    "message": "Fișierul legat nu a fost găsit în acest folder."
+  },
+  "tableLabel": {
+    "message": "Tabel derulabil"
+  },
+  "copyCode": {
+    "message": "Copiați codul"
+  },
+  "copied": {
+    "message": "Copiat"
+  },
+  "codeSelected": {
+    "message": "Selectat. Apăsați Ctrl+C pentru a copia."
+  },
+  "headingLink": {
+    "message": "Link către secțiune — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Restrângeți secțiunea — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Extindeți secțiunea — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Materia frontală"
+  },
+  "diagramFailed": {
+    "message": "Această diagramă nu a putut fi desenată."
+  },
+  "downloadStarted": {
+    "message": "Descărcarea a început."
+  },
+  "documentActionFailed": {
+    "message": "Asta nu a mers. Verificați permisiunile browserului și încercați din nou."
+  },
+  "documentStats": {
+    "message": "Cuvinte $WORDS$ · Timp de lectură $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown previzualizare în Google Translate"
+  },
+  "translateExampleLanguage": {
+    "message": "ro"
+  },
+  "translateExample": {
+    "message": "## Note de lansare\n\n- **Încercați exemplul** `demo`\n\n> Revizuiește mai întâi"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown previzualizare"
+  },
+  "translatePreviewSource": {
+    "message": "Sursa de previzualizare Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Previzualizează traducerea Markdown"
+  },
+  "translateTab": {
+    "message": "Lipiți Markdown în modul Text. Comutatoarele de previzualizare apar sub sursă și traducere."
+  },
+  "sampleDocument": {
+    "message": "# Markdown Vizualizator\n\nCitiți Markdown în browser. Deschideți un fișier sau dosar sau inserați text pe pagina de pornire.\n\n## Deschideți fișierul\n\n> [!TIP]\n> Utilizați bara de instrumente pentru a comuta între previzualizare și sursă.\n\n## Sarcini și tabele\n\n- [x] Instalați extensia\n- [ ] Deschide un document\n\n| Vedere | Markdown |\n| --- | --- |\n| Previzualizare | Document formatat |\n| Sursă | Original Markdown |\n\n## Cod\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Diagrame\n\n```mermaid\nflowchart LR\n  A[\"Deschideți fișierul\"] --> B[\"Previzualizare\"]\n```\n\n## Matematică\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Imagini\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Note de subsol\n\nAceasta este o notă de subsol.[^1]\n\n[^1]: Faceți clic pe număr pentru a reveni la text.\n"
+  },
+  "syncScroll": {
+    "message": "Derulare sincronizată"
+  },
+  "lineNumbers": {
+    "message": "Numere de linie"
+  },
+  "save": {
+    "message": "Salvează"
+  },
+  "saveLocal": {
+    "message": "Salvează în fișier (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Salvat în fișier"
+  },
+  "unsavedChanges": {
+    "message": "Modificări nesalvate"
+  },
+  "openWebsite": {
+    "message": "Site web ↗"
+  },
+  "openSiteMore": {
+    "message": "Editor complet ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Deschideți markdownviewer.org pentru mai multe instrumente de editare"
+  },
+  "translateDocument": {
+    "message": "Traduceți în Google Traducere"
+  }
+}

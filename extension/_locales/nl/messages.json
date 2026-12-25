@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Pagina → Lezer openen"
+  },
+  "copyPage": {
+    "message": "Pagina · Kopieer Markdown"
+  },
+  "copyAI": {
+    "message": "Kopiëren → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Selectie · Kopieer Markdown"
+  },
+  "selectionAI": {
+    "message": "Selectie · Kopiëren → AI"
+  },
+  "clipFailed": {
+    "message": "Conversie mislukt"
+  },
+  "clipHint": {
+    "message": "Pagina → Markdown"
+  },
+  "name": {
+    "message": "Markdown Viewer & Editor – Bestanden, Web & Vertaler"
+  },
+  "readerName": {
+    "message": "Markdown-viewer"
+  },
+  "toggleTask": {
+    "message": "Taak wisselen"
+  },
+  "description": {
+    "message": "Lees, bewerk en bewaar .md-bestanden, mappen, raw pagina’s en Google Translate. Regelnummers, Mermaid, wiskunde en donkere modus."
+  },
+  "welcomeTagline": {
+    "message": "Lees Markdown bestanden, mappen en onbewerkte links in de browser."
+  },
+  "dropTitle": {
+    "message": "Zet hier Markdown-bestanden of een map neer"
+  },
+  "dropHint": {
+    "message": "Bestanden blijven op uw computer staan. Er wordt niets geüpload."
+  },
+  "open": {
+    "message": "Open"
+  },
+  "openFile": {
+    "message": "Bestand openen"
+  },
+  "openOptions": {
+    "message": "Meer manieren om te openen"
+  },
+  "openFolder": {
+    "message": "Map openen"
+  },
+  "openReader": {
+    "message": "Lezer openen"
+  },
+  "openSample": {
+    "message": "Bekijk het voorbeeld"
+  },
+  "home": {
+    "message": "Startpagina"
+  },
+  "paste": {
+    "message": "Plak Markdown"
+  },
+  "pasteHint": {
+    "message": "Plak Markdown hier om het te openen"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "recent": {
+    "message": "Laatst geopend"
+  },
+  "reopen": {
+    "message": "Heropenen"
+  },
+  "outline": {
+    "message": "Inhoud"
+  },
+  "documents": {
+    "message": "Documenten"
+  },
+  "closeDocument": {
+    "message": "Document sluiten"
+  },
+  "removeDocument": {
+    "message": "Document sluiten — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Weergave"
+  },
+  "preview": {
+    "message": "Voorbeeld"
+  },
+  "split": {
+    "message": "Naast elkaar"
+  },
+  "resizeSplit": {
+    "message": "Formaat van bron en voorbeeld wijzigen"
+  },
+  "source": {
+    "message": "Bron"
+  },
+  "appearance": {
+    "message": "Verschijning"
+  },
+  "theme": {
+    "message": "Thema"
+  },
+  "system": {
+    "message": "Systeem"
+  },
+  "light": {
+    "message": "Licht"
+  },
+  "dark": {
+    "message": "Donker"
+  },
+  "documentStyle": {
+    "message": "Stijl"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sepia"
+  },
+  "width": {
+    "message": "Breedte"
+  },
+  "comfortable": {
+    "message": "Normaal"
+  },
+  "wide": {
+    "message": "Breed"
+  },
+  "fullWidth": {
+    "message": "Vol"
+  },
+  "fontSize": {
+    "message": "Tekstgrootte"
+  },
+  "fontSmaller": {
+    "message": "Kleinere tekst"
+  },
+  "fontLarger": {
+    "message": "Grotere tekst"
+  },
+  "remoteImages": {
+    "message": "Afbeeldingen van internet laden"
+  },
+  "autoReload": {
+    "message": "Vernieuwen wanneer het bestand verandert"
+  },
+  "autoReloadOn": {
+    "message": "Vernieuwt wanneer het bestand verandert"
+  },
+  "documentTools": {
+    "message": "Kopiëren en exporteren"
+  },
+  "copyMarkdown": {
+    "message": "Kopieer Markdown"
+  },
+  "copyRichText": {
+    "message": "Kopieer als rich-text"
+  },
+  "saveMarkdown": {
+    "message": "Download Markdown"
+  },
+  "saveHtml": {
+    "message": "HTML downloaden"
+  },
+  "print": {
+    "message": "Afdrukken of opslaan als PDF"
+  },
+  "shortcutHint": {
+    "message": "schakelt tussen voorbeeld en bron"
+  },
+  "toggleSidebar": {
+    "message": "Zijbalk schakelen"
+  },
+  "closePanel": {
+    "message": "Dichtbij"
+  },
+  "restore": {
+    "message": "Voorbeeld afsluiten"
+  },
+  "previewTab": {
+    "message": "Bekijk een voorbeeld van deze pagina"
+  },
+  "setupFileTitle": {
+    "message": "Markdown-bestanden geopend in de browser"
+  },
+  "fileAccessOn": {
+    "message": "Bestandstoegang is ingeschakeld. Van een .md-bestand dat wordt geopend of op een tabblad wordt geplaatst, wordt meteen een voorbeeld weergegeven."
+  },
+  "fileAccessOff": {
+    "message": "Bestandstoegang is uitgeschakeld. Gebruik Bestand openen hierboven of schakel dit in om een ​​voorbeeld te bekijken van bestanden die op een tabblad zijn geopend."
+  },
+  "extensionSettings": {
+    "message": "Extensie-instellingen openen"
+  },
+  "fileStep1": {
+    "message": "Klik op Extensie-instellingen openen."
+  },
+  "fileStep2": {
+    "message": "Schakel 'Toegang tot bestands-URL's toestaan' in."
+  },
+  "fileStep3": {
+    "message": "Laad het tabblad opnieuw dat uw MD-bestand toont."
+  },
+  "fileHelpImage": {
+    "message": "De schakelaar 'Toegang tot bestands-URL's toestaan' op de pagina met extensiedetails"
+  },
+  "autoFileTitle": {
+    "message": "Bekijk automatisch een voorbeeld van lokale bestanden"
+  },
+  "autoFileBody": {
+    "message": "Schakel dit uit om alleen een voorbeeld te bekijken wanneer u op het werkbalkpictogram klikt."
+  },
+  "githubRawTitle": {
+    "message": "Bekijk automatisch een voorbeeld van GitHub onbewerkte pagina's"
+  },
+  "githubRawBody": {
+    "message": "Geldt voor raw.githubusercontent.com en gist.githubusercontent.com. De browser vraagt ​​u om te bevestigen."
+  },
+  "autoSite": {
+    "message": "Bekijk altijd Markdown op deze site — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Zonder titel"
+  },
+  "pastedDocument": {
+    "message": "Geplakt Markdown"
+  },
+  "sampleName": {
+    "message": "Voorbeeld.md"
+  },
+  "checking": {
+    "message": "Dit tabblad controleren..."
+  },
+  "loading": {
+    "message": "Het document lezen…"
+  },
+  "ready": {
+    "message": "Deze pagina heet Markdown en kan worden bekeken."
+  },
+  "viewing": {
+    "message": "Deze pagina wordt getoond in de reader."
+  },
+  "readerOpen": {
+    "message": "Dit tabblad is de Markdown-lezer."
+  },
+  "unavailable": {
+    "message": "Er staat geen Markdown op deze pagina. Open de reader om een ​​bestand te kiezen of tekst te plakken."
+  },
+  "blocked": {
+    "message": "De browser staat geen extensies op deze pagina toe. Open de lezer om in plaats daarvan een bestand te kiezen."
+  },
+  "restricted": {
+    "message": "De browser verbergt deze pagina voor extensies. Als het een lokaal bestand is, schakel dan 'Toegang tot bestands-URL's toestaan' in, of open het bestand in de reader."
+  },
+  "notText": {
+    "message": "Deze pagina is geen Markdown-tekst. Open op GitHub of GitLab eerst de Raw-link."
+  },
+  "downloaded": {
+    "message": "De server verzendt dit bestand als download. Open het gedownloade bestand in de reader."
+  },
+  "tooLarge": {
+    "message": "Dit document is groter dan 2 MB."
+  },
+  "readFailed": {
+    "message": "Het document kon niet worden gelezen. Probeer het opnieuw te openen."
+  },
+  "fileReadFailed": {
+    "message": "De browser kon dit bestand niet lezen. Open het in plaats daarvan vanuit de lezer."
+  },
+  "previewFailed": {
+    "message": "Het voorbeeld kon niet worden geopend. Laad het tabblad opnieuw en probeer het opnieuw."
+  },
+  "pageChanged": {
+    "message": "De pagina is gewijzigd. Open deze pop-up opnieuw."
+  },
+  "noMarkdownInFolder": {
+    "message": "Deze map bevat geen Markdown-bestanden."
+  },
+  "permissionNeeded": {
+    "message": "De browser heeft geen toegang verleend. Kies het bestand of de map opnieuw."
+  },
+  "alert_note": {
+    "message": "Opmerking"
+  },
+  "alert_tip": {
+    "message": "Tip"
+  },
+  "alert_important": {
+    "message": "Belangrijk"
+  },
+  "alert_warning": {
+    "message": "Waarschuwing"
+  },
+  "alert_caution": {
+    "message": "Voorzichtigheid"
+  },
+  "imageHidden": {
+    "message": "Afbeelding niet geladen"
+  },
+  "imageUnavailable": {
+    "message": "Afbeelding niet beschikbaar"
+  },
+  "imageNeedsFolder": {
+    "message": "Open de map om deze afbeelding weer te geven"
+  },
+  "linkNeedsFolder": {
+    "message": "Open de map om koppelingen tussen documenten te volgen."
+  },
+  "linkNotMarkdown": {
+    "message": "Deze link verwijst niet naar een Markdown bestand."
+  },
+  "linkMissing": {
+    "message": "Het gekoppelde bestand is niet gevonden in deze map."
+  },
+  "tableLabel": {
+    "message": "Schuifbare tafel"
+  },
+  "copyCode": {
+    "message": "Kopieer code"
+  },
+  "copied": {
+    "message": "Gekopieerd"
+  },
+  "codeSelected": {
+    "message": "Gekozen. Druk op Ctrl+C om te kopiëren."
+  },
+  "headingLink": {
+    "message": "Link naar sectie — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Sectie samenvouwen — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Vouw sectie uit — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Voorzaak"
+  },
+  "diagramFailed": {
+    "message": "Dit diagram kon niet worden getekend."
+  },
+  "downloadStarted": {
+    "message": "Het downloaden is gestart."
+  },
+  "documentActionFailed": {
+    "message": "Dat werkte niet. Controleer de browserrechten en probeer het opnieuw."
+  },
+  "documentStats": {
+    "message": "Woorden $WORDS$ · Leestijd $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown voorbeeld in Google Translate"
+  },
+  "translateExampleLanguage": {
+    "message": "nl"
+  },
+  "translateExample": {
+    "message": "## Release-opmerkingen\n\n- **Probeer het voorbeeld** `demo`\n\n> Eerst beoordelen"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown voorbeeld"
+  },
+  "translatePreviewSource": {
+    "message": "Voorbeeldbron Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Voorbeeldvertaling Markdown"
+  },
+  "translateTab": {
+    "message": "Plak Markdown in de tekstmodus. Voorbeeldschakelaars verschijnen onder de bron en de vertaling."
+  },
+  "sampleDocument": {
+    "message": "# Markdown-viewer\n\nLees Markdown in uw browser. Open een bestand of map, of plak tekst op de startpagina.\n\n## Bestand openen\n\n> [!TIP]\n> Gebruik de werkbalk om te schakelen tussen voorbeeld en bron.\n\n## Taken en tabellen\n\n- [x] Installeer de extensie\n- [ ] Open een document\n\n| Weergave | Markdown |\n| --- | --- |\n| Voorbeeld | Opgemaakt document |\n| Bron | Origineel Markdown |\n\n## Code\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Diagrammen\n\n```mermaid\nflowchart LR\n  A[\"Bestand openen\"] --> B[\"Voorbeeld\"]\n```\n\n## Wiskunde\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Afbeeldingen\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Voetnoten\n\nDit is een voetnoot.[^1]\n\n[^1]: Klik op het nummer om terug te gaan naar de tekst.\n"
+  },
+  "syncScroll": {
+    "message": "Synchroon scrollen"
+  },
+  "lineNumbers": {
+    "message": "Regelnummers"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "saveLocal": {
+    "message": "Opslaan naar bestand (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Opgeslagen in bestand"
+  },
+  "unsavedChanges": {
+    "message": "Niet-opgeslagen wijzigingen"
+  },
+  "openWebsite": {
+    "message": "Website ↗"
+  },
+  "openSiteMore": {
+    "message": "Volledige editor ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Open markdownviewer.org voor meer bewerkings- en exporttools"
+  },
+  "translateDocument": {
+    "message": "Vertalen in Google Translate"
+  }
+}

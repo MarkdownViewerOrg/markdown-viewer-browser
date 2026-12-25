@@ -1,0 +1,25 @@
+{
+  "name": "markdown-viewer-browser",
+  "version": "2.3.0",
+  "private": true,
+  "scripts": {
+    "build:clip": "esbuild lib/extension-clip.ts --bundle --global-name=viewerClip --minify --outfile=extension/vendor/web-clip.min.js",
+    "build": "npm run build:clip && node build.mjs",
+    "test": "npm run build && node test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.21.5",
+    "turndown": "7.2.4",
+    "turndown-plugin-gfm": "1.0.2"
+  },
+  "description": "Local Markdown reader, editor and web clipper for Chromium and Firefox",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarkdownViewerOrg/markdown-viewer-browser.git"
+  },
+  "homepage": "https://markdownviewer.org/extension#browsers",
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "UNLICENSED"
+}

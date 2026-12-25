@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Stránka → Otvorte čítačku"
+  },
+  "copyPage": {
+    "message": "Stránka · Kopírovať Markdown"
+  },
+  "copyAI": {
+    "message": "Kopírovať → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Výber · Kopírovať Markdown"
+  },
+  "selectionAI": {
+    "message": "Výber · Kopírovať → AI"
+  },
+  "clipFailed": {
+    "message": "Konverzia zlyhala"
+  },
+  "clipHint": {
+    "message": "Stránka → Markdown"
+  },
+  "name": {
+    "message": "Markdown Prehliadač a Editor – Súbory, Web a Preklad"
+  },
+  "readerName": {
+    "message": "Prehliadač Markdown"
+  },
+  "toggleTask": {
+    "message": "Prepnúť úlohu"
+  },
+  "description": {
+    "message": "Čítajte, upravujte a ukladajte .md súbory, priečinky, raw weby a Prekladač Google. Čísla riadkov, Mermaid, matematika a tmavý režim."
+  },
+  "welcomeTagline": {
+    "message": "Prečítajte si súbory, priečinky a nespracované odkazy Markdown v prehliadači."
+  },
+  "dropTitle": {
+    "message": "Sem presuňte súbory alebo priečinok Markdown"
+  },
+  "dropHint": {
+    "message": "Súbory zostanú vo vašom počítači. Nič sa neodovzdáva."
+  },
+  "open": {
+    "message": "OTVORENÉ"
+  },
+  "openFile": {
+    "message": "Otvorte súbor"
+  },
+  "openOptions": {
+    "message": "Viac spôsobov otvárania"
+  },
+  "openFolder": {
+    "message": "Otvorte priečinok"
+  },
+  "openReader": {
+    "message": "Otvorte čítačku"
+  },
+  "openSample": {
+    "message": "Pozrite si ukážku"
+  },
+  "home": {
+    "message": "Úvodná stránka"
+  },
+  "paste": {
+    "message": "Prilepiť Markdown"
+  },
+  "pasteHint": {
+    "message": "Tu prilepte Markdown a otvorte ho"
+  },
+  "cancel": {
+    "message": "Zrušiť"
+  },
+  "recent": {
+    "message": "Naposledy otvorené"
+  },
+  "reopen": {
+    "message": "Znovu otvorte"
+  },
+  "outline": {
+    "message": "Obsah"
+  },
+  "documents": {
+    "message": "dokumenty"
+  },
+  "closeDocument": {
+    "message": "Zatvorte dokument"
+  },
+  "removeDocument": {
+    "message": "Zatvorte dokument — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Zobraziť"
+  },
+  "preview": {
+    "message": "Náhľad"
+  },
+  "split": {
+    "message": "Vedľa seba"
+  },
+  "resizeSplit": {
+    "message": "Zmeňte veľkosť zdroja a ukážku"
+  },
+  "source": {
+    "message": "Zdroj"
+  },
+  "appearance": {
+    "message": "Vzhľad"
+  },
+  "theme": {
+    "message": "Téma"
+  },
+  "system": {
+    "message": "Systém"
+  },
+  "light": {
+    "message": "Svetlo"
+  },
+  "dark": {
+    "message": "Tmavý"
+  },
+  "documentStyle": {
+    "message": "štýl"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sépia"
+  },
+  "width": {
+    "message": "šírka"
+  },
+  "comfortable": {
+    "message": "Normálne"
+  },
+  "wide": {
+    "message": "Široký"
+  },
+  "fullWidth": {
+    "message": "Plný"
+  },
+  "fontSize": {
+    "message": "Veľkosť textu"
+  },
+  "fontSmaller": {
+    "message": "Menší text"
+  },
+  "fontLarger": {
+    "message": "Väčší text"
+  },
+  "remoteImages": {
+    "message": "Načítajte obrázky z webu"
+  },
+  "autoReload": {
+    "message": "Obnoviť, keď sa súbor zmení"
+  },
+  "autoReloadOn": {
+    "message": "Obnoví sa pri zmene súboru"
+  },
+  "documentTools": {
+    "message": "Kopírovať a exportovať"
+  },
+  "copyMarkdown": {
+    "message": "Kopírovať Markdown"
+  },
+  "copyRichText": {
+    "message": "Kopírovať ako formátovaný text"
+  },
+  "saveMarkdown": {
+    "message": "Stiahnite si Markdown"
+  },
+  "saveHtml": {
+    "message": "Stiahnite si HTML"
+  },
+  "print": {
+    "message": "Vytlačte alebo uložte ako PDF"
+  },
+  "shortcutHint": {
+    "message": "prepne náhľad a zdroj"
+  },
+  "toggleSidebar": {
+    "message": "Prepnúť bočný panel"
+  },
+  "closePanel": {
+    "message": "Zavrieť"
+  },
+  "restore": {
+    "message": "Ukončiť ukážku"
+  },
+  "previewTab": {
+    "message": "Ukážka tejto stránky"
+  },
+  "setupFileTitle": {
+    "message": "Markdown súbory otvorené v prehliadači"
+  },
+  "fileAccessOn": {
+    "message": "Prístup k súboru je zapnutý. Okamžite sa zobrazí ukážka súboru .md, ktorý sa otvorí alebo vloží na kartu."
+  },
+  "fileAccessOff": {
+    "message": "Prístup k súboru je vypnutý. Použite Otvoriť súbor vyššie alebo ho zapnite, ak chcete zobraziť ukážku súborov otvorených na karte."
+  },
+  "extensionSettings": {
+    "message": "Otvorte nastavenia rozšírenia"
+  },
+  "fileStep1": {
+    "message": "Kliknite na položku Otvoriť nastavenia rozšírenia."
+  },
+  "fileStep2": {
+    "message": "Zapnite možnosť „Povoliť prístup k webovým adresám súborov“."
+  },
+  "fileStep3": {
+    "message": "Znova načítajte kartu, ktorá zobrazuje váš súbor .md."
+  },
+  "fileHelpImage": {
+    "message": "Prepínač „Povoliť prístup k webovým adresám súborov“ na stránke podrobností rozšírenia"
+  },
+  "autoFileTitle": {
+    "message": "Automaticky prezerajte lokálne súbory"
+  },
+  "autoFileBody": {
+    "message": "Túto možnosť vypnite, ak chcete zobraziť ukážku iba po kliknutí na ikonu na paneli s nástrojmi."
+  },
+  "githubRawTitle": {
+    "message": "Automaticky prezerajte nespracované stránky GitHub"
+  },
+  "githubRawBody": {
+    "message": "Platí pre raw.githubusercontent.com a gist.githubusercontent.com. Prehliadač vás požiada o potvrdenie."
+  },
+  "autoSite": {
+    "message": "Vždy ukážte Markdown na tejto stránke — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Bez názvu"
+  },
+  "pastedDocument": {
+    "message": "Prilepené Markdown"
+  },
+  "sampleName": {
+    "message": "Sample.md"
+  },
+  "checking": {
+    "message": "Kontroluje sa táto karta…"
+  },
+  "loading": {
+    "message": "Čítanie dokumentu…"
+  },
+  "ready": {
+    "message": "Táto stránka je Markdown a je možné si ju pozrieť."
+  },
+  "viewing": {
+    "message": "Táto stránka sa zobrazí v čítačke."
+  },
+  "readerOpen": {
+    "message": "Táto karta je čítačka Markdown."
+  },
+  "unavailable": {
+    "message": "Na tejto stránke nie je Markdown. Otvorte čítačku a vyberte súbor alebo vložte text."
+  },
+  "blocked": {
+    "message": "Prehliadač nepovoľuje rozšírenia na tejto stránke. Otvorte čítačku a vyberte súbor."
+  },
+  "restricted": {
+    "message": "Prehliadač skryje túto stránku pred rozšíreniami. Ak ide o lokálny súbor, zapnite „Povoliť prístup k URL súboru“ alebo súbor otvorte v čítačke."
+  },
+  "notText": {
+    "message": "Táto stránka nie je text Markdown. Na GitHub alebo GitLab najskôr otvorte odkaz Raw."
+  },
+  "downloaded": {
+    "message": "Server odošle tento súbor na stiahnutie. Otvorte stiahnutý súbor v čítačke."
+  },
+  "tooLarge": {
+    "message": "Tento dokument je väčší ako 2 MB."
+  },
+  "readFailed": {
+    "message": "Dokument sa nepodarilo prečítať. Skúste to znova otvoriť."
+  },
+  "fileReadFailed": {
+    "message": "Prehliadaču sa nepodarilo prečítať tento súbor. Namiesto toho ho otvorte z čítačky."
+  },
+  "previewFailed": {
+    "message": "Ukážku sa nepodarilo otvoriť. Znova načítajte kartu a skúste to znova."
+  },
+  "pageChanged": {
+    "message": "Stránka sa zmenila. Znova otvorte toto vyskakovacie okno."
+  },
+  "noMarkdownInFolder": {
+    "message": "Tento priečinok neobsahuje žiadne súbory Markdown."
+  },
+  "permissionNeeded": {
+    "message": "Prehliadač neudelil prístup. Znova vyberte súbor alebo priečinok."
+  },
+  "alert_note": {
+    "message": "Poznámka"
+  },
+  "alert_tip": {
+    "message": "Tip"
+  },
+  "alert_important": {
+    "message": "Dôležité"
+  },
+  "alert_warning": {
+    "message": "POZOR"
+  },
+  "alert_caution": {
+    "message": "Pozor"
+  },
+  "imageHidden": {
+    "message": "Obrázok sa nenačítal"
+  },
+  "imageUnavailable": {
+    "message": "Obrázok nie je k dispozícii"
+  },
+  "imageNeedsFolder": {
+    "message": "Ak chcete zobraziť tento obrázok, otvorte priečinok"
+  },
+  "linkNeedsFolder": {
+    "message": "Ak chcete sledovať prepojenia medzi dokumentmi, otvorte priečinok."
+  },
+  "linkNotMarkdown": {
+    "message": "Tento odkaz neukazuje na súbor Markdown."
+  },
+  "linkMissing": {
+    "message": "Prepojený súbor sa v tomto priečinku nenašiel."
+  },
+  "tableLabel": {
+    "message": "Posúvateľná tabuľka"
+  },
+  "copyCode": {
+    "message": "Kopírovať kód"
+  },
+  "copied": {
+    "message": "Skopírované"
+  },
+  "codeSelected": {
+    "message": "Vybrané. Pre kopírovanie stlačte Ctrl+C."
+  },
+  "headingLink": {
+    "message": "Odkaz na sekciu — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Zbaliť sekciu — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Rozbaliť sekciu — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Predná záležitosť"
+  },
+  "diagramFailed": {
+    "message": "Tento diagram sa nepodarilo nakresliť."
+  },
+  "downloadStarted": {
+    "message": "Sťahovanie začalo."
+  },
+  "documentActionFailed": {
+    "message": "To sa nepodarilo. Skontrolujte povolenia prehliadača a skúste to znova."
+  },
+  "documentStats": {
+    "message": "Slová $WORDS$ · Čas čítania $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Ukážka Markdown v Google Translate"
+  },
+  "translateExampleLanguage": {
+    "message": "sk"
+  },
+  "translateExample": {
+    "message": "## Poznámky k vydaniu\n\n- **Skúste príklad** `demo`\n\n> Najprv skontrolujte"
+  },
+  "translatePreviewGroup": {
+    "message": "Ukážka Markdown"
+  },
+  "translatePreviewSource": {
+    "message": "Ukážka zdroja Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Ukážka prekladu Markdown"
+  },
+  "translateTab": {
+    "message": "Prilepte Markdown v textovom režime. Prepínače ukážky sa zobrazia pod zdrojom a prekladom."
+  },
+  "sampleDocument": {
+    "message": "# Prehliadač Markdown\n\nPrečítajte si Markdown vo svojom prehliadači. Otvorte súbor alebo priečinok alebo vložte text na úvodnú stránku.\n\n## Otvorte súbor\n\n> [!TIP]\n> Pomocou panela s nástrojmi môžete prepínať medzi ukážkou a zdrojom.\n\n## Úlohy a tabuľky\n\n- [x] Nainštalujte rozšírenie\n- [ ] Otvorte dokument\n\n| Zobraziť | Markdown |\n| --- | --- |\n| Náhľad | Formátovaný dokument |\n| Zdroj | Originál Markdown |\n\n## kód\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Diagramy\n\n```mermaid\nflowchart LR\n  A[\"Otvorte súbor\"] --> B[\"Náhľad\"]\n```\n\n## Matematika\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Obrázky\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Poznámky pod čiarou\n\nToto je poznámka pod čiarou.[^1]\n\n[^1]: Kliknutím na číslo sa vrátite k textu.\n"
+  },
+  "syncScroll": {
+    "message": "Synchronizovať posúvanie"
+  },
+  "lineNumbers": {
+    "message": "Čísla riadkov"
+  },
+  "save": {
+    "message": "Uložiť"
+  },
+  "saveLocal": {
+    "message": "Uložiť do súboru (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Uložené do súboru"
+  },
+  "unsavedChanges": {
+    "message": "Neuložené zmeny"
+  },
+  "openWebsite": {
+    "message": "Web ↗"
+  },
+  "openSiteMore": {
+    "message": "Plný editor ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Otvoriť markdownviewer.org pre viac nástrojov úprav a exportu"
+  },
+  "translateDocument": {
+    "message": "Preložiť v Prekladači Google"
+  }
+}

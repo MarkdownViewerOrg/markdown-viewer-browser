@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markdown Viewer</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="reader.css">
+</head>
+<body>
+  <div id="workspace"></div>
+
+  <section id="welcome" class="welcome">
+    <header class="welcome-head">
+      <img src="icons/icon128.png" alt="" width="44" height="44">
+      <div>
+        <h1 data-message="readerName">Markdown Viewer</h1>
+        <p data-message="welcomeTagline"></p>
+      </div>
+    </header>
+
+    <p id="notice" class="notice" role="alert" hidden></p>
+
+    <div class="drop-zone">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M12 17v-6m0 0-2.5 2.5M12 11l2.5 2.5"/></svg>
+      <p class="drop-title" data-message="dropTitle"></p>
+      <p class="drop-hint" data-message="dropHint"></p>
+      <div class="drop-actions">
+        <button type="button" id="choose" class="button primary" data-message="openFile"></button>
+        <button type="button" id="choose-folder" class="button" data-message="openFolder"></button>
+      </div>
+    </div>
+
+    <div class="import-box">
+      <div class="input-tabs" role="tablist" data-label="readerName">
+        <button type="button" id="url-tab" role="tab" aria-selected="true" aria-controls="url-form" data-message="urlToMarkdown"></button>
+        <button type="button" id="paste-tab" role="tab" aria-selected="false" aria-controls="paste-form" data-message="paste" tabindex="-1"></button>
+      </div>
+      <form id="url-form" role="tabpanel" aria-labelledby="url-tab" novalidate>
+        <div class="url-line">
+          <input id="web-url" type="url" dir="ltr" aria-label="URL" autocomplete="off" spellcheck="false" placeholder="https://example.com/article" required aria-describedby="url-help">
+          <button class="button primary" id="convert-url" type="submit" data-message="convertUrl"></button>
+        </div>
+        <div class="import-options">
+          <label><input id="main-only" type="checkbox" checked><span data-message="mainOnly"></span></label>
+          <label><input id="keep-links" type="checkbox" checked><span data-message="keepLinks"></span></label>
+          <label><input id="keep-images" type="checkbox" checked><span data-message="keepImages"></span></label>
+        </div>
+        <p id="url-help" data-message="urlHelp"></p>
+        <div id="url-result" role="status" hidden>
+          <span id="url-error"></span>
+          <a id="online-url" href="https://markdownviewer.org/url-to-markdown" target="_blank" rel="noopener noreferrer" data-message="onlineUrl"></a>
+        </div>
+        <div class="url-extras">
+          <button type="button" id="url-sample" class="link-button" data-message="openSample"></button>
+          <details id="url-history" hidden><summary data-message="urlHistory"></summary><div id="url-list"></div></details>
+        </div>
+      </form>
+    <form id="paste-form" class="paste-form" role="tabpanel" aria-labelledby="paste-tab" hidden>
+      <label for="paste" data-message="paste"></label>
+      <textarea id="paste" spellcheck="false" rows="3"></textarea>
+      <div class="paste-actions">
+        <button type="button" id="sample" class="link-button" data-message="openSample"></button>
+        <button type="submit" class="button" data-message="preview"></button>
+      </div>
+    </form>
+
+    </div>
+    <div id="recent" class="recent" hidden>
+      <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>
+      <span class="recent-label" data-message="recent"></span>
+      <span class="recent-name" id="recent-name"></span>
+      <button type="button" id="recent-open" class="button" data-message="reopen"></button>
+    </div>
+
+    <details class="setup"><summary data-message="setupTitle"></summary>
+      <div class="setup-row">
+        <span class="status-dot" id="file-dot"></span>
+        <div class="setup-text">
+          <strong data-message="setupFileTitle"></strong>
+          <span id="file-access"></span>
+        </div>
+        <button type="button" id="settings" class="button" data-message="extensionSettings"></button>
+      </div>
+      <div class="setup-help" id="file-help" hidden>
+        <ol>
+          <li data-message="fileStep1"></li>
+          <li data-message="fileStep2"></li>
+          <li data-message="fileStep3"></li>
+        </ol>
+        <img src="file-access.png" data-label="fileHelpImage" alt="" width="680" height="45">
+      </div>
+      <label class="setup-row switch-row">
+        <div class="setup-text">
+          <strong data-message="autoFileTitle"></strong>
+          <span data-message="autoFileBody"></span>
+        </div>
+        <input type="checkbox" id="auto-file">
+      </label>
+      <label class="setup-row switch-row">
+        <div class="setup-text">
+          <strong data-message="githubRawTitle"></strong>
+          <span data-message="githubRawBody"></span>
+        </div>
+        <input type="checkbox" id="github-raw">
+      </label>
+    </details>
+    <footer class="welcome-footer">
+      <a href="https://markdownviewer.org/" target="_blank" rel="noopener noreferrer">markdownviewer.org</a>
+    </footer>
+  </section>
+
+  <input type="file" id="file" accept=".md,.markdown,.mdown,.mkd,.mkdn,.mdwn,.mdtxt,.mdtext,.rmd,.qmd,.txt,text/plain,text/markdown" multiple hidden>
+
+  <script src="vendor/markdown-it.min.js"></script>
+  <script src="vendor/footnote.min.js"></script>
+  <script src="vendor/highlight.min.js"></script>
+  <script src="vendor/dompurify.min.js"></script>
+  <script src="common.js"></script>
+  <script src="render.js"></script>
+  <script src="reader.js"></script>
+  <script src="vendor/web-clip.min.js"></script>
+  <script src="web-import.js"></script>
+  <script src="standalone.js"></script>
+</body>
+</html>

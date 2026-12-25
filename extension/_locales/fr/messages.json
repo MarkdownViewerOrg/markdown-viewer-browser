@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL vers Markdown"
+  },
+  "selectionRead": {
+    "message": "Ouvrir la sélection en Markdown"
+  },
+  "convertUrl": {
+    "message": "Convertir et ouvrir"
+  },
+  "mainOnly": {
+    "message": "Contenu principal"
+  },
+  "keepLinks": {
+    "message": "Garder les liens"
+  },
+  "keepImages": {
+    "message": "Garder les images"
+  },
+  "urlHelp": {
+    "message": "HTML public de 2 Mo maximum. Autorisez le site si demandé. Conversion locale sans cookies. Cet onglet conserve les cinq dernières URL sans paramètres ni fragments."
+  },
+  "onlineUrl": {
+    "message": "Convertisseur en ligne ↗"
+  },
+  "urlHistory": {
+    "message": "URL récentes"
+  },
+  "invalidUrl": {
+    "message": "Entrez une URL publique HTTP ou HTTPS."
+  },
+  "urlDenied": {
+    "message": "Accès refusé. Collez une URL publique dans le convertisseur en ligne."
+  },
+  "urlFailed": {
+    "message": "Essayez l’URL finale ou ouvrez la page et utilisez l’extension."
+  },
+  "setupTitle": {
+    "message": "Accès aux fichiers et aperçu automatique"
+  },
+  "originalPage": {
+    "message": "Page originale ↗"
+  },
+  "readPage": {
+    "message": "Page → Lecteur ouvert"
+  },
+  "copyPage": {
+    "message": "Page · Copier Markdown"
+  },
+  "copyAI": {
+    "message": "Copier → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Sélection · Copier Markdown"
+  },
+  "selectionAI": {
+    "message": "Sélection · Copier → AI"
+  },
+  "clipFailed": {
+    "message": "Échec de la conversion"
+  },
+  "clipHint": {
+    "message": "Page → Markdown"
+  },
+  "name": {
+    "message": "Markdown Viewer & Éditeur – Fichiers, Web & Traduction"
+  },
+  "readerName": {
+    "message": "Visionneuse Markdown"
+  },
+  "toggleTask": {
+    "message": "Basculer la tâche"
+  },
+  "description": {
+    "message": "Lisez, éditez et enregistrez fichiers .md, dossiers, pages brutes et Google Traduction. Aperçu scindé, numéros de ligne, Mermaid."
+  },
+  "welcomeTagline": {
+    "message": "Lisez les fichiers, dossiers et liens bruts Markdown dans le navigateur."
+  },
+  "dropTitle": {
+    "message": "Déposez les fichiers Markdown ou un dossier ici"
+  },
+  "dropHint": {
+    "message": "Les fichiers restent sur votre ordinateur. Rien n'est téléchargé."
+  },
+  "open": {
+    "message": "Ouvrir"
+  },
+  "openFile": {
+    "message": "Ouvrir le fichier"
+  },
+  "openOptions": {
+    "message": "Plus de façons d'ouvrir"
+  },
+  "openFolder": {
+    "message": "Ouvrir le dossier"
+  },
+  "openReader": {
+    "message": "Lecteur ouvert"
+  },
+  "openSample": {
+    "message": "Voir l'échantillon"
+  },
+  "home": {
+    "message": "Page de démarrage"
+  },
+  "paste": {
+    "message": "Coller Markdown"
+  },
+  "pasteHint": {
+    "message": "Collez Markdown ici pour l'ouvrir"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "recent": {
+    "message": "Dernière ouverture"
+  },
+  "reopen": {
+    "message": "Rouvrir"
+  },
+  "outline": {
+    "message": "Contenu"
+  },
+  "documents": {
+    "message": "Documents"
+  },
+  "closeDocument": {
+    "message": "Fermer le document"
+  },
+  "removeDocument": {
+    "message": "Fermer le document — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Voir"
+  },
+  "preview": {
+    "message": "Aperçu"
+  },
+  "split": {
+    "message": "Côte à côte"
+  },
+  "resizeSplit": {
+    "message": "Redimensionner la source et l'aperçu"
+  },
+  "source": {
+    "message": "Source"
+  },
+  "appearance": {
+    "message": "Apparence"
+  },
+  "theme": {
+    "message": "Thème"
+  },
+  "system": {
+    "message": "Système"
+  },
+  "light": {
+    "message": "Lumière"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "documentStyle": {
+    "message": "Style"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sépia"
+  },
+  "width": {
+    "message": "Largeur"
+  },
+  "comfortable": {
+    "message": "Normale"
+  },
+  "wide": {
+    "message": "Large"
+  },
+  "fullWidth": {
+    "message": "Complet"
+  },
+  "fontSize": {
+    "message": "Taille du texte"
+  },
+  "fontSmaller": {
+    "message": "Texte plus petit"
+  },
+  "fontLarger": {
+    "message": "Texte plus grand"
+  },
+  "remoteImages": {
+    "message": "Charger des images depuis le Web"
+  },
+  "autoReload": {
+    "message": "Actualiser lorsque le fichier change"
+  },
+  "autoReloadOn": {
+    "message": "S'actualise lorsque le fichier change"
+  },
+  "documentTools": {
+    "message": "Copier et exporter"
+  },
+  "copyMarkdown": {
+    "message": "Copier Markdown"
+  },
+  "copyRichText": {
+    "message": "Copier en texte enrichi"
+  },
+  "saveMarkdown": {
+    "message": "Téléchargez Markdown"
+  },
+  "saveHtml": {
+    "message": "Télécharger HTML"
+  },
+  "print": {
+    "message": "Imprimer ou enregistrer au format PDF"
+  },
+  "shortcutHint": {
+    "message": "change d'aperçu et de source"
+  },
+  "toggleSidebar": {
+    "message": "Basculer la barre latérale"
+  },
+  "closePanel": {
+    "message": "Fermer"
+  },
+  "restore": {
+    "message": "Quitter l'aperçu"
+  },
+  "previewTab": {
+    "message": "Aperçu de cette page"
+  },
+  "setupFileTitle": {
+    "message": "Markdown fichiers ouverts dans le navigateur"
+  },
+  "fileAccessOn": {
+    "message": "L'accès aux fichiers est activé. Un fichier .md ouvert ou déposé dans un onglet est immédiatement prévisualisé."
+  },
+  "fileAccessOff": {
+    "message": "L'accès aux fichiers est désactivé. Utilisez Ouvrir le fichier ci-dessus ou activez-le pour prévisualiser les fichiers ouverts dans un onglet."
+  },
+  "extensionSettings": {
+    "message": "Ouvrir les paramètres de l'extension"
+  },
+  "fileStep1": {
+    "message": "Cliquez sur Ouvrir les paramètres de l'extension."
+  },
+  "fileStep2": {
+    "message": "Activez « Autoriser l'accès aux URL des fichiers »."
+  },
+  "fileStep3": {
+    "message": "Rechargez l'onglet qui affiche votre fichier .md."
+  },
+  "fileHelpImage": {
+    "message": "Le commutateur «Autoriser l'accès aux URL des fichiers» sur la page de détails de l'extension"
+  },
+  "autoFileTitle": {
+    "message": "Prévisualiser automatiquement les fichiers locaux"
+  },
+  "autoFileBody": {
+    "message": "Désactivez cette option pour afficher un aperçu uniquement lorsque vous cliquez sur l'icône de la barre d'outils."
+  },
+  "githubRawTitle": {
+    "message": "Prévisualiser automatiquement les pages brutes GitHub"
+  },
+  "githubRawBody": {
+    "message": "S'applique à raw.githubusercontent.com et gist.githubusercontent.com. Le navigateur vous demande de confirmer."
+  },
+  "autoSite": {
+    "message": "Toujours prévisualiser Markdown sur ce site — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Sans titre"
+  },
+  "pastedDocument": {
+    "message": "Collé Markdown"
+  },
+  "sampleName": {
+    "message": "Échantillon.md"
+  },
+  "checking": {
+    "message": "En vérifiant cet onglet…"
+  },
+  "loading": {
+    "message": "Lecture du document…"
+  },
+  "ready": {
+    "message": "Cette page est Markdown et peut être prévisualisée."
+  },
+  "viewing": {
+    "message": "Cette page est affichée dans le lecteur."
+  },
+  "readerOpen": {
+    "message": "Cet onglet est le lecteur Markdown."
+  },
+  "unavailable": {
+    "message": "Il n'y a pas de Markdown sur cette page. Ouvrez le lecteur pour choisir un fichier ou coller du texte."
+  },
+  "blocked": {
+    "message": "Le navigateur n'autorise pas les extensions sur cette page. Ouvrez le lecteur pour choisir un fichier à la place."
+  },
+  "restricted": {
+    "message": "Le navigateur cache cette page des extensions. S'il s'agit d'un fichier local, activez « Autoriser l'accès aux URL des fichiers » ou ouvrez le fichier dans le lecteur."
+  },
+  "notText": {
+    "message": "Cette page n'est pas du texte Markdown. Sur GitHub ou GitLab, ouvrez d'abord le lien Raw."
+  },
+  "downloaded": {
+    "message": "Le serveur envoie ce fichier en téléchargement. Ouvrez le fichier téléchargé dans le lecteur."
+  },
+  "tooLarge": {
+    "message": "Ce document fait plus de 2 Mo."
+  },
+  "readFailed": {
+    "message": "Le document n'a pas pu être lu. Essayez de l'ouvrir à nouveau."
+  },
+  "fileReadFailed": {
+    "message": "Le navigateur n'a pas pu lire ce fichier. Ouvrez-le plutôt à partir du lecteur."
+  },
+  "previewFailed": {
+    "message": "L'aperçu n'a pas pu s'ouvrir. Rechargez l'onglet et réessayez."
+  },
+  "pageChanged": {
+    "message": "La page a changé. Ouvrez à nouveau cette fenêtre contextuelle."
+  },
+  "noMarkdownInFolder": {
+    "message": "Ce dossier ne contient aucun fichier Markdown."
+  },
+  "permissionNeeded": {
+    "message": "Le navigateur n'a pas accordé l'accès. Choisissez à nouveau le fichier ou le dossier."
+  },
+  "alert_note": {
+    "message": "Note"
+  },
+  "alert_tip": {
+    "message": "Conseil"
+  },
+  "alert_important": {
+    "message": "Important"
+  },
+  "alert_warning": {
+    "message": "Avertissement"
+  },
+  "alert_caution": {
+    "message": "Prudence"
+  },
+  "imageHidden": {
+    "message": "Image non chargée"
+  },
+  "imageUnavailable": {
+    "message": "Image indisponible"
+  },
+  "imageNeedsFolder": {
+    "message": "Ouvrez le dossier pour afficher cette image"
+  },
+  "linkNeedsFolder": {
+    "message": "Ouvrez le dossier pour suivre les liens entre les documents."
+  },
+  "linkNotMarkdown": {
+    "message": "Ce lien ne pointe pas vers un fichier Markdown."
+  },
+  "linkMissing": {
+    "message": "Le fichier lié est introuvable dans ce dossier."
+  },
+  "tableLabel": {
+    "message": "Tableau déroulant"
+  },
+  "copyCode": {
+    "message": "Copier le code"
+  },
+  "copied": {
+    "message": "Copié"
+  },
+  "codeSelected": {
+    "message": "Choisi. Appuyez sur Ctrl+C pour copier."
+  },
+  "headingLink": {
+    "message": "Lien vers la rubrique — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Réduire la section — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Agrandir la section — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Question préliminaire"
+  },
+  "diagramFailed": {
+    "message": "Ce diagramme n'a pas pu être dessiné."
+  },
+  "downloadStarted": {
+    "message": "Le téléchargement a commencé."
+  },
+  "documentActionFailed": {
+    "message": "Cela n'a pas fonctionné. Vérifiez les autorisations du navigateur et réessayez."
+  },
+  "documentStats": {
+    "message": "Mots $WORDS$ · Temps de lecture $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Aperçu Markdown dans Google Traduction"
+  },
+  "translateExampleLanguage": {
+    "message": "fr"
+  },
+  "translateExample": {
+    "message": "## Notes de version\n\n- **Essayez l'exemple** `demo`\n\n> Examinez d'abord"
+  },
+  "translatePreviewGroup": {
+    "message": "Aperçu de Markdown"
+  },
+  "translatePreviewSource": {
+    "message": "Aperçu de la source Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Aperçu de la traduction Markdown"
+  },
+  "translateTab": {
+    "message": "Collez Markdown en mode Texte. Les commutateurs d’aperçu apparaissent sous la source et la traduction."
+  },
+  "sampleDocument": {
+    "message": "# Visionneuse Markdown\n\nLisez Markdown dans votre navigateur. Ouvrez un fichier ou un dossier, ou collez du texte sur la page de démarrage.\n\n## Ouvrir le fichier\n\n> [!TIP]\n> Utilisez la barre d'outils pour basculer entre l'aperçu et la source.\n\n## Tâches et tableaux\n\n- [x] Installer l'extension\n- [ ] Ouvrir un document\n\n| Voir | Markdown |\n| --- | --- |\n| Aperçu | Document formaté |\n| Source | Original Markdown |\n\n## Code\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Diagrammes\n\n```mermaid\nflowchart LR\n  A[\"Ouvrir le fichier\"] --> B[\"Aperçu\"]\n```\n\n## Mathématiques\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Images\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Notes de bas de page\n\nCeci est une note de bas de page.[^1]\n\n[^1]: Cliquez sur le numéro pour revenir au texte.\n"
+  },
+  "syncScroll": {
+    "message": "Défilement synchronisé"
+  },
+  "lineNumbers": {
+    "message": "Numéros de ligne"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "saveLocal": {
+    "message": "Enregistrer dans le fichier (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Enregistré dans le fichier"
+  },
+  "unsavedChanges": {
+    "message": "Modifications non enregistrées"
+  },
+  "openWebsite": {
+    "message": "Site web ↗"
+  },
+  "openSiteMore": {
+    "message": "Éditeur complet ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Ouvrir markdownviewer.org pour plus d’outils d’édition et d’export"
+  },
+  "translateDocument": {
+    "message": "Traduire dans Google Traduction"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+extension/dist/
+extension/vendor/web-clip.min.js
+.env*
+.DS_Store
+*.pem
+*.key
+*.p12
+*.crx
+*.xpi
+*.zip
+*.log
+.npmrc
+.vscode/
+.idea/

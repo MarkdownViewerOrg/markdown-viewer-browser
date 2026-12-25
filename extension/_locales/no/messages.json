@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "Side → Åpne leser"
+  },
+  "copyPage": {
+    "message": "Side · Kopier Markdown"
+  },
+  "copyAI": {
+    "message": "Kopier → AI"
+  },
+  "selectionMarkdown": {
+    "message": "Utvalg · Kopier Markdown"
+  },
+  "selectionAI": {
+    "message": "Utvalg · Kopier → AI"
+  },
+  "clipFailed": {
+    "message": "Konvertering mislyktes"
+  },
+  "clipHint": {
+    "message": "Side → Markdown"
+  },
+  "name": {
+    "message": "Markdown Viewer & Editor – Filer, Web & Oversettelse"
+  },
+  "readerName": {
+    "message": "Markdown Viewer"
+  },
+  "toggleTask": {
+    "message": "Bytt oppgave"
+  },
+  "description": {
+    "message": "Les, rediger og lagre .md-filer, mapper, rå nettsider og Google Oversetter. Delt visning, linjenumre, Mermaid og mørk modus."
+  },
+  "welcomeTagline": {
+    "message": "Les Markdown-filer, mapper og rålenker i nettleseren."
+  },
+  "dropTitle": {
+    "message": "Slipp Markdown-filer eller en mappe her"
+  },
+  "dropHint": {
+    "message": "Filer forblir på datamaskinen din. Ingenting er lastet opp."
+  },
+  "open": {
+    "message": "Åpne"
+  },
+  "openFile": {
+    "message": "Åpne filen"
+  },
+  "openOptions": {
+    "message": "Flere måter å åpne på"
+  },
+  "openFolder": {
+    "message": "Åpne mappen"
+  },
+  "openReader": {
+    "message": "Åpne leser"
+  },
+  "openSample": {
+    "message": "Se prøven"
+  },
+  "home": {
+    "message": "Startside"
+  },
+  "paste": {
+    "message": "Lim inn Markdown"
+  },
+  "pasteHint": {
+    "message": "Lim inn Markdown her for å åpne den"
+  },
+  "cancel": {
+    "message": "Kansellere"
+  },
+  "recent": {
+    "message": "Sist åpnet"
+  },
+  "reopen": {
+    "message": "Åpne igjen"
+  },
+  "outline": {
+    "message": "Innhold"
+  },
+  "documents": {
+    "message": "Dokumenter"
+  },
+  "closeDocument": {
+    "message": "Lukk dokumentet"
+  },
+  "removeDocument": {
+    "message": "Lukk dokumentet — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "Utsikt"
+  },
+  "preview": {
+    "message": "Forhåndsvisning"
+  },
+  "split": {
+    "message": "Side om side"
+  },
+  "resizeSplit": {
+    "message": "Endre størrelse på kilde og forhåndsvisning"
+  },
+  "source": {
+    "message": "Kilde"
+  },
+  "appearance": {
+    "message": "Utseende"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Lys"
+  },
+  "dark": {
+    "message": "Mørk"
+  },
+  "documentStyle": {
+    "message": "Stil"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "Serif"
+  },
+  "sepiaStyle": {
+    "message": "Sepia"
+  },
+  "width": {
+    "message": "Bredde"
+  },
+  "comfortable": {
+    "message": "Normal"
+  },
+  "wide": {
+    "message": "Bred"
+  },
+  "fullWidth": {
+    "message": "Full"
+  },
+  "fontSize": {
+    "message": "Tekststørrelse"
+  },
+  "fontSmaller": {
+    "message": "Mindre tekst"
+  },
+  "fontLarger": {
+    "message": "Større tekst"
+  },
+  "remoteImages": {
+    "message": "Last ned bilder fra nettet"
+  },
+  "autoReload": {
+    "message": "Oppdater når filen endres"
+  },
+  "autoReloadOn": {
+    "message": "Oppdateres når filen endres"
+  },
+  "documentTools": {
+    "message": "Kopier og eksporter"
+  },
+  "copyMarkdown": {
+    "message": "Kopier Markdown"
+  },
+  "copyRichText": {
+    "message": "Kopier som rik tekst"
+  },
+  "saveMarkdown": {
+    "message": "Last ned Markdown"
+  },
+  "saveHtml": {
+    "message": "Last ned HTML"
+  },
+  "print": {
+    "message": "Skriv ut eller lagre som PDF"
+  },
+  "shortcutHint": {
+    "message": "bytter forhåndsvisning og kilde"
+  },
+  "toggleSidebar": {
+    "message": "Bytt sidefelt"
+  },
+  "closePanel": {
+    "message": "Lukke"
+  },
+  "restore": {
+    "message": "Avslutt forhåndsvisning"
+  },
+  "previewTab": {
+    "message": "Forhåndsvis denne siden"
+  },
+  "setupFileTitle": {
+    "message": "Markdown filer åpnet i nettleseren"
+  },
+  "fileAccessOn": {
+    "message": "Filtilgang er på. En .md-fil som åpnes eller slippes inn i en fane, forhåndsvises umiddelbart."
+  },
+  "fileAccessOff": {
+    "message": "Filtilgang er av. Bruk Åpne fil ovenfor, eller slå den på for å forhåndsvise filer som er åpnet i en fane."
+  },
+  "extensionSettings": {
+    "message": "Åpne utvidelsesinnstillinger"
+  },
+  "fileStep1": {
+    "message": "Klikk Åpne utvidelsesinnstillinger."
+  },
+  "fileStep2": {
+    "message": "Slå på \"Tillat tilgang til filnettadresser\"."
+  },
+  "fileStep3": {
+    "message": "Last inn fanen som viser .md-filen din på nytt."
+  },
+  "fileHelpImage": {
+    "message": "\"Tillat tilgang til fil-URL-er\"-bryteren på siden med utvidelsesdetaljer"
+  },
+  "autoFileTitle": {
+    "message": "Forhåndsvis lokale filer automatisk"
+  },
+  "autoFileBody": {
+    "message": "Slå denne av for å forhåndsvise bare når du klikker på verktøylinjeikonet."
+  },
+  "githubRawTitle": {
+    "message": "Forhåndsvis GitHub råsider automatisk"
+  },
+  "githubRawBody": {
+    "message": "Gjelder raw.githubusercontent.com og gist.githubusercontent.com. Nettleseren ber deg bekrefte."
+  },
+  "autoSite": {
+    "message": "Forhåndsvis alltid Markdown på denne siden — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Uten tittel"
+  },
+  "pastedDocument": {
+    "message": "Limt inn Markdown"
+  },
+  "sampleName": {
+    "message": "Sample.md"
+  },
+  "checking": {
+    "message": "Sjekker denne fanen …"
+  },
+  "loading": {
+    "message": "Leser dokumentet …"
+  },
+  "ready": {
+    "message": "Denne siden er Markdown og kan forhåndsvises."
+  },
+  "viewing": {
+    "message": "Denne siden vises i leseren."
+  },
+  "readerOpen": {
+    "message": "Denne kategorien er Markdown-leseren."
+  },
+  "unavailable": {
+    "message": "Det er ingen Markdown på denne siden. Åpne leseren for å velge en fil eller lim inn tekst."
+  },
+  "blocked": {
+    "message": "Nettleseren tillater ikke utvidelser på denne siden. Åpne leseren for å velge en fil i stedet."
+  },
+  "restricted": {
+    "message": "Nettleseren skjuler denne siden for utvidelser. Hvis det er en lokal fil, slå på \"Tillat tilgang til fil-URLer\", eller åpne filen i leseren."
+  },
+  "notText": {
+    "message": "Denne siden er ikke Markdown tekst. På GitHub eller GitLab åpner du først Raw-lenken."
+  },
+  "downloaded": {
+    "message": "Serveren sender denne filen som en nedlasting. Åpne den nedlastede filen i leseren."
+  },
+  "tooLarge": {
+    "message": "Dette dokumentet er større enn 2 MB."
+  },
+  "readFailed": {
+    "message": "Dokumentet kunne ikke leses. Prøv å åpne den igjen."
+  },
+  "fileReadFailed": {
+    "message": "Nettleseren kunne ikke lese denne filen. Åpne den fra leseren i stedet."
+  },
+  "previewFailed": {
+    "message": "Forhåndsvisningen kunne ikke åpnes. Last inn fanen på nytt og prøv igjen."
+  },
+  "pageChanged": {
+    "message": "Siden endret seg. Åpne denne popup-en igjen."
+  },
+  "noMarkdownInFolder": {
+    "message": "Denne mappen har ingen Markdown-filer."
+  },
+  "permissionNeeded": {
+    "message": "Nettleseren ga ikke tilgang. Velg filen eller mappen på nytt."
+  },
+  "alert_note": {
+    "message": "Note"
+  },
+  "alert_tip": {
+    "message": "Tupp"
+  },
+  "alert_important": {
+    "message": "Viktig"
+  },
+  "alert_warning": {
+    "message": "Advarsel"
+  },
+  "alert_caution": {
+    "message": "Forsiktighet"
+  },
+  "imageHidden": {
+    "message": "Bildet er ikke lastet inn"
+  },
+  "imageUnavailable": {
+    "message": "Bildet er ikke tilgjengelig"
+  },
+  "imageNeedsFolder": {
+    "message": "Åpne mappen for å vise dette bildet"
+  },
+  "linkNeedsFolder": {
+    "message": "Åpne mappen for å følge koblinger mellom dokumenter."
+  },
+  "linkNotMarkdown": {
+    "message": "Denne lenken peker ikke til en Markdown-fil."
+  },
+  "linkMissing": {
+    "message": "Den koblede filen ble ikke funnet i denne mappen."
+  },
+  "tableLabel": {
+    "message": "Rullebar tabell"
+  },
+  "copyCode": {
+    "message": "Kopier koden"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "codeSelected": {
+    "message": "Valgt. Trykk Ctrl+C for å kopiere."
+  },
+  "headingLink": {
+    "message": "Link til seksjon — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "Skjul delen — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "Utvid delen — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "Frontsak"
+  },
+  "diagramFailed": {
+    "message": "Dette diagrammet kunne ikke tegnes."
+  },
+  "downloadStarted": {
+    "message": "Nedlasting startet."
+  },
+  "documentActionFailed": {
+    "message": "Det fungerte ikke. Sjekk nettlesertillatelsene og prøv igjen."
+  },
+  "documentStats": {
+    "message": "Ord $WORDS$ · Lesetid $MINUTES$ min",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown forhåndsvisning i Google Translate"
+  },
+  "translateExampleLanguage": {
+    "message": "no"
+  },
+  "translateExample": {
+    "message": "## Utgivelsesnotater\n\n- **Prøv eksemplet** `demo`\n\n> Gjennomgå først"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown forhåndsvisning"
+  },
+  "translatePreviewSource": {
+    "message": "Forhåndsvisningskilde Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "Forhåndsvis oversettelsen Markdown"
+  },
+  "translateTab": {
+    "message": "Lim inn Markdown i tekstmodus. Forhåndsvisningsbrytere vises under kilden og oversettelsen."
+  },
+  "sampleDocument": {
+    "message": "# Markdown Viewer\n\nLes Markdown i nettleseren din. Åpne en fil eller mappe, eller lim inn tekst på startsiden.\n\n## Åpne filen\n\n> [!TIP]\n> Bruk verktøylinjen til å bytte mellom forhåndsvisning og kilde.\n\n## Oppgaver og tabeller\n\n- [x] Installer utvidelsen\n- [ ] Åpne et dokument\n\n| Utsikt | Markdown |\n| --- | --- |\n| Forhåndsvisning | Formatert dokument |\n| Kilde | Original Markdown |\n\n## Kode\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## Diagrammer\n\n```mermaid\nflowchart LR\n  A[\"Åpne filen\"] --> B[\"Forhåndsvisning\"]\n```\n\n## Matematikk\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## Bilder\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## Fotnoter\n\nDette er en fotnote.[^1]\n\n[^1]: Klikk på nummeret for å gå tilbake til teksten.\n"
+  },
+  "syncScroll": {
+    "message": "Synkroniser rulling"
+  },
+  "lineNumbers": {
+    "message": "Linjenumre"
+  },
+  "save": {
+    "message": "Lagre"
+  },
+  "saveLocal": {
+    "message": "Lagre til fil (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "Lagret til fil"
+  },
+  "unsavedChanges": {
+    "message": "Ulagrede endringer"
+  },
+  "openWebsite": {
+    "message": "Nettsted ↗"
+  },
+  "openSiteMore": {
+    "message": "Nettredigering ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "Åpne markdownviewer.org for flere redigerings- og eksportverktøy"
+  },
+  "translateDocument": {
+    "message": "Oversett i Google Oversetter"
+  }
+}

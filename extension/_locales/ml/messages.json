@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "പേജ് → ഓപ്പൺ റീഡർ"
+  },
+  "copyPage": {
+    "message": "പേജ് · പകർത്തുക Markdown"
+  },
+  "copyAI": {
+    "message": "പകർത്തുക → AI"
+  },
+  "selectionMarkdown": {
+    "message": "തിരഞ്ഞെടുത്ത ഭാഗം · പകർത്തുക Markdown"
+  },
+  "selectionAI": {
+    "message": "തിരഞ്ഞെടുത്ത ഭാഗം · പകർത്തുക → AI"
+  },
+  "clipFailed": {
+    "message": "പരിവർത്തനം പരാജയപ്പെട്ടു"
+  },
+  "clipHint": {
+    "message": "പേജ് → Markdown"
+  },
+  "name": {
+    "message": "Markdown വ്യൂവറും എഡിറ്ററും – ഫയലുകൾ, വെബ്"
+  },
+  "readerName": {
+    "message": "Markdown വ്യൂവർ"
+  },
+  "toggleTask": {
+    "message": "ടാസ്‌ക് ടോഗിൾ ചെയ്യുക"
+  },
+  "description": {
+    "message": ".md ഫയലുകൾ, ഫോൾഡറുകൾ, റോ പേജുകൾ, Google വിവർത്തനം എന്നിവ വായിക്കുകയും എഡിറ്റ് ചെയ്യുകയും സേവ് ചെയ്യുകയും ചെയ്യുക. Mermaid."
+  },
+  "welcomeTagline": {
+    "message": "ബ്രൗസറിലെ Markdown ഫയലുകളും ഫോൾഡറുകളും റോ ലിങ്കുകളും വായിക്കുക."
+  },
+  "dropTitle": {
+    "message": "Markdown ഫയലുകളോ ഒരു ഫോൾഡറോ ഇവിടെ ഡ്രോപ്പ് ചെയ്യുക"
+  },
+  "dropHint": {
+    "message": "ഫയലുകൾ നിങ്ങളുടെ കമ്പ്യൂട്ടറിൽ നിലനിൽക്കും. ഒന്നും അപ്ലോഡ് ചെയ്തിട്ടില്ല."
+  },
+  "open": {
+    "message": "തുറക്കുക"
+  },
+  "openFile": {
+    "message": "ഫയൽ തുറക്കുക"
+  },
+  "openOptions": {
+    "message": "തുറക്കാനുള്ള കൂടുതൽ വഴികൾ"
+  },
+  "openFolder": {
+    "message": "ഫോൾഡർ തുറക്കുക"
+  },
+  "openReader": {
+    "message": "ഓപ്പൺ റീഡർ"
+  },
+  "openSample": {
+    "message": "സാമ്പിൾ കാണുക"
+  },
+  "home": {
+    "message": "ആരംഭ പേജ്"
+  },
+  "paste": {
+    "message": "ഒട്ടിക്കുക Markdown"
+  },
+  "pasteHint": {
+    "message": "ഇത് തുറക്കാൻ ഇവിടെ Markdown ഒട്ടിക്കുക"
+  },
+  "cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "recent": {
+    "message": "അവസാനം തുറന്നത്"
+  },
+  "reopen": {
+    "message": "വീണ്ടും തുറക്കുക"
+  },
+  "outline": {
+    "message": "ഉള്ളടക്കം"
+  },
+  "documents": {
+    "message": "പ്രമാണങ്ങൾ"
+  },
+  "closeDocument": {
+    "message": "പ്രമാണം അടയ്ക്കുക"
+  },
+  "removeDocument": {
+    "message": "പ്രമാണം അടയ്ക്കുക — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "കാണുക"
+  },
+  "preview": {
+    "message": "പ്രിവ്യൂ"
+  },
+  "split": {
+    "message": "അടുത്തടുത്ത്"
+  },
+  "resizeSplit": {
+    "message": "ഉറവിടത്തിൻ്റെയും പ്രിവ്യൂവിൻ്റെയും വലുപ്പം മാറ്റുക"
+  },
+  "source": {
+    "message": "മൂലപാഠം"
+  },
+  "appearance": {
+    "message": "രൂപഭാവം"
+  },
+  "theme": {
+    "message": "തീം"
+  },
+  "system": {
+    "message": "സിസ്റ്റം"
+  },
+  "light": {
+    "message": "വെളിച്ചം"
+  },
+  "dark": {
+    "message": "ഇരുട്ട്"
+  },
+  "documentStyle": {
+    "message": "ശൈലി"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "സെരിഫ്"
+  },
+  "sepiaStyle": {
+    "message": "സെപിയ"
+  },
+  "width": {
+    "message": "വീതി"
+  },
+  "comfortable": {
+    "message": "സാധാരണ"
+  },
+  "wide": {
+    "message": "വിശാലമായ"
+  },
+  "fullWidth": {
+    "message": "നിറഞ്ഞു"
+  },
+  "fontSize": {
+    "message": "വാചക വലുപ്പം"
+  },
+  "fontSmaller": {
+    "message": "ചെറിയ വാചകം"
+  },
+  "fontLarger": {
+    "message": "വലിയ വാചകം"
+  },
+  "remoteImages": {
+    "message": "വെബിൽ നിന്ന് ചിത്രങ്ങൾ ലോഡ് ചെയ്യുക"
+  },
+  "autoReload": {
+    "message": "ഫയൽ മാറുമ്പോൾ പുതുക്കുക"
+  },
+  "autoReloadOn": {
+    "message": "ഫയൽ മാറുമ്പോൾ പുതുക്കുന്നു"
+  },
+  "documentTools": {
+    "message": "പകർത്തി കയറ്റുമതി ചെയ്യുക"
+  },
+  "copyMarkdown": {
+    "message": "പകർത്തുക Markdown"
+  },
+  "copyRichText": {
+    "message": "റിച്ച് ടെക്‌സ്‌റ്റായി പകർത്തുക"
+  },
+  "saveMarkdown": {
+    "message": "ഡൗൺലോഡ് Markdown"
+  },
+  "saveHtml": {
+    "message": "HTML ഡൗൺലോഡ് ചെയ്യുക"
+  },
+  "print": {
+    "message": "PDF ആയി പ്രിൻ്റ് ചെയ്യുക അല്ലെങ്കിൽ സംരക്ഷിക്കുക"
+  },
+  "shortcutHint": {
+    "message": "പ്രിവ്യൂവും ഉറവിടവും മാറുന്നു"
+  },
+  "toggleSidebar": {
+    "message": "സൈഡ്‌ബാർ ടോഗിൾ ചെയ്യുക"
+  },
+  "closePanel": {
+    "message": "അടയ്ക്കുക"
+  },
+  "restore": {
+    "message": "പ്രിവ്യൂവിൽ നിന്ന് പുറത്തുകടക്കുക"
+  },
+  "previewTab": {
+    "message": "ഈ പേജ് പ്രിവ്യൂ ചെയ്യുക"
+  },
+  "setupFileTitle": {
+    "message": "Markdown ഫയലുകൾ ബ്രൗസറിൽ തുറന്നു"
+  },
+  "fileAccessOn": {
+    "message": "ഫയൽ ആക്സസ് ഓണാണ്. ഒരു .md ഫയൽ തുറക്കുകയോ ടാബിലേക്ക് വീഴുകയോ ചെയ്താൽ ഉടൻ തന്നെ പ്രിവ്യൂ ചെയ്യുന്നു."
+  },
+  "fileAccessOff": {
+    "message": "ഫയൽ ആക്സസ് ഓഫാണ്. മുകളിൽ തുറന്ന ഫയൽ ഉപയോഗിക്കുക അല്ലെങ്കിൽ ഒരു ടാബിൽ തുറന്ന ഫയലുകൾ പ്രിവ്യൂ ചെയ്യുന്നതിന് അത് ഓണാക്കുക."
+  },
+  "extensionSettings": {
+    "message": "വിപുലീകരണ ക്രമീകരണങ്ങൾ തുറക്കുക"
+  },
+  "fileStep1": {
+    "message": "വിപുലീകരണ ക്രമീകരണങ്ങൾ തുറക്കുക ക്ലിക്കുചെയ്യുക."
+  },
+  "fileStep2": {
+    "message": "\"ഫയൽ URL-കളിലേക്ക് ആക്സസ് അനുവദിക്കുക\" ഓണാക്കുക."
+  },
+  "fileStep3": {
+    "message": "നിങ്ങളുടെ .md ഫയൽ കാണിക്കുന്ന ടാബ് റീലോഡ് ചെയ്യുക."
+  },
+  "fileHelpImage": {
+    "message": "വിപുലീകരണ വിശദാംശ പേജിലെ \"ഫയൽ URL-കളിലേക്ക് ആക്സസ് അനുവദിക്കുക\" സ്വിച്ച്"
+  },
+  "autoFileTitle": {
+    "message": "പ്രാദേശിക ഫയലുകൾ സ്വയമേവ പ്രിവ്യൂ ചെയ്യുക"
+  },
+  "autoFileBody": {
+    "message": "ടൂൾബാർ ഐക്കണിൽ ക്ലിക്ക് ചെയ്യുമ്പോൾ മാത്രം പ്രിവ്യൂ ചെയ്യാൻ ഇത് ഓഫാക്കുക."
+  },
+  "githubRawTitle": {
+    "message": "GitHub റോ പേജുകൾ സ്വയമേവ പ്രിവ്യൂ ചെയ്യുക"
+  },
+  "githubRawBody": {
+    "message": "raw.githubusercontent.com, gist.githubusercontent.com എന്നിവയ്ക്ക് ബാധകമാണ്. സ്ഥിരീകരിക്കാൻ ബ്രൗസർ നിങ്ങളോട് ആവശ്യപ്പെടുന്നു."
+  },
+  "autoSite": {
+    "message": "ഈ സൈറ്റിൽ എപ്പോഴും Markdown പ്രിവ്യൂ ചെയ്യുക — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "ശീർഷകമില്ലാത്തത്"
+  },
+  "pastedDocument": {
+    "message": "ഒട്ടിച്ചു Markdown"
+  },
+  "sampleName": {
+    "message": "മാതൃക.md"
+  },
+  "checking": {
+    "message": "ഈ ടാബ് പരിശോധിക്കുന്നു..."
+  },
+  "loading": {
+    "message": "പ്രമാണം വായിക്കുന്നു..."
+  },
+  "ready": {
+    "message": "ഈ പേജ് Markdown ആണ്, അത് പ്രിവ്യൂ ചെയ്യാവുന്നതാണ്."
+  },
+  "viewing": {
+    "message": "ഈ പേജ് റീഡറിൽ കാണിച്ചിരിക്കുന്നു."
+  },
+  "readerOpen": {
+    "message": "ഈ ടാബ് Markdown റീഡറാണ്."
+  },
+  "unavailable": {
+    "message": "ഈ പേജിൽ Markdown ഇല്ല. ഒരു ഫയൽ തിരഞ്ഞെടുക്കുന്നതിനോ വാചകം ഒട്ടിക്കുന്നതിനോ റീഡർ തുറക്കുക."
+  },
+  "blocked": {
+    "message": "ഈ പേജിൽ വിപുലീകരണങ്ങൾ ബ്രൗസർ അനുവദിക്കുന്നില്ല. പകരം ഒരു ഫയൽ തിരഞ്ഞെടുക്കാൻ റീഡർ തുറക്കുക."
+  },
+  "restricted": {
+    "message": "ബ്രൗസർ ഈ പേജിനെ വിപുലീകരണങ്ങളിൽ നിന്ന് മറയ്ക്കുന്നു. ഇതൊരു പ്രാദേശിക ഫയലാണെങ്കിൽ, \"ഫയൽ URL-കളിലേക്ക് ആക്സസ് അനുവദിക്കുക\" ഓണാക്കുക, അല്ലെങ്കിൽ റീഡറിൽ ഫയൽ തുറക്കുക."
+  },
+  "notText": {
+    "message": "ഈ പേജ് Markdown വാചകമല്ല. GitHub അല്ലെങ്കിൽ GitLab-ൽ, ആദ്യം റോ ലിങ്ക് തുറക്കുക."
+  },
+  "downloaded": {
+    "message": "സെർവർ ഈ ഫയൽ ഒരു ഡൗൺലോഡായി അയയ്ക്കുന്നു. ഡൗൺലോഡ് ചെയ്ത ഫയൽ റീഡറിൽ തുറക്കുക."
+  },
+  "tooLarge": {
+    "message": "ഈ പ്രമാണം 2 MB-യേക്കാൾ വലുതാണ്."
+  },
+  "readFailed": {
+    "message": "പ്രമാണം വായിക്കാൻ കഴിഞ്ഞില്ല. അത് വീണ്ടും തുറക്കാൻ ശ്രമിക്കുക."
+  },
+  "fileReadFailed": {
+    "message": "ബ്രൗസറിന് ഈ ഫയൽ വായിക്കാനായില്ല. പകരം വായനക്കാരനിൽ നിന്ന് തുറക്കുക."
+  },
+  "previewFailed": {
+    "message": "പ്രിവ്യൂ തുറക്കാനായില്ല. ടാബ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "pageChanged": {
+    "message": "പേജ് മാറി. ഈ പോപ്പ്അപ്പ് വീണ്ടും തുറക്കുക."
+  },
+  "noMarkdownInFolder": {
+    "message": "ഈ ഫോൾഡറിന് Markdown ഫയലുകളൊന്നുമില്ല."
+  },
+  "permissionNeeded": {
+    "message": "ബ്രൗസർ ആക്‌സസ് അനുവദിച്ചില്ല. ഫയലോ ഫോൾഡറോ വീണ്ടും തിരഞ്ഞെടുക്കുക."
+  },
+  "alert_note": {
+    "message": "കുറിപ്പ്"
+  },
+  "alert_tip": {
+    "message": "നുറുങ്ങ്"
+  },
+  "alert_important": {
+    "message": "പ്രധാനപ്പെട്ടത്"
+  },
+  "alert_warning": {
+    "message": "മുന്നറിയിപ്പ്"
+  },
+  "alert_caution": {
+    "message": "ജാഗ്രത"
+  },
+  "imageHidden": {
+    "message": "ചിത്രം ലോഡ് ചെയ്തിട്ടില്ല"
+  },
+  "imageUnavailable": {
+    "message": "ചിത്രം ലഭ്യമല്ല"
+  },
+  "imageNeedsFolder": {
+    "message": "ഈ ചിത്രം കാണിക്കാൻ ഫോൾഡർ തുറക്കുക"
+  },
+  "linkNeedsFolder": {
+    "message": "പ്രമാണങ്ങൾക്കിടയിലുള്ള ലിങ്കുകൾ പിന്തുടരാൻ ഫോൾഡർ തുറക്കുക."
+  },
+  "linkNotMarkdown": {
+    "message": "ഈ ലിങ്ക് Markdown ഫയലിലേക്ക് വിരൽ ചൂണ്ടുന്നില്ല."
+  },
+  "linkMissing": {
+    "message": "ലിങ്ക് ചെയ്‌ത ഫയൽ ഈ ഫോൾഡറിൽ കണ്ടെത്തിയില്ല."
+  },
+  "tableLabel": {
+    "message": "സ്ക്രോൾ ചെയ്യാവുന്ന പട്ടിക"
+  },
+  "copyCode": {
+    "message": "കോഡ് പകർത്തുക"
+  },
+  "copied": {
+    "message": "പകർത്തി"
+  },
+  "codeSelected": {
+    "message": "തിരഞ്ഞെടുത്തു. പകർത്താൻ Ctrl+C അമർത്തുക."
+  },
+  "headingLink": {
+    "message": "വിഭാഗത്തിലേക്കുള്ള ലിങ്ക് — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "വിഭാഗം ചുരുക്കുക — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "വിഭാഗം വികസിപ്പിക്കുക — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "മുൻവശം"
+  },
+  "diagramFailed": {
+    "message": "ഈ ഡയഗ്രം വരയ്ക്കാൻ കഴിഞ്ഞില്ല."
+  },
+  "downloadStarted": {
+    "message": "ഡൗൺലോഡ് ആരംഭിച്ചു."
+  },
+  "documentActionFailed": {
+    "message": "അത് ഫലിച്ചില്ല. ബ്രൗസർ അനുമതികൾ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "documentStats": {
+    "message": "വാക്കുകൾ $WORDS$ · വായന സമയം $MINUTES$ മിനിറ്റ്",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Google വിവർത്തനത്തിൽ Markdown പ്രിവ്യൂ"
+  },
+  "translateExampleLanguage": {
+    "message": "ml"
+  },
+  "translateExample": {
+    "message": "## റിലീസ് കുറിപ്പുകൾ\n\n- **ഉദാഹരണം പരീക്ഷിക്കുക** `demo`\n\n> ആദ്യം അവലോകനം ചെയ്യുക"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown പ്രിവ്യൂ"
+  },
+  "translatePreviewSource": {
+    "message": "ഉറവിടം പ്രിവ്യൂ ചെയ്യുക Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "പ്രിവ്യൂ വിവർത്തനം Markdown"
+  },
+  "translateTab": {
+    "message": "ടെക്സ്റ്റ് മോഡിൽ Markdown ഒട്ടിക്കുക. ഉറവിടത്തിനും വിവർത്തനത്തിനും കീഴിൽ പ്രിവ്യൂ സ്വിച്ചുകൾ ദൃശ്യമാകും."
+  },
+  "sampleDocument": {
+    "message": "# Markdown വ്യൂവർ\n\nനിങ്ങളുടെ ബ്രൗസറിൽ Markdown വായിക്കുക. ഒരു ഫയലോ ഫോൾഡറോ തുറക്കുക, അല്ലെങ്കിൽ ആരംഭ പേജിൽ ടെക്സ്റ്റ് ഒട്ടിക്കുക.\n\n## ഫയൽ തുറക്കുക\n\n> [!TIP]\n> പ്രിവ്യൂവിനും ഉറവിടത്തിനും ഇടയിൽ മാറാൻ ടൂൾബാർ ഉപയോഗിക്കുക.\n\n## ടാസ്ക്കുകളും പട്ടികകളും\n\n- [x] വിപുലീകരണം ഇൻസ്റ്റാൾ ചെയ്യുക\n- [ ] ഒരു പ്രമാണം തുറക്കുക\n\n| കാണുക | Markdown |\n| --- | --- |\n| പ്രിവ്യൂ | ഫോർമാറ്റ് ചെയ്ത പ്രമാണം |\n| മൂലപാഠം | യഥാർത്ഥ Markdown |\n\n## കോഡ്\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## ഡയഗ്രമുകൾ\n\n```mermaid\nflowchart LR\n  A[\"ഫയൽ തുറക്കുക\"] --> B[\"പ്രിവ്യൂ\"]\n```\n\n## ഗണിതം\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## ചിത്രങ്ങൾ\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## അടിക്കുറിപ്പുകൾ\n\nഇതൊരു അടിക്കുറിപ്പാണ്.[^1]\n\n[^1]: വാചകത്തിലേക്ക് മടങ്ങാൻ നമ്പറിൽ ക്ലിക്ക് ചെയ്യുക.\n"
+  },
+  "syncScroll": {
+    "message": "ഒരുമിച്ച് സ്ക്രോൾ ചെയ്യുക"
+  },
+  "lineNumbers": {
+    "message": "വരി നമ്പറുകൾ"
+  },
+  "save": {
+    "message": "സേവ് ചെയ്യുക"
+  },
+  "saveLocal": {
+    "message": "ഫയലിലേക്ക് സേവ് ചെയ്യുക (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "ഫയലിലേക്ക് സേവ് ചെയ്തു"
+  },
+  "unsavedChanges": {
+    "message": "സേവ് ചെയ്യാത്ത മാറ്റങ്ങൾ"
+  },
+  "openWebsite": {
+    "message": "വെബ്‌സൈറ്റ് ↗"
+  },
+  "openSiteMore": {
+    "message": "പൂർണ്ണ എഡിറ്റർ ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "കൂടുതൽ എഡിറ്റിംഗ് ടൂളുകൾക്കായി markdownviewer.org തുറക്കുക"
+  },
+  "translateDocument": {
+    "message": "Google വിവർത്തനത്തിൽ വിവർത്തനം ചെയ്യുക"
+  }
+}

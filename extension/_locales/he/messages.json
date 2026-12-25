@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "דף → פתח את הקורא"
+  },
+  "copyPage": {
+    "message": "דף · העתק את Markdown"
+  },
+  "copyAI": {
+    "message": "העתקה → AI"
+  },
+  "selectionMarkdown": {
+    "message": "בחירה · העתק את Markdown"
+  },
+  "selectionAI": {
+    "message": "בחירה · העתקה → AI"
+  },
+  "clipFailed": {
+    "message": "ההמרה נכשלה"
+  },
+  "clipHint": {
+    "message": "דף → Markdown"
+  },
+  "name": {
+    "message": "מציג ועורך Markdown – קבצים, אינטרנט ותרגום"
+  },
+  "readerName": {
+    "message": "מציג Markdown"
+  },
+  "toggleTask": {
+    "message": "החלף משימה"
+  },
+  "description": {
+    "message": "קרא, ערוך ושמור קבצי .md, תיקיות, דפי רשת גולמיים ו-Google Translate. מספרי שורות, Mermaid, מתמטיקה ומצב כהה."
+  },
+  "welcomeTagline": {
+    "message": "קרא קבצי Markdown, תיקיות וקישורים גולמיים בדפדפן."
+  },
+  "dropTitle": {
+    "message": "שחרר כאן קבצי Markdown או תיקיה"
+  },
+  "dropHint": {
+    "message": "קבצים נשארים במחשב שלך. שום דבר לא מועלה."
+  },
+  "open": {
+    "message": "לִפְתוֹחַ"
+  },
+  "openFile": {
+    "message": "פתח את הקובץ"
+  },
+  "openOptions": {
+    "message": "עוד דרכים לפתוח"
+  },
+  "openFolder": {
+    "message": "פתח תיקייה"
+  },
+  "openReader": {
+    "message": "פתח את הקורא"
+  },
+  "openSample": {
+    "message": "צפו בדוגמה"
+  },
+  "home": {
+    "message": "דף התחלה"
+  },
+  "paste": {
+    "message": "הדבק Markdown"
+  },
+  "pasteHint": {
+    "message": "הדבק את Markdown כאן כדי לפתוח אותו"
+  },
+  "cancel": {
+    "message": "לְבַטֵל"
+  },
+  "recent": {
+    "message": "נפתח לאחרונה"
+  },
+  "reopen": {
+    "message": "פתח מחדש"
+  },
+  "outline": {
+    "message": "תוֹכֶן"
+  },
+  "documents": {
+    "message": "מסמכים"
+  },
+  "closeDocument": {
+    "message": "סגור מסמך"
+  },
+  "removeDocument": {
+    "message": "סגור מסמך — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "נוֹף"
+  },
+  "preview": {
+    "message": "תצוגה מקדימה"
+  },
+  "split": {
+    "message": "זה לצד זה"
+  },
+  "resizeSplit": {
+    "message": "שנה את גודל המקור והתצוגה המקדימה"
+  },
+  "source": {
+    "message": "מקור"
+  },
+  "appearance": {
+    "message": "הוֹפָעָה"
+  },
+  "theme": {
+    "message": "נוֹשֵׂא"
+  },
+  "system": {
+    "message": "מַעֲרֶכֶת"
+  },
+  "light": {
+    "message": "אוֹר"
+  },
+  "dark": {
+    "message": "כֵּהֶה"
+  },
+  "documentStyle": {
+    "message": "סִגְנוֹן"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "תָג"
+  },
+  "sepiaStyle": {
+    "message": "חוּם כֵּהֶה"
+  },
+  "width": {
+    "message": "רוֹחַב"
+  },
+  "comfortable": {
+    "message": "נוֹרמָלִי"
+  },
+  "wide": {
+    "message": "רָחָב"
+  },
+  "fullWidth": {
+    "message": "מָלֵא"
+  },
+  "fontSize": {
+    "message": "גודל טקסט"
+  },
+  "fontSmaller": {
+    "message": "טקסט קטן יותר"
+  },
+  "fontLarger": {
+    "message": "טקסט גדול יותר"
+  },
+  "remoteImages": {
+    "message": "טען תמונות מהאינטרנט"
+  },
+  "autoReload": {
+    "message": "רענן כאשר הקובץ משתנה"
+  },
+  "autoReloadOn": {
+    "message": "מתרענן כאשר הקובץ משתנה"
+  },
+  "documentTools": {
+    "message": "העתק וייצא"
+  },
+  "copyMarkdown": {
+    "message": "העתק את Markdown"
+  },
+  "copyRichText": {
+    "message": "העתק כטקסט עשיר"
+  },
+  "saveMarkdown": {
+    "message": "הורד את Markdown"
+  },
+  "saveHtml": {
+    "message": "הורד HTML"
+  },
+  "print": {
+    "message": "הדפס או שמור כ-PDF"
+  },
+  "shortcutHint": {
+    "message": "מחליף תצוגה מקדימה ומקור"
+  },
+  "toggleSidebar": {
+    "message": "החלף את סרגל הצד"
+  },
+  "closePanel": {
+    "message": "לִסְגוֹר"
+  },
+  "restore": {
+    "message": "צא מהתצוגה המקדימה"
+  },
+  "previewTab": {
+    "message": "תצוגה מקדימה של דף זה"
+  },
+  "setupFileTitle": {
+    "message": "קבצי Markdown נפתחו בדפדפן"
+  },
+  "fileAccessOn": {
+    "message": "הגישה לקובץ מופעלת. קובץ .md שנפתח או נשמט ללשונית מוצג בתצוגה מקדימה מיד."
+  },
+  "fileAccessOff": {
+    "message": "הגישה לקבצים מושבתת. השתמש בפתח קובץ למעלה, או הפעל אותו כדי להציג קבצים שנפתחו בכרטיסייה."
+  },
+  "extensionSettings": {
+    "message": "פתח את הגדרות ההרחבה"
+  },
+  "fileStep1": {
+    "message": "לחץ על פתח את הגדרות ההרחבה."
+  },
+  "fileStep2": {
+    "message": "הפעל את \"אפשר גישה לכתובות אתרים של קבצים\"."
+  },
+  "fileStep3": {
+    "message": "טען מחדש את הכרטיסייה שמציגה את קובץ ה-.md שלך."
+  },
+  "fileHelpImage": {
+    "message": "המתג \"אפשר גישה לכתובות אתרים של קבצים\" בדף פרטי התוסף"
+  },
+  "autoFileTitle": {
+    "message": "תצוגה מקדימה של קבצים מקומיים באופן אוטומטי"
+  },
+  "autoFileBody": {
+    "message": "כבה זאת לתצוגה מקדימה רק כאשר אתה לוחץ על סמל סרגל הכלים."
+  },
+  "githubRawTitle": {
+    "message": "תצוגה מקדימה של דפי גלם GitHub באופן אוטומטי"
+  },
+  "githubRawBody": {
+    "message": "חל על raw.githubusercontent.com וgist.githubusercontent.com. הדפדפן מבקש ממך לאשר."
+  },
+  "autoSite": {
+    "message": "תמיד צפה בתצוגה מקדימה של Markdown באתר זה — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "ללא כותרת"
+  },
+  "pastedDocument": {
+    "message": "הודבק Markdown"
+  },
+  "sampleName": {
+    "message": "Sample.md"
+  },
+  "checking": {
+    "message": "בודק כרטיסייה זו..."
+  },
+  "loading": {
+    "message": "קורא את המסמך..."
+  },
+  "ready": {
+    "message": "עמוד זה הוא Markdown וניתן לצפות בו."
+  },
+  "viewing": {
+    "message": "עמוד זה מוצג בקורא."
+  },
+  "readerOpen": {
+    "message": "כרטיסייה זו היא הקורא Markdown."
+  },
+  "unavailable": {
+    "message": "אין Markdown בעמוד זה. פתח את הקורא כדי לבחור קובץ או להדביק טקסט."
+  },
+  "blocked": {
+    "message": "הדפדפן אינו מאפשר הרחבות בדף זה. פתח את הקורא כדי לבחור קובץ במקום זאת."
+  },
+  "restricted": {
+    "message": "הדפדפן מסתיר את הדף הזה מהרחבות. אם זה קובץ מקומי, הפעל את \"אפשר גישה לכתובות אתרים של קבצים\", או פתח את הקובץ בקורא."
+  },
+  "notText": {
+    "message": "דף זה אינו טקסט Markdown. ב-GitHub או GitLab, פתח תחילה את הקישור Raw."
+  },
+  "downloaded": {
+    "message": "השרת שולח את הקובץ הזה כהורדה. פתח את הקובץ שהורדת בקורא."
+  },
+  "tooLarge": {
+    "message": "מסמך זה גדול מ-2 MB."
+  },
+  "readFailed": {
+    "message": "לא ניתן היה לקרוא את המסמך. נסה לפתוח אותו שוב."
+  },
+  "fileReadFailed": {
+    "message": "הדפדפן לא הצליח לקרוא את הקובץ הזה. פתח אותו מהקורא במקום זאת."
+  },
+  "previewFailed": {
+    "message": "התצוגה המקדימה לא הצליחה לפתוח. טען מחדש את הכרטיסייה ונסה שוב."
+  },
+  "pageChanged": {
+    "message": "הדף השתנה. פתח את החלון הקופץ הזה שוב."
+  },
+  "noMarkdownInFolder": {
+    "message": "בתיקייה זו אין קבצי Markdown."
+  },
+  "permissionNeeded": {
+    "message": "הדפדפן לא העניק גישה. בחר שוב את הקובץ או התיקיה."
+  },
+  "alert_note": {
+    "message": "פֶּתֶק"
+  },
+  "alert_tip": {
+    "message": "עֵצָה"
+  },
+  "alert_important": {
+    "message": "חָשׁוּב"
+  },
+  "alert_warning": {
+    "message": "אַזהָרָה"
+  },
+  "alert_caution": {
+    "message": "זְהִירוּת"
+  },
+  "imageHidden": {
+    "message": "התמונה לא נטענה"
+  },
+  "imageUnavailable": {
+    "message": "התמונה לא זמינה"
+  },
+  "imageNeedsFolder": {
+    "message": "פתח את התיקיה כדי להציג תמונה זו"
+  },
+  "linkNeedsFolder": {
+    "message": "פתח את התיקיה כדי לעקוב אחר קישורים בין מסמכים."
+  },
+  "linkNotMarkdown": {
+    "message": "קישור זה אינו מפנה לקובץ Markdown."
+  },
+  "linkMissing": {
+    "message": "הקובץ המקושר לא נמצא בתיקייה זו."
+  },
+  "tableLabel": {
+    "message": "טבלה ניתנת לגלילה"
+  },
+  "copyCode": {
+    "message": "העתק קוד"
+  },
+  "copied": {
+    "message": "מוּעֲתָק"
+  },
+  "codeSelected": {
+    "message": "נִבחָר. לחץ על Ctrl+C כדי להעתיק."
+  },
+  "headingLink": {
+    "message": "קישור למדור — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "כווץ קטע — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "הרחב את הקטע — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "עניין קדמי"
+  },
+  "diagramFailed": {
+    "message": "לא ניתן היה לשרטט תרשים זה."
+  },
+  "downloadStarted": {
+    "message": "ההורדה החלה."
+  },
+  "documentActionFailed": {
+    "message": "זה לא עבד. בדוק את הרשאות הדפדפן ונסה שוב."
+  },
+  "documentStats": {
+    "message": "מילים $WORDS$ · זמן קריאה $MINUTES$ דקה",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "תצוגה מקדימה של Markdown ב-Google Translate"
+  },
+  "translateExampleLanguage": {
+    "message": "he"
+  },
+  "translateExample": {
+    "message": "## הערות שחרור\n\n- **נסה את הדוגמה** `demo`\n\n> סקירה תחילה"
+  },
+  "translatePreviewGroup": {
+    "message": "תצוגה מקדימה של Markdown"
+  },
+  "translatePreviewSource": {
+    "message": "מקור תצוגה מקדימה Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "תרגום תצוגה מקדימה Markdown"
+  },
+  "translateTab": {
+    "message": "הדבק את Markdown במצב טקסט. מתגי תצוגה מקדימה מופיעים מתחת למקור ולתרגום."
+  },
+  "sampleDocument": {
+    "message": "# מציג Markdown\n\nקרא את Markdown בדפדפן שלך. פתח קובץ או תיקיה, או הדבק טקסט בדף הפתיחה.\n\n## פתח את הקובץ\n\n> [!TIP]\n> השתמש בסרגל הכלים כדי לעבור בין תצוגה מקדימה למקור.\n\n## משימות וטבלאות\n\n- [x] התקן את התוסף\n- [ ] פתח מסמך\n\n| נוֹף | Markdown |\n| --- | --- |\n| תצוגה מקדימה | מסמך מעוצב |\n| מקור | Markdown מקורי |\n\n## קוד\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## דיאגרמות\n\n```mermaid\nflowchart LR\n  A[\"פתח את הקובץ\"] --> B[\"תצוגה מקדימה\"]\n```\n\n## מתמטיקה\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## תמונות\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## הערות שוליים\n\nזוהי הערת שוליים.[^1]\n\n[^1]: לחץ על המספר כדי לחזור לטקסט.\n"
+  },
+  "syncScroll": {
+    "message": "גלילה מסונכרנת"
+  },
+  "lineNumbers": {
+    "message": "מספרי שורות"
+  },
+  "save": {
+    "message": "שמור"
+  },
+  "saveLocal": {
+    "message": "שמור לקובץ (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "נשמר לקובץ"
+  },
+  "unsavedChanges": {
+    "message": "שינויים שלא נשמרו"
+  },
+  "openWebsite": {
+    "message": "אתר ↗"
+  },
+  "openSiteMore": {
+    "message": "עורך מלא ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "פתח את markdownviewer.org לכלים נוספים של עריכה וייצוא"
+  },
+  "translateDocument": {
+    "message": "תרגם ב-Google Translate"
+  }
+}

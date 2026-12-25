@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "網址轉 Markdown"
+  },
+  "selectionRead": {
+    "message": "將選取內容轉為 Markdown"
+  },
+  "convertUrl": {
+    "message": "轉換並開啟"
+  },
+  "mainOnly": {
+    "message": "僅正文"
+  },
+  "keepLinks": {
+    "message": "保留連結"
+  },
+  "keepImages": {
+    "message": "保留圖片"
+  },
+  "urlHelp": {
+    "message": "支援 2 MB 以內的公開網頁。瀏覽器可能會要求該網站的存取權限。轉換在本機進行，不帶登入憑證。此分頁僅保留最近 5 個網址，不含查詢參數與片段。"
+  },
+  "onlineUrl": {
+    "message": "開啟線上轉換工具 ↗"
+  },
+  "urlHistory": {
+    "message": "最近轉換"
+  },
+  "invalidUrl": {
+    "message": "請輸入公開的 HTTP 或 HTTPS 網址。"
+  },
+  "urlDenied": {
+    "message": "未取得該網站存取權限。也可以到線上工具手動貼上公開網址。"
+  },
+  "urlFailed": {
+    "message": "讀取失敗，請輸入重新導向後的最終網址，或開啟網頁後使用擴充功能轉換。"
+  },
+  "setupTitle": {
+    "message": "檔案存取與自動預覽設定"
+  },
+  "originalPage": {
+    "message": "檢視原文 ↗"
+  },
+  "readPage": {
+    "message": "在閱讀器中開啟網頁正文"
+  },
+  "copyPage": {
+    "message": "複製網頁為 Markdown"
+  },
+  "copyAI": {
+    "message": "複製給 AI"
+  },
+  "selectionMarkdown": {
+    "message": "複製選取內容為 Markdown"
+  },
+  "selectionAI": {
+    "message": "複製選取內容給 AI"
+  },
+  "clipFailed": {
+    "message": "無法擷取或複製網頁，請嘗試選取正文。"
+  },
+  "clipHint": {
+    "message": "在本機將目前網頁轉換為 Markdown。"
+  },
+  "name": {
+    "message": "Markdown 閱讀器與編輯器 · 本機檔案、網頁與 Google 翻譯預覽"
+  },
+  "readerName": {
+    "message": "Markdown 閱讀器"
+  },
+  "description": {
+    "message": "閱讀、分欄編輯與儲存本機 .md 檔案、資料夾、GitHub Raw 網頁及 Google 翻譯內容。支援行號、目錄、Mermaid 圖表、公式與深色模式。"
+  },
+  "welcomeTagline": {
+    "message": "在瀏覽器裡閱讀 Markdown 檔案、資料夾和網頁原文。"
+  },
+  "dropTitle": {
+    "message": "把 Markdown 檔案或資料夾拖到這裡"
+  },
+  "dropHint": {
+    "message": "檔案只在本機讀取，不會上傳。"
+  },
+  "open": {
+    "message": "開啟"
+  },
+  "openFile": {
+    "message": "開啟檔案"
+  },
+  "openOptions": {
+    "message": "更多開啟方式"
+  },
+  "openFolder": {
+    "message": "開啟資料夾"
+  },
+  "openReader": {
+    "message": "開啟閱讀器"
+  },
+  "openSample": {
+    "message": "檢視範例"
+  },
+  "home": {
+    "message": "起始頁"
+  },
+  "paste": {
+    "message": "貼上 Markdown"
+  },
+  "pasteHint": {
+    "message": "在此貼上 Markdown，立即開啟"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "recent": {
+    "message": "上次開啟"
+  },
+  "reopen": {
+    "message": "重新開啟"
+  },
+  "outline": {
+    "message": "目錄"
+  },
+  "documents": {
+    "message": "文件"
+  },
+  "closeDocument": {
+    "message": "關閉文件"
+  },
+  "removeDocument": {
+    "message": "從清單移除 $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "檢視"
+  },
+  "preview": {
+    "message": "預覽"
+  },
+  "split": {
+    "message": "分欄"
+  },
+  "resizeSplit": {
+    "message": "調整原始碼與預覽的寬度"
+  },
+  "source": {
+    "message": "原始碼"
+  },
+  "appearance": {
+    "message": "外觀"
+  },
+  "theme": {
+    "message": "主題"
+  },
+  "system": {
+    "message": "跟隨系統"
+  },
+  "light": {
+    "message": "淺色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "documentStyle": {
+    "message": "文件樣式"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "襯線"
+  },
+  "sepiaStyle": {
+    "message": "暖紙"
+  },
+  "width": {
+    "message": "閱讀寬度"
+  },
+  "comfortable": {
+    "message": "標準"
+  },
+  "wide": {
+    "message": "寬"
+  },
+  "fullWidth": {
+    "message": "填滿"
+  },
+  "fontSize": {
+    "message": "字級"
+  },
+  "fontSmaller": {
+    "message": "縮小字級"
+  },
+  "fontLarger": {
+    "message": "放大字級"
+  },
+  "remoteImages": {
+    "message": "載入網路圖片"
+  },
+  "autoReload": {
+    "message": "檔案修改後自動重新整理"
+  },
+  "autoReloadOn": {
+    "message": "檔案修改後會自動重新整理"
+  },
+  "documentTools": {
+    "message": "複製與匯出"
+  },
+  "copyMarkdown": {
+    "message": "複製 Markdown"
+  },
+  "copyRichText": {
+    "message": "複製為 RTF 格式文字"
+  },
+  "saveMarkdown": {
+    "message": "下載 Markdown"
+  },
+  "saveHtml": {
+    "message": "下載 HTML"
+  },
+  "print": {
+    "message": "列印或存為 PDF"
+  },
+  "shortcutHint": {
+    "message": "切換預覽和原始碼"
+  },
+  "toggleSidebar": {
+    "message": "顯示或隱藏側邊欄"
+  },
+  "closePanel": {
+    "message": "關閉"
+  },
+  "restore": {
+    "message": "結束預覽"
+  },
+  "previewTab": {
+    "message": "預覽此頁"
+  },
+  "setupFileTitle": {
+    "message": "在瀏覽器裡直接開啟的 Markdown 檔案"
+  },
+  "fileAccessOn": {
+    "message": "檔案存取已開啟。在分頁中開啟或拖入 .md 檔案會立即預覽。"
+  },
+  "fileAccessOff": {
+    "message": "檔案存取未開啟。可以用上方的「開啟檔案」，或開啟後預覽分頁中開啟的檔案。"
+  },
+  "extensionSettings": {
+    "message": "開啟擴充功能設定"
+  },
+  "fileStep1": {
+    "message": "點選「開啟擴充功能設定」。"
+  },
+  "fileStep2": {
+    "message": "開啟「允許存取檔案網址」。"
+  },
+  "fileStep3": {
+    "message": "回到顯示 .md 檔案的分頁並重新整理。"
+  },
+  "fileHelpImage": {
+    "message": "擴充功能詳細資料頁中的「允許存取檔案網址」開關"
+  },
+  "autoFileTitle": {
+    "message": "自動預覽本機檔案"
+  },
+  "autoFileBody": {
+    "message": "關閉後，只有點選工具列圖示時才預覽。"
+  },
+  "githubRawTitle": {
+    "message": "自動預覽 GitHub 原文頁面"
+  },
+  "githubRawBody": {
+    "message": "適用於 raw.githubusercontent.com 和 gist.githubusercontent.com，瀏覽器會請你確認。"
+  },
+  "autoSite": {
+    "message": "在 $HOST$ 上一律預覽 Markdown",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "未命名"
+  },
+  "pastedDocument": {
+    "message": "貼上的 Markdown"
+  },
+  "sampleName": {
+    "message": "範例.md"
+  },
+  "checking": {
+    "message": "正在檢查目前分頁…"
+  },
+  "loading": {
+    "message": "正在讀取文件…"
+  },
+  "ready": {
+    "message": "此頁是 Markdown，可以預覽。"
+  },
+  "viewing": {
+    "message": "此頁正在閱讀器中顯示。"
+  },
+  "readerOpen": {
+    "message": "目前分頁就是 Markdown 閱讀器。"
+  },
+  "unavailable": {
+    "message": "此頁沒有 Markdown。可以開啟閱讀器選擇檔案或貼上文字。"
+  },
+  "blocked": {
+    "message": "瀏覽器不允許擴充功能在此頁執行。可以開啟閱讀器選擇檔案。"
+  },
+  "restricted": {
+    "message": "瀏覽器沒有向擴充功能開放此頁。如果這是本機檔案，請開啟「允許存取檔案網址」，或在閱讀器中開啟檔案。"
+  },
+  "notText": {
+    "message": "此頁不是 Markdown 文字。在 GitHub 或 GitLab 上請先開啟 Raw 連結。"
+  },
+  "downloaded": {
+    "message": "伺服器把這個檔案當作下載傳送。請在閱讀器中開啟已下載的檔案。"
+  },
+  "tooLarge": {
+    "message": "文件超過 2 MB。"
+  },
+  "readFailed": {
+    "message": "無法讀取文件，請重新開啟。"
+  },
+  "fileReadFailed": {
+    "message": "瀏覽器無法讀取此檔案。請改用閱讀器開啟。"
+  },
+  "previewFailed": {
+    "message": "預覽未能開啟。請重新整理分頁後再試。"
+  },
+  "pageChanged": {
+    "message": "頁面已變更，請重新開啟此彈出視窗。"
+  },
+  "noMarkdownInFolder": {
+    "message": "這個資料夾裡沒有 Markdown 檔案。"
+  },
+  "permissionNeeded": {
+    "message": "瀏覽器沒有授予存取權，請重新選擇檔案或資料夾。"
+  },
+  "alert_note": {
+    "message": "備註"
+  },
+  "alert_tip": {
+    "message": "提示"
+  },
+  "alert_important": {
+    "message": "重要"
+  },
+  "alert_warning": {
+    "message": "警告"
+  },
+  "alert_caution": {
+    "message": "注意"
+  },
+  "imageHidden": {
+    "message": "圖片未載入"
+  },
+  "imageUnavailable": {
+    "message": "圖片無法使用"
+  },
+  "imageNeedsFolder": {
+    "message": "開啟所在資料夾後可顯示此圖片"
+  },
+  "linkNeedsFolder": {
+    "message": "開啟所在資料夾後，才能在文件之間跳轉。"
+  },
+  "linkNotMarkdown": {
+    "message": "這個連結指向的不是 Markdown 檔案。"
+  },
+  "linkMissing": {
+    "message": "在這個資料夾裡找不到連結的檔案。"
+  },
+  "tableLabel": {
+    "message": "可捲動表格"
+  },
+  "copyCode": {
+    "message": "複製程式碼"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "codeSelected": {
+    "message": "已選取，按 Ctrl+C 複製"
+  },
+  "headingLink": {
+    "message": "跳至 $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "收合 $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "展開 $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "文件中繼資料"
+  },
+  "diagramFailed": {
+    "message": "這張圖表無法繪製。"
+  },
+  "downloadStarted": {
+    "message": "已開始下載。"
+  },
+  "documentActionFailed": {
+    "message": "操作沒有成功。請檢查瀏覽器權限後再試。"
+  },
+  "documentStats": {
+    "message": "$WORDS$ 詞 · 約 $MINUTES$ 分鐘",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "在 Google 翻譯中預覽 Markdown"
+  },
+  "translateExampleLanguage": {
+    "message": "zh-TW"
+  },
+  "translateExample": {
+    "message": "## 更新說明\n\n- **試用** `demo`\n\n> 發布前檢查"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown 預覽"
+  },
+  "translatePreviewSource": {
+    "message": "預覽原文 Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "預覽譯文 Markdown"
+  },
+  "translateTab": {
+    "message": "在「文字」模式貼上 Markdown，原文和譯文下方會出現預覽開關。"
+  },
+  "sampleDocument": {
+    "message": "# Markdown 閱讀器\n\n這份範例展示閱讀器能顯示的格式。點選頂端列的**原始碼**可以檢視它的寫法。\n\n## 開啟你自己的文件\n\n- **開啟檔案**：選擇一個 `.md` 檔案，儲存修改後預覽會自動重新整理。\n- **開啟資料夾**：左側會出現檔案清單，文件之間的連結和相對路徑的圖片都能使用。\n- **網頁上的 Markdown**：在原文（Raw）頁面點選工具列上的擴充功能圖示。\n\n> [!TIP]\n> 點選頂端列的 **Aa** 可以調整主題、字級和閱讀寬度。\n\n## 工作清單與表格\n\n- [x] 安裝擴充功能\n- [ ] 開啟一份自己的文件\n\n| 檢視 | 顯示內容 | 快速鍵 |\n| --- | --- | :---: |\n| 預覽 | 排版後的文件 | Alt + Shift + M |\n| 原始碼 | 原始 Markdown 文字 | Alt + Shift + M |\n\n## 程式碼\n\n把滑鼠移到程式碼區塊上即可複製。\n\n```js\nconst files = await openFolder();\nconsole.log(`$${files.length} Markdown files`);\n```\n\n## 圖表\n\n```mermaid\nflowchart LR\n  A[開啟檔案] --> B{包含圖表？}\n  B -- 是 --> C[繪製 Mermaid]\n  B -- 否 --> D[閱讀]\n  C --> D\n```\n\n## 公式\n\n行內公式可以寫在句子裡： $$e^{i\\pi} + 1 = 0$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## 圖片\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## 註腳\n\n註腳列在文末。[^1]\n\n[^1]: 點選編號可以在內文和註腳之間跳轉。\n"
+  },
+  "toggleTask": {
+    "message": "切換工作項目的完成狀態"
+  },
+  "syncScroll": {
+    "message": "分欄同步捲動"
+  },
+  "lineNumbers": {
+    "message": "顯示行號"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "saveLocal": {
+    "message": "儲存至本機檔案 (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "已儲存至本機檔案"
+  },
+  "unsavedChanges": {
+    "message": "有未儲存的變更"
+  },
+  "openWebsite": {
+    "message": "官網 ↗"
+  },
+  "openSiteMore": {
+    "message": "線上工作台 ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "前往 markdownviewer.org 使用更多編輯與匯出功能"
+  },
+  "translateDocument": {
+    "message": "在 Google 翻譯中翻譯"
+  }
+}

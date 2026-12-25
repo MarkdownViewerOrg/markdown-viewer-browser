@@ -1,0 +1,494 @@
+{
+  "urlToMarkdown": {
+    "message": "URL to Markdown"
+  },
+  "selectionRead": {
+    "message": "Open selection as Markdown"
+  },
+  "convertUrl": {
+    "message": "Convert & open"
+  },
+  "mainOnly": {
+    "message": "Main content only"
+  },
+  "keepLinks": {
+    "message": "Keep links"
+  },
+  "keepImages": {
+    "message": "Keep images"
+  },
+  "urlHelp": {
+    "message": "Public HTML up to 2 MB. Chrome may ask for site access. Conversion runs locally without cookies. Only the last five URLs are kept in this tab, without queries or fragments."
+  },
+  "onlineUrl": {
+    "message": "Open the online converter ↗"
+  },
+  "urlHistory": {
+    "message": "Recent URLs"
+  },
+  "invalidUrl": {
+    "message": "Enter a public HTTP or HTTPS URL."
+  },
+  "urlDenied": {
+    "message": "Site access was declined. You can paste a public URL into the online converter instead."
+  },
+  "urlFailed": {
+    "message": "Could not read this page. Try the final URL or open the page and use the extension there."
+  },
+  "setupTitle": {
+    "message": "File access & automatic preview"
+  },
+  "originalPage": {
+    "message": "Original page ↗"
+  },
+  "readPage": {
+    "message": "ገጽ → አንባቢ ክፈት"
+  },
+  "copyPage": {
+    "message": "ገጽ · ቅዳ Markdown"
+  },
+  "copyAI": {
+    "message": "ቅዳ → AI"
+  },
+  "selectionMarkdown": {
+    "message": "ምርጫ · ቅዳ Markdown"
+  },
+  "selectionAI": {
+    "message": "ምርጫ · ቅዳ → AI"
+  },
+  "clipFailed": {
+    "message": "አልተሳካም"
+  },
+  "clipHint": {
+    "message": "ገጽ → Markdown"
+  },
+  "name": {
+    "message": "Markdown ተመልካች እና አርታዒ – ፋይሎች፣ ድር እና ትርጉም"
+  },
+  "readerName": {
+    "message": "የ Markdown መመልከቻ"
+  },
+  "toggleTask": {
+    "message": "ተግባር ቀያይር"
+  },
+  "description": {
+    "message": ".md ፋይሎችን፣ አቃፊዎችን፣ GitHub Raw እና Google ትርጉምን ያንብቡ፣ ያርትዑ እና ያስቀምጡ። የመስመር ቁጥሮች፣ Mermaid፣ ሂሳብ እና ጨለማ ሁነታ።"
+  },
+  "welcomeTagline": {
+    "message": "በአሳሹ ውስጥ Markdown ፋይሎችን፣ ማህደሮችን እና ጥሬ አገናኞችን አንብብ።"
+  },
+  "dropTitle": {
+    "message": "Markdown ፋይሎችን ወይም ማህደርን እዚህ ጣል ያድርጉ"
+  },
+  "dropHint": {
+    "message": "ፋይሎች በኮምፒውተርዎ ላይ ይቆያሉ። ምንም አልተሰቀለም።"
+  },
+  "open": {
+    "message": "ክፈት"
+  },
+  "openFile": {
+    "message": "ፋይል ክፈት"
+  },
+  "openOptions": {
+    "message": "ለመክፈት ተጨማሪ መንገዶች"
+  },
+  "openFolder": {
+    "message": "አቃፊ ክፈት"
+  },
+  "openReader": {
+    "message": "አንባቢ ክፈት"
+  },
+  "openSample": {
+    "message": "ናሙናውን ይመልከቱ"
+  },
+  "home": {
+    "message": "መነሻ ገጽ"
+  },
+  "paste": {
+    "message": "ለጥፍ Markdown"
+  },
+  "pasteHint": {
+    "message": "ለመክፈት Markdown እዚህ ለጥፍ"
+  },
+  "cancel": {
+    "message": "ሰርዝ"
+  },
+  "recent": {
+    "message": "መጨረሻ የተከፈተው።"
+  },
+  "reopen": {
+    "message": "እንደገና ክፈት"
+  },
+  "outline": {
+    "message": "ይዘቶች"
+  },
+  "documents": {
+    "message": "ሰነዶች"
+  },
+  "closeDocument": {
+    "message": "ሰነድ ዝጋ"
+  },
+  "removeDocument": {
+    "message": "ሰነድ ዝጋ — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "view": {
+    "message": "ይመልከቱ"
+  },
+  "preview": {
+    "message": "ቅድመ እይታ"
+  },
+  "split": {
+    "message": "ጎን ለጎን"
+  },
+  "resizeSplit": {
+    "message": "ምንጩን እና ቅድመ እይታን ቀይር"
+  },
+  "source": {
+    "message": "ምንጭ"
+  },
+  "appearance": {
+    "message": "መልክ"
+  },
+  "theme": {
+    "message": "ጭብጥ"
+  },
+  "system": {
+    "message": "ስርዓት"
+  },
+  "light": {
+    "message": "ብርሃን"
+  },
+  "dark": {
+    "message": "ጨለማ"
+  },
+  "documentStyle": {
+    "message": "ቅጥ"
+  },
+  "defaultStyle": {
+    "message": "GitHub"
+  },
+  "serifStyle": {
+    "message": "ሰሪፍ"
+  },
+  "sepiaStyle": {
+    "message": "ሴፒያ"
+  },
+  "width": {
+    "message": "ስፋት"
+  },
+  "comfortable": {
+    "message": "መደበኛ"
+  },
+  "wide": {
+    "message": "ሰፊ"
+  },
+  "fullWidth": {
+    "message": "ሙሉ"
+  },
+  "fontSize": {
+    "message": "የጽሑፍ መጠን"
+  },
+  "fontSmaller": {
+    "message": "አነስ ያለ ጽሑፍ"
+  },
+  "fontLarger": {
+    "message": "ትልቅ ጽሑፍ"
+  },
+  "remoteImages": {
+    "message": "ምስሎችን ከድሩ ይጫኑ"
+  },
+  "autoReload": {
+    "message": "ፋይሉ ሲቀየር ያድሱ"
+  },
+  "autoReloadOn": {
+    "message": "ፋይሉ ሲቀየር ያድሳል"
+  },
+  "documentTools": {
+    "message": "ቅዳ እና ወደ ውጪ ላክ"
+  },
+  "copyMarkdown": {
+    "message": "ቅዳ Markdown"
+  },
+  "copyRichText": {
+    "message": "እንደ ሀብታም ጽሑፍ ይቅዱ"
+  },
+  "saveMarkdown": {
+    "message": "አውርድ Markdown"
+  },
+  "saveHtml": {
+    "message": "HTML አውርድ"
+  },
+  "print": {
+    "message": "እንደ ፒዲኤፍ ያትሙ ወይም ያስቀምጡ"
+  },
+  "shortcutHint": {
+    "message": "ይቀይራል ቅድመ እይታ እና ምንጭ"
+  },
+  "toggleSidebar": {
+    "message": "የጎን አሞሌን ቀያይር"
+  },
+  "closePanel": {
+    "message": "ገጠመ"
+  },
+  "restore": {
+    "message": "ከቅድመ እይታ ውጣ"
+  },
+  "previewTab": {
+    "message": "ይህን ገጽ አስቀድመው ይመልከቱ"
+  },
+  "setupFileTitle": {
+    "message": "Markdown ፋይሎች በአሳሹ ውስጥ ተከፍተዋል።"
+  },
+  "fileAccessOn": {
+    "message": "የፋይል መዳረሻ በርቷል። የ .md ፋይል ወደ ትር የተከፈተ ወይም የተጣለ ወዲያውኑ በቅድመ-እይታ ይታያል።"
+  },
+  "fileAccessOff": {
+    "message": "የፋይል መዳረሻ ጠፍቷል። ከላይ ያለውን ፋይል ክፈት ተጠቀም ወይም በአንድ ትር ውስጥ የተከፈቱ ፋይሎችን ቅድመ እይታ ለማየት ያብሩት።"
+  },
+  "extensionSettings": {
+    "message": "የቅጥያ ቅንብሮችን ይክፈቱ"
+  },
+  "fileStep1": {
+    "message": "የቅጥያ ቅንብሮችን ክፈት የሚለውን ጠቅ ያድርጉ።"
+  },
+  "fileStep2": {
+    "message": "\"የፋይል URLs መዳረሻ ፍቀድ\" የሚለውን ያብሩ።"
+  },
+  "fileStep3": {
+    "message": "የእርስዎን .md ፋይል የሚያሳየውን ትር እንደገና ይጫኑ።"
+  },
+  "fileHelpImage": {
+    "message": "በቅጥያው ዝርዝሮች ገጽ ላይ \"የፋይል ዩአርኤሎችን ፍቀድ\" የሚለው ማብሪያ / ማጥፊያ"
+  },
+  "autoFileTitle": {
+    "message": "የአካባቢ ፋይሎችን በራስ-ሰር ይመልከቱ"
+  },
+  "autoFileBody": {
+    "message": "የመሳሪያ አሞሌ አዶውን ጠቅ ሲያደርጉ ብቻ ይህንን ለቅድመ እይታ ያጥፉት።"
+  },
+  "githubRawTitle": {
+    "message": "አስቀድመው ይመልከቱ GitHub ጥሬ ገጾችን በራስ-ሰር ይመልከቱ"
+  },
+  "githubRawBody": {
+    "message": "ለ raw.githubusercontent.com እና gist.githubusercontent.com ይተገበራል። አሳሹ እንዲያረጋግጡ ይጠይቅዎታል።"
+  },
+  "autoSite": {
+    "message": "ሁልጊዜ በዚህ ጣቢያ ላይ Markdown አስቀድመው ይመልከቱ — $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "ርዕስ አልባ"
+  },
+  "pastedDocument": {
+    "message": "ተለጠፈ Markdown"
+  },
+  "sampleName": {
+    "message": "ናሙና.md"
+  },
+  "checking": {
+    "message": "ይህንን ትር በመፈተሽ ላይ…"
+  },
+  "loading": {
+    "message": "ሰነዱን በማንበብ…"
+  },
+  "ready": {
+    "message": "ይህ ገጽ Markdown ነው እና አስቀድሞ ሊታይ ይችላል።"
+  },
+  "viewing": {
+    "message": "ይህ ገጽ በአንባቢው ውስጥ ይታያል."
+  },
+  "readerOpen": {
+    "message": "ይህ ትር Markdown አንባቢ ነው።"
+  },
+  "unavailable": {
+    "message": "በዚህ ገጽ ላይ Markdown የለም። ፋይል ለመምረጥ ወይም ጽሑፍ ለመለጠፍ አንባቢውን ይክፈቱ።"
+  },
+  "blocked": {
+    "message": "አሳሹ በዚህ ገጽ ላይ ቅጥያዎችን አይፈቅድም። በምትኩ ፋይል ለመምረጥ አንባቢውን ይክፈቱ።"
+  },
+  "restricted": {
+    "message": "አሳሹ ይህን ገጽ ከቅጥያዎች ይደብቀዋል። የአካባቢ ፋይል ከሆነ፣ \"የፋይል ዩአርኤሎችን ፍቀድ\" የሚለውን ያብሩ ወይም ፋይሉን በአንባቢው ውስጥ ይክፈቱት።"
+  },
+  "notText": {
+    "message": "ይህ ገጽ Markdown ጽሑፍ አይደለም። በGitHub ወይም GitLab ላይ መጀመሪያ ጥሬውን ሊንክ ይክፈቱ።"
+  },
+  "downloaded": {
+    "message": "አገልጋዩ ይህን ፋይል እንደ ውርድ ይልካል። የወረደውን ፋይል በአንባቢው ውስጥ ይክፈቱ።"
+  },
+  "tooLarge": {
+    "message": "ይህ ሰነድ ከ2 ሜባ ይበልጣል።"
+  },
+  "readFailed": {
+    "message": "ሰነዱ ሊነበብ አልቻለም። እንደገና ለመክፈት ይሞክሩ።"
+  },
+  "fileReadFailed": {
+    "message": "አሳሹ ይህን ፋይል ማንበብ አልቻለም። በምትኩ ከአንባቢው ይክፈቱት።"
+  },
+  "previewFailed": {
+    "message": "ቅድመ እይታው ሊከፈት አልቻለም። ትሩን እንደገና ይጫኑ እና እንደገና ይሞክሩ።"
+  },
+  "pageChanged": {
+    "message": "ገጹ ተለወጠ። ይህንን ብቅ-ባይ እንደገና ይክፈቱ።"
+  },
+  "noMarkdownInFolder": {
+    "message": "ይህ አቃፊ ምንም Markdown ፋይሎች የሉትም።"
+  },
+  "permissionNeeded": {
+    "message": "አሳሹ መዳረሻ አልሰጠም። ፋይሉን ወይም አቃፊውን እንደገና ይምረጡ።"
+  },
+  "alert_note": {
+    "message": "ማስታወሻ"
+  },
+  "alert_tip": {
+    "message": "ጠቃሚ ምክር"
+  },
+  "alert_important": {
+    "message": "አስፈላጊ"
+  },
+  "alert_warning": {
+    "message": "ማስጠንቀቂያ"
+  },
+  "alert_caution": {
+    "message": "ጥንቃቄ"
+  },
+  "imageHidden": {
+    "message": "ምስል አልተጫነም።"
+  },
+  "imageUnavailable": {
+    "message": "ምስል አይገኝም"
+  },
+  "imageNeedsFolder": {
+    "message": "ይህንን ምስል ለማሳየት ማህደሩን ይክፈቱ"
+  },
+  "linkNeedsFolder": {
+    "message": "በሰነዶች መካከል አገናኞችን ለመከተል አቃፊውን ይክፈቱ።"
+  },
+  "linkNotMarkdown": {
+    "message": "ይህ ማገናኛ ወደ Markdown ፋይል አያመለክትም።"
+  },
+  "linkMissing": {
+    "message": "የተገናኘው ፋይል በዚህ አቃፊ ውስጥ አልተገኘም።"
+  },
+  "tableLabel": {
+    "message": "ሊሽከረከር የሚችል ጠረጴዛ"
+  },
+  "copyCode": {
+    "message": "ኮድ ቅዳ"
+  },
+  "copied": {
+    "message": "ተገልብጧል"
+  },
+  "codeSelected": {
+    "message": "ተመርጧል። ለመቅዳት Ctrl+C ይጫኑ።"
+  },
+  "headingLink": {
+    "message": "ወደ ክፍል አገናኝ — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "collapseSection": {
+    "message": "ክፍል ሰብስብ — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "expandSection": {
+    "message": "ክፍልን ዘርጋ — $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "frontMatter": {
+    "message": "የፊት ጉዳይ"
+  },
+  "diagramFailed": {
+    "message": "ይህ ሥዕላዊ መግለጫ መሳል አልተቻለም።"
+  },
+  "downloadStarted": {
+    "message": "ማውረድ ተጀመረ።"
+  },
+  "documentActionFailed": {
+    "message": "ያ አልሰራም። የአሳሹን ፈቃዶች ይፈትሹ እና እንደገና ይሞክሩ።"
+  },
+  "documentStats": {
+    "message": "ቃላት $WORDS$ · የንባብ ጊዜ $MINUTES$ ደቂቃ",
+    "placeholders": {
+      "words": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "openTranslate": {
+    "message": "Markdown ቅድመ እይታ በጎግል ትርጉም"
+  },
+  "translateExampleLanguage": {
+    "message": "am"
+  },
+  "translateExample": {
+    "message": "## የልቀት ማስታወሻዎች\n\n- **ምሳሌውን ሞክር** `demo`\n\n> መጀመሪያ ይገምግሙ"
+  },
+  "translatePreviewGroup": {
+    "message": "Markdown ቅድመ እይታ"
+  },
+  "translatePreviewSource": {
+    "message": "የቅድመ እይታ ምንጭ Markdown"
+  },
+  "translatePreviewResult": {
+    "message": "የትርጉም ቅድመ እይታ Markdown"
+  },
+  "translateTab": {
+    "message": "በፅሁፍ ሁነታ Markdown ለጥፍ። የቅድመ እይታ መቀየሪያዎች ከምንጩ እና በትርጉሙ ስር ይታያሉ።"
+  },
+  "sampleDocument": {
+    "message": "# የ Markdown መመልከቻ\n\nበአሳሽዎ ውስጥ Markdown ያንብቡ። አንድ ፋይል ወይም አቃፊ ይክፈቱ ወይም በመነሻ ገጹ ላይ ጽሑፍ ይለጥፉ።\n\n## ፋይል ክፈት\n\n> [!TIP]\n> በቅድመ-እይታ እና ምንጭ መካከል ለመቀያየር የመሳሪያ አሞሌውን ይጠቀሙ።\n\n## ተግባራት እና ጠረጴዛዎች\n\n- [x] ቅጥያውን ይጫኑ\n- [ ] ሰነድ ክፈት\n\n| ይመልከቱ | Markdown |\n| --- | --- |\n| ቅድመ እይታ | የተቀረጸ ሰነድ |\n| ምንጭ | ኦሪጅናል Markdown |\n\n## ኮድ\n\n```js\nconst files = await openFolder();\nconsole.log(files.length);\n```\n\n## ሥዕላዊ መግለጫዎች\n\n```mermaid\nflowchart LR\n  A[\"ፋይል ክፈት\"] --> B[\"ቅድመ እይታ\"]\n```\n\n## ሒሳብ\n\n$$$e^{i\\pi} + 1 = 0$$$\n\n$$$\n\\int_0^1 x^2\\,dx = \\frac{1}{3}\n$$$\n\n## ምስሎች\n\n![Markdown Viewer](data:image/png;base64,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)\n\n## የግርጌ ማስታወሻዎች\n\nይህ የግርጌ ማስታወሻ ነው።[^1]\n\n[^1]: ወደ ጽሁፉ ለመመለስ ቁጥሩን ጠቅ ያድርጉ።\n"
+  },
+  "syncScroll": {
+    "message": "የተመሳሰለ ማሸብለል"
+  },
+  "lineNumbers": {
+    "message": "የመስመር ቁጥሮች"
+  },
+  "save": {
+    "message": "አስቀምጥ"
+  },
+  "saveLocal": {
+    "message": "ወደ ፋይል አስቀምጥ (Ctrl/Cmd+S)"
+  },
+  "savedToFile": {
+    "message": "ወደ ፋይል ተቀምጧል"
+  },
+  "unsavedChanges": {
+    "message": "ያልተቀመጡ ለውጦች"
+  },
+  "openWebsite": {
+    "message": "ድር ጣቢያ ↗"
+  },
+  "openSiteMore": {
+    "message": "ሙሉ አርታዒ ↗"
+  },
+  "openSiteMoreTitle": {
+    "message": "ለተጨማሪ የአርትዖት እና የወጪ መሳሪያዎች markdownviewer.org ን ይክፈቱ"
+  },
+  "translateDocument": {
+    "message": "በ Google ትርጉም ተርጉም"
+  }
+}
